@@ -1,4 +1,12 @@
 
+
+.pick-toolbar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
 .filters-main {
   display: flex;
   flex-direction: column;

@@ -1,39 +1,28 @@
-<div class="head-container">
-  <div class="header-content">
-    <div class="search-auth-row">
-      <div class="search-wrapper">
-        <app-media-filters
-          (filterChange)="onFiltersChanged($event)">
-        </app-media-filters>
-      </div>
-      
-      <div class="auth-wrapper">
-        <auth-form></auth-form>
-      </div>
-    </div>
-  </div>
+@if ($error()) {
+  <div class="error-box">{{ $error() }}</div>
+}
 
-  <div class="logo-theme-container">
-    <a routerLink="/">
-      <svg class="logo-themeable" width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
-        <rect class="logo-bg" width="200" height="60" rx="4"/>
-        <text class="logo-text" x="50" y="40" font-family="Arial, sans-serif" font-size="24" font-weight="300">My Media</text>
-        <rect class="logo-icon-bg" x="10" y="15" width="30" height="30" rx="4"/>
-        <polygon class="logo-icon" points="20,22 20,38 32,30"/>
-      </svg>
-    </a>
-    
-    @if (isBrowser) {        
-      <app-theme-switcher></app-theme-switcher>
+<app-media-filters />
+
+<!-- ===== СЕТКА ===== -->
+@if ($loading()) {
+  <div class="loader-container">Загрузка коллекции...</div>
+} @else if ($filtered().length === 0) {
+  <div class="empty-box">Ничего не найдено. Попробуйте изменить фильтры.</div>
+} @else {
+  <div class="media-grid">
+    @for (m of $filtered(); track m.id) {
+      <a class="media-card"
+         [routerLink]="['/', userId, 'media', m.id]"
+         [title]="m.title">
+        <img [src]="m.posterUrl" [alt]="m.title" loading="lazy">
+        <div class="body">
+          <h3>{{ m.title }}</h3>
+          <div class="meta">
+            {{ m.type }} · {{ m.aggregators?.find(x => x.type === aggregatorType.Kinopoisk)?.genres?.join(', ') }} · {{ m.year }}
+          </div>
+        </div>
+      </a>
     }
   </div>
-</div>
-
-@if (userId) {
-  <app-user-media-categories
-    [filters]="currentFilters"
-    [userId]="userId">
-  </app-user-media-categories>
-} @else {
-  <app-showcase></app-showcase>
 }

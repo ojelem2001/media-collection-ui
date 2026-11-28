@@ -1,5 +1,5 @@
 import { Injectable, Inject, PLATFORM_ID } from '@angular/core';
-import { ThemeType } from '../models';
+import { ThemeType } from '../models/theme.enum';
 import { isPlatformBrowser } from '@angular/common';
 
 @Injectable({

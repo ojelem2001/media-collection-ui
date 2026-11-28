@@ -1,8 +1,8 @@
 import { Component, OnInit, Inject, PLATFORM_ID, afterNextRender } from '@angular/core';
 import { RouterLink, Router } from '@angular/router';
-import { IMedia } from '../../models';
+import { IMedia } from '../../models/media.interface';
 import { MEDIA_MOCKS } from '../../models/mocks/media.mocks';
-import { MediaItemComponent } from '../media-item/media-item.component';
+import { MediaItemComponent } from '../../components/media-item/media-item.component';
 import { isPlatformBrowser } from '@angular/common';
 import { DEMO_CONFIG } from '../../config/demo.config';
 

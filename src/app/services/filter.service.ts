@@ -1,5 +1,8 @@
 import { Injectable } from '@angular/core';
-import { IMedia, AggregatorType, DecadeFilter, IAvailableFilterOptions } from '../models';
+import { IMedia } from '../models/media.interface';
+import { DecadeFilter } from '../models/decade.enum';
+import { AggregatorType } from '../models/aggregator.enum';
+import { IAvailableFilterOptions } from '../models/available-filter-options.interface';
 import { BehaviorSubject } from 'rxjs';
 
 @Injectable({
@@ -49,15 +52,15 @@ export class FilterService {
 
   filterByDecade(movies: IMedia[], decade: DecadeFilter | undefined): IMedia[] { 
   switch(decade) {
-    case DecadeFilter.BEFORE_1990:
+    case DecadeFilter.Y1980:
       return movies.filter(m => m.year < 1990);
-    case DecadeFilter.NINETIES:
+    case DecadeFilter.Y1990:
       return movies.filter(m => m.year >= 1990 && m.year <= 1999);
-    case DecadeFilter.TWO_THOUSAND:
+    case DecadeFilter.Y2000:
       return movies.filter(m => m.year >= 2000 && m.year <= 2009);
-    case DecadeFilter.TWO_THOUSAND_TEN:
+    case DecadeFilter.Y2010:
       return movies.filter(m => m.year >= 2010 && m.year <= 2019);
-    case DecadeFilter.TWO_THOUSAND_TWENTY:
+    case DecadeFilter.Y2020:
       return movies.filter(m => m.year >= 2020);
     default:
       return movies;

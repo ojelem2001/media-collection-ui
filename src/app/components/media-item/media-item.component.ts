@@ -1,5 +1,8 @@
 import { Component, Input, computed, input } from '@angular/core';
-import { IMedia, IMediaPlatform, AggregatorType, MediaType } from '../../models';
+import { IMedia } from '../../models/media.interface';
+import { IMediaPlatform } from '../../models/media-platform.interface';
+import { AggregatorType } from '../../models/aggregator.enum';
+import { MediaType } from '../../models/media.enum';
 
 @Component({
   selector: 'app-media-item',

@@ -1,4 +1,4 @@
-import { IAuthResponse } from '..';
+import { IAuthResponse } from '../auth-response.interface';
 
 export const AUTH_MOCKS: IAuthResponse = 
 {

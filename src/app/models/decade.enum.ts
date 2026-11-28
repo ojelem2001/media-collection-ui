@@ -1,8 +1,11 @@
 export enum DecadeFilter {
   ALL = 'Все годы',
-  BEFORE_1990 = 'До 1990',
-  NINETIES = '1990е',
-  TWO_THOUSAND = '2000е',
-  TWO_THOUSAND_TEN = '2010е',
-  TWO_THOUSAND_TWENTY = 'После 2020'
+  Y1950 = '1950е',
+  Y1960 = '1960е',
+  Y1970 = '1970е',
+  Y1980 = '1980е',
+  Y1990 = '1990е',
+  Y2000 = '2000е',
+  Y2010 = '2010е',
+  Y2020 = 'После 2020'
 }

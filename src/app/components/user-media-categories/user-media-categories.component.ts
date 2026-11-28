@@ -2,7 +2,9 @@ import { Component, Inject, Input, OnChanges, PLATFORM_ID, SimpleChanges, inject
 import { isPlatformServer } from '@angular/common';
 import { Observable, map, BehaviorSubject, combineLatest, shareReplay } from 'rxjs';
 import { MediaService, FilterService } from '../../services';
-import { IFilterOptions, MediaType, IMedia } from '../../models';
+import { IFilterOptions } from '../../models/filter-options.interface';
+import { MediaType } from '../../models/media.enum';
+import { IMedia } from '../../models/media.interface';
 import { MediaListComponent } from '../media-list/media-list.component';
 import { AsyncPipe } from '@angular/common';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';

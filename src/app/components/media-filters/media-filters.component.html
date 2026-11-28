@@ -1,48 +1,70 @@
-<div class="filters-main">
-    <!-- Поисковая строка (теперь в отдельном блоке) -->
-    <div class="search-wrapper">
-      <div class="filter-group search-group">
-         <label for="search">
-          <i class="search-icon">🔍</i>
-        </label>
-        <input
-          id="search"
-          type="text"
-          [(ngModel)]="searchQuery"
-          (change)="applyFilters()"
-          placeholder="Поиск.."
-        >
-      </div>
-    </div>
 
-    <!-- Основные фильтры -->
-    <div class="filters-row">
-      <div class="filter-group">
-        <label for="genre">Жанр:</label>
-        <select id="genre" [(ngModel)]="selectedGenre" (change)="applyFilters()">
-          <option value="">Все жанры</option>
-          @for (genre of availableGenres; track genre;) {
-            <option  [value]="genre">
-              {{ genre }}
-            </option>
-          }
-        </select>
-      </div>
 
-      <div class="filter-group">
-        <label for="decade">Года:</label>
-        <select id="decade" [(ngModel)]="selectedDecade" (change)="applyFilters()">
-          @for (decade of decadeFilters; track decade;) {
-            <option [value]="decade">
-              {{ decade }}
-            </option>
-          }
-        </select>
-      </div>
+<div class="pick-header">
+  <h1>Выбрать самому</h1>
 
-      <button class="reset-btn" (click)="resetFilters()">
-        Сбросить фильтры
+  <div class="pick-toolbar">
+    <label class="searchbox compact">
+      <span class="search-icon">🔍</span>
+      <input type="text" autocomplete="off">
+    </label>
+
+    <select
+      class="compact-select"
+      [ngModel]="$selectedType()"
+      (ngModelChange)="setType($event)"
+      title="Тип">
+      <option value="">Все типы</option>
+      <option [value]="mediaType.Movie">Фильмы</option>
+      <option [value]="mediaType.Series">Сериалы</option>
+      <option value="book">Книги</option>
+      <option value="game">Игры</option>
+    </select>
+
+    <select
+      class="compact-select"
+      [ngModel]="$selectedGenre()"
+      (ngModelChange)="$selectedGenre.set($event)"
+      title="Жанр">
+      <option value="">Все жанры</option>
+      @for (genre of $availableGenres(); track genre) {
+        <option [value]="genre">{{ genre }}</option>
+      }
+    </select>
+
+    @if ($hasFilters()) {
+      <button class="reset-filters" (click)="resetFilters()" title="Сбросить фильтры">
+        Сбросить
       </button>
-    </div>
-    
+    }
   </div>
+
+</div>
+
+<!-- ===== КОЛЕСО ПО ГОДАМ ===== -->
+<div class="wheel-strip">
+  @for (d of decades; track d) {
+    <button
+      class="decade-btn"
+      [class.active]="$selectedDecade() === d"
+      (click)="setDecade(d)">
+      {{ d === decadeFilter.ALL ? 'Все' : d }}
+    </button>
+  }
+</div>
+
+<!-- ===== ЗАГОЛОВОК СЕТКИ ===== -->
+<div class="grid-header">
+  <span class="grid-title">
+    @if ($selectedDecade() !== decadeFilter.ALL) {
+      Коллекция · {{ $selectedDecade() }}
+    } @else if ($selectedGenre()) {
+      Коллекция · {{ $selectedGenre() }}
+    } @else if ($selectedType()) {
+      Коллекция · {{ $selectedType() === mediaType.Movie ? 'Фильмы' : $selectedType() === mediaType.Series ? 'Сериалы' : $selectedType() }}
+    } @else {
+      Вся коллекция
+    }
+  </span>
+  <span class="grid-count">· {{ $filtered().length }}</span>
+</div>

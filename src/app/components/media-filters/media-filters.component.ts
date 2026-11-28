@@ -1,5 +1,6 @@
 import { Component, Output, EventEmitter, OnInit, DestroyRef, inject } from '@angular/core';
-import { IFilterOptions, DecadeFilter } from '../../models';
+import { IFilterOptions } from '../../models/filter-options.interface';
+import { DecadeFilter } from '../../models/decade.enum';
 import { FilterService } from '../../services';
 import { FormsModule } from '@angular/forms';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';

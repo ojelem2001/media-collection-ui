@@ -1,0 +1,68 @@
+@if ($error()) {
+  <div class="error-box">{{ $error() }}</div>
+}
+
+<!-- ===== ПЛИТКА ПОДБОРОК ===== -->
+@if (!$activeId()) {
+  @if ($loadingList()) {
+    <div class="loader-container">Загрузка подборок...</div>
+  } @else if ($collections().length === 0) {
+    <div class="empty-box">
+      Кураторских подборок пока нет. Загляни позже.
+    </div>
+  } @else {
+    <div class="curated-grid">
+      @for (c of $collections(); track c.id) {
+        <article class="curated-card" (click)="openCollection(c.id)">
+          <img class="cover" [src]="c.coverUrl" [alt]="c.title" loading="lazy">
+          <div class="content">
+            <span class="tag">Кураторская подборка</span>
+            <h2>{{ c.title }}</h2>
+            <p class="desc">{{ c.description }}</p>
+            <div class="meta-row">
+              <span>{{ c.itemIds.length }} позиций</span>
+              <span>·</span>
+              <span>из твоей коллекции</span>
+            </div>
+          </div>
+        </article>
+      }
+    </div>
+  }
+}
+
+<!-- ===== ДЕТАЛЬ ПОДБОРКИ ===== -->
+@if ($activeId() && $activeCollection(); as active) {
+  <button class="back-link" (click)="backToList()">← Все подборки</button>
+
+  <div class="curated-detail-head">
+    <h1>{{ active.title }}</h1>
+    <p class="desc">{{ active.description }}</p>
+    <div class="fact">
+      <span class="fact-label">Почему это тебе</span>
+      {{ active.fact }}
+    </div>
+  </div>
+
+  @if ($loadingItems()) {
+    <div class="loader-container">Загрузка позиций...</div>
+  } @else if ($activeItems() && $activeItems()!.items.length > 0) {
+    <div class="media-grid">
+      @for (m of $activeItems()!.items; track m.id) {
+        <a class="media-card"
+           [routerLink]="['/', userId, 'media', m.id]"
+           [title]="m.title">
+          <img [src]="m.posterUrl" [alt]="m.title" loading="lazy">
+          <div class="body">
+            <h3>{{ m.title }}</h3>
+            <div class="meta">
+              {{ m.type }} · {{ m.aggregators?.find(x => x.type === aggregatorType.Kinopoisk)?.genres?.join(', ') }} · {{ m.year }}
+            </div>
+          </div>
+        </a>
+      }
+    </div>
+  } @else {
+    <div class="empty-box">В этой подборке пока нет позиций.</div>
+  }
+}

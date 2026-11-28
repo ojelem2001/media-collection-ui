@@ -1,4 +1,7 @@
-import { IUser, ILoginRequest, IAuthResponse, IRegisterRequest } from '../models';
+import { IUser } from '../models/user.interface';
+import { ILoginRequest } from '../models/login-request.interface';
+import { IAuthResponse } from '../models/auth-response.interface';
+import { IRegisterRequest } from '../models/register-request.interface';
 import { AUTH_MOCKS } from '../models/mocks/auth.mocks';
 import { environment } from '../../environments/environment';
 import { BehaviorSubject, Observable, tap, of } from 'rxjs';

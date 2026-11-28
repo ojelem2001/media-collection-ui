@@ -1,5 +1,7 @@
 import { Component, computed, input, inject } from '@angular/core';
-import { IMedia, IFilterOptions } from '../../models';
+import { IMedia } from '../../models/media.interface';
+import { IFilterOptions } from '../../models/filter-options.interface';
+
 import { FilterService } from '../../services';
 import { MediaItemComponent } from '../media-item/media-item.component';
 
