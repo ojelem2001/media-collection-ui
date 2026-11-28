@@ -1498,5 +1498,669 @@ export const TV_SHOWS_MOCKS: IMedia[] =
       "episodes": 92,
       "endYear": 2014
     }
+  },
+  {
+    "title": "Реальные пацаны",
+    "originalTitle": "Blue Mountain State",
+    "year": 2010,
+    "description": "Три парня поступили в университет, который уделяет большое внимание американскому футболу. Троица должна быстро адаптироваться к новой жизни, совмещая футбол, девушек, занятия и безостановочные гулянки.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/6201401/99bef9d9-0b54-4bf9-9379-d04b4b3ab00a/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "490346",
+        "rating": 8.006,
+        "genres": [
+          "комедия",
+          "спорт"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 22,
+      "endYear": 2011
+    }
+  },
+  {
+    "title": "День Шакала",
+    "originalTitle": "The Day of the Jackal",
+    "year": 2024,
+    "description": "Сотрудница британской разведки Бьянка выходит на след наемного убийцы по прозвищу Шакал, который выполняет самые сложные заказы и скрывается от властей, меняя свою внешность.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/9784475/3aac1d5b-a1a8-4bad-8734-71425ac7ae88/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "5461927",
+        "rating": 7.897,
+        "genres": [
+          "боевик",
+          "триллер",
+          "драма",
+          "криминал"
+        ]
+      }
+    ],
+    "seriesInfo": {}
+  },
+  {
+    "title": "Джек Ричер",
+    "originalTitle": "Reacher",
+    "year": 2022,
+    "description": "Джек Ричер, бывший майор военной полиции, посещает небольшой городок, где его арестовывают по подозрению в убийстве. Вскоре местные полицейские понимают, что этот здоровяк с опасной внешностью совсем не тот, кого они ищут, и Ричер предлагает им помощь в поисках настоящих убийц.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10671298/61b570f1-3210-4c8a-b328-c717724648a5/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "1209839",
+        "rating": 7.403,
+        "genres": [
+          "боевик",
+          "детектив",
+          "криминал"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 50
+    }
+  },
+  {
+    "title": "Киностудия",
+    "originalTitle": "The Studio",
+    "year": 2025,
+    "description": "Продюсер Мэтт Ремик получает долгожданное повышение и становится главой кинокомпании Continental Studios. Его первый проект на новой должности — супергеройский дорогостоящий фильм, на который его босс возлагает большие надежды.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4716873/49fa0f44-c8da-4e24-b9bd-8839afb62e5f/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "6579800",
+        "rating": 8.119,
+        "genres": [
+          "комедия"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 35
+    }
+  },
+  {
+    "title": "Тед Лассо",
+    "originalTitle": "Ted Lasso",
+    "year": 2020,
+    "description": "Тренер сборной колледжа Канзаса по американскому футболу Тед Лассо — неисправимый оптимист, всеобщий любимец и звезда YouTube. Новая владелица одного заштатного английского футбольного клуба решает использовать его в своих хитрых планах и предлагает Теду должность главного тренера, рассчитывая, что тот развалит клуб. Ничего не смысля в этом виде спорта, Тед приступает к своим новым обязанностям со всем присущим ему энтузиазмом.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4303601/4e02e368-d5d0-409f-a941-74c39e5db22f/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "1309707",
+        "rating": 8.511,
+        "genres": [
+          "комедия",
+          "спорт"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 30,
+      "endYear": 2026
+    }
+  },
+  {
+    "title": "Форс-мажоры",
+    "originalTitle": "Suits",
+    "year": 2011,
+    "description": "Убегая после неудачной попытки сбыта наркотиков, юрист-самоучка Майк Росс, выдающий себя за выпускника Гарварда, попадает на собеседование к одному из лучших адвокатов по сделкам Нью-Йорка Харви Спектру. \n\nУстав от скучных соискателей, мечтающих «верой и правдой служить букве закона», Харви рискует и нанимает Майка: у парня врожденный талант и фотографическая память. Так рождается один из самых неоднозначных, но, в то же время, и самых блестящих адвокатских тандемов на Манхэттене.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1600647/dbf10d8c-83cf-4822-b99f-23a9704c11b3/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "557806",
+        "rating": 8.547,
+        "genres": [
+          "драма",
+          "комедия"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 43,
+      "endYear": 2019
+    }
+  },
+  {
+    "title": "Задача трёх тел",
+    "originalTitle": "San ti",
+    "year": 2023,
+    "description": "В 2006 году нанотехнолог становится свидетелем череды странных событий в мировой науке — эксперименты на ускорителях частиц дают противоречивые результаты, из-за чего ученые, считая, что предел познания Вселенной достигнут, совершают самоубийства. Герой соглашается участвовать в расследовании, из-за чего ему начинают мерещиться цифры с обратным отсчетом. Военные и спецслужбы приходят к выводу, что кто-то или что-то пытается затормозить научный прогресс на Земле.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10893610/3fa36fac-55b1-464e-8c37-c0441df16b2a/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "4540940",
+        "rating": 7.686,
+        "genres": [
+          "фантастика",
+          "детектив",
+          "триллер",
+          "драма"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 45,
+      "endYear": 2023
+    }
+  },
+  {
+    "title": "Укрытие",
+    "originalTitle": "Silo",
+    "year": 2023,
+    "description": "В недалёком будущем выжившие 10 тысяч человек живут в огромном бункере глубиной в 144 этажа. Люди верят, что мир мёртв, воздух снаружи отравлен и выходить на поверхность смертельно опасно. Всю информацию они получают с помощью огромных экранов, на которые транслируются изображения с внешних камер. День за днём глядя на безжизненный серый пейзаж, обитатели безропотно подчиняются устоявшимся правилам, главное из которых — никогда не выходить из бункера.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10703859/d836e442-f2be-47e5-8a39-16e0308db215/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "4541515",
+        "rating": 7.757,
+        "genres": [
+          "фантастика",
+          "драма",
+          "триллер"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 49
+    }
+  },
+  {
+    "title": "САС: Неизвестные герои",
+    "originalTitle": "SAS Rogue Heroes",
+    "year": 2022,
+    "description": "Северная Африка, 1941 год. Молодой и эксцентричный британский офицер Дэвид Стерлинг, убеждённый в неэффективности традиционных методов ведения войны, предлагает радикальный план формирования нового подразделения для выполнения спецопераций и диверсий в тылу нацистов.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10703959/d19cad98-0c13-4b2f-89c9-a19360a4e067/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "4441587",
+        "rating": 7.371,
+        "genres": [
+          "боевик",
+          "комедия",
+          "военный",
+          "история"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 52
+    }
+  },
+  {
+    "title": "Паук-Нуар",
+    "originalTitle": "Spider-Noir",
+    "year": 2026,
+    "description": "Нью-Йорк, 1930-е. Частный детектив Бен Райлли, который переживает не лучшие времена, сталкивается со своим прошлым. Бену, единственному супергерою в городе, приходится бороться с внутренними демонами и снова стать Человеком-пауком, чтобы спасти мегаполис и себя.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10893610/3fba8635-74c6-49ba-84f3-761af8d4ae25/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "5698586",
+        "rating": 7.421,
+        "genres": [
+          "фильм-нуар",
+          "фантастика",
+          "детектив",
+          "боевик",
+          "криминал"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 45,
+      "endYear": 2026
+    }
+  },
+  {
+    "title": "На углу",
+    "originalTitle": "The Corner",
+    "year": 2000,
+    "description": "Хроники из жизни одной семьи в мире нищеты и наркоторговли Западного Балтимора.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4483445/9044f51c-7dc8-4821-ba17-06e998555725/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "438273",
+        "rating": 7.927,
+        "genres": [
+          "драма",
+          "криминал"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "endYear": 2000
+    }
+  },
+  {
+    "title": "Под знаменем небес",
+    "originalTitle": "Under the Banner of Heaven",
+    "year": 2022,
+    "description": "Вера набожного детектива подвергается испытанию, когда он начинает расследовать жестокое убийство женщины и ее ребенка.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/6201401/07c07e64-6372-4ccf-94d0-084b90847c81/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "601076",
+        "rating": 6.857,
+        "genres": [
+          "триллер",
+          "драма",
+          "криминал",
+          "детектив"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "endYear": 2022
+    }
+  },
+  {
+    "title": "Мы владеем этим городом",
+    "originalTitle": "We Own This City",
+    "year": 2022,
+    "description": "Балтимор, 2017 год. Группа полицейских из отдела по розыску незаконного оружия была обвинена в мошенничестве, вымогательствах и ограблениях.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/6201401/7fc4bc52-a82f-4f6e-aa28-c0df58b0550d/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "4473126",
+        "rating": 7.128,
+        "genres": [
+          "драма",
+          "криминал",
+          "биография"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 60,
+      "endYear": 2022
+    }
+  },
+  {
+    "title": "Северная сторона",
+    "originalTitle": "Northern Exposure",
+    "year": 1990,
+    "description": "Доктор Джоэл Флэшман, выпускник университета, отличник с блестящими перспективами, откомандирован в небольшой северный городок для прохождения практики. По приезде на место Джоэл обнаруживает, что это настоящая «дыра» на карте, не предвещающая ничего хорошего для успешной карьеры. Не теряя времени, Джоэл собирается уехать назад в Нью-Йорк, где его ждет невеста и блестящее будущее. Однако, не все так просто, по контракту, Джоэл обязан отработать здесь несколько лет.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1704946/ad7ddc9e-991d-470e-a197-cd192eafa8e9/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "277675",
+        "rating": 7.777,
+        "genres": [
+          "драма",
+          "комедия"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 43,
+      "endYear": 1995
+    }
+  },
+  {
+    "title": "Оби-Ван Кеноби",
+    "originalTitle": "Obi-Wan Kenobi",
+    "year": 2022,
+    "description": "Джедай Оби-Ван Кеноби присматривает за юным Люком Скайуокером и прячется от охотников Империи во время изгнания на Татуине.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4774061/7ca38913-2fcd-4f3b-ab1a-6f4ebc516655/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "1160046",
+        "rating": 6.233,
+        "genres": [
+          "фантастика",
+          "боевик",
+          "приключения"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 44,
+      "endYear": 2022
+    }
+  },
+  {
+    "title": "Первый брак Джорджи и Мэнди",
+    "originalTitle": "Georgie & Mandy's First Marriage",
+    "year": 2024,
+    "description": "Молодые супруги Джорджи и Мэнди пытаются привыкнуть к взрослой жизни и родительству, а также борются за свои отношения.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10671298/04617a1e-5bef-4f01-9625-f6b29386960f/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "5518151",
+        "rating": 7.605,
+        "genres": [
+          "комедия"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 20
+    }
+  },
+  {
+    "title": "Мужчины в деле",
+    "originalTitle": "Men at Work",
+    "year": 2012,
+    "description": "Главные персонажи сериала - работающий в престижном журнале парень по имени Майло и трое его друзей - Нил, Гиббс и Тайлер. После того, как Майло бросила девушка, они помогают ему справиться с депрессией и обрести уверенность в себе; правда, у самих друзей в личной жизни при этом тоже не все гладко.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1773646/eb08035c-ad6f-468d-b4f2-2ed3b120a11c/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "679843",
+        "rating": 7.621,
+        "genres": [
+          "драма",
+          "мелодрама",
+          "комедия"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 22,
+      "endYear": 2014
+    }
+  },
+  {
+    "title": "Ставка больше, чем жизнь",
+    "originalTitle": "Stawka wieksza niz zycie",
+    "year": 1967,
+    "description": "1941 год... Из немецкого концлагеря совершает побег поляк Станислав Колицкий. Ему удается перейти границу СССР, где начинается его карьера разведчика. Под видом немецкого офицера Ганса Клосса он заброшен в тыл врага.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1777765/8f4df1e3-dc3c-4676-9b7d-1798761ce9b3/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "262317",
+        "rating": 7.827,
+        "genres": [
+          "боевик",
+          "военный"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 55,
+      "endYear": 1970
+    }
+  },
+  {
+    "title": "Это – Англия. Год 1986",
+    "originalTitle": "This Is England '86",
+    "year": 2010,
+    "description": "1986 год. Великобритания. Через 4 года после Фолклендской войны страну ждет новое потрясение.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4303601/64dca5f8-0d4b-4283-abb3-e51476d0d819/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "565746",
+        "rating": 8.05,
+        "genres": [
+          "драма",
+          "комедия",
+          "криминал"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 43,
+      "endYear": 2010
+    }
+  },
+  {
+    "title": "Это – Англия. Год 1988",
+    "originalTitle": "This Is England '88",
+    "year": 2011,
+    "description": "Великобритания. Рождество 1988 года. 2,5 года спустя после событий сериала «Это - Англия» 86'.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1900788/ab2e3ead-97a0-4b75-a030-5f1206ed97ae/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "652585",
+        "rating": 7.905,
+        "genres": [
+          "драма",
+          "комедия",
+          "криминал"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 47,
+      "endYear": 2011
+    }
+  },
+  {
+    "title": "Это – Англия. Год 1990",
+    "originalTitle": "This Is England '90",
+    "year": 2015,
+    "description": "Это самое начало лихих 90-х и все герои попадают в круговорот событий. Келли, Трева, Гаджет и Шон всеми силами пытаются найти себя в жизни и занимаются творчеством, огромную массу своего времени отдавая популярному молодежному музыкальному движению - рейву. А вот Милки и Вуди настроены более серьезно и подумывают об открытии своего бизнеса. Теперь они являются счастливыми обладателями маленького магазина, в котором они заняты продажей скутеров. И в это же время свободу получает Комбо, который отбывал срок заключения. Комбо придется начинать свою жизнь с самого начала. Удастся ли ему встать на правильный путь?",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4774061/cfc3e2e1-4059-4424-b20e-15c5d6842174/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "749388",
+        "rating": 8.076,
+        "genres": [
+          "драма",
+          "комедия",
+          "криминал"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 60,
+      "endYear": 2015
+    }
+  },
+  {
+    "title": "Зайцев + 1",
+    "originalTitle": "Зайцев + 1",
+    "year": 2011,
+    "description": "Саша Зайцев – московский студент. Он похож на миллионы своих сверстников, но при этом очень отличается от окружающих. С одной стороны, у Саши есть очки. А еще у Саши есть вид затюканного «ботаника» и неразделенная любовь. С другой стороны, у Саши  - раздвоение личности. Нет, он не разговаривает сам с собой в шапочке из фольги. Просто если Сашу бьют по голове, он «превращается» в Федора, подозрительно похожего на актера Михаила Галустяна. \n\nФедор, в отличие от Саши, знает, что делать со своими желаниями - немедленно исполнять! Хочется нахамить соседу? Зажать на вечеринке однокурсницу? Угнать джип? Мало, кто решится на такое, но Федор может все.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4716873/2804a4f3-58ed-476d-8e4f-0d9b90c87ae7/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "569825",
+        "rating": 4.472,
+        "genres": [
+          "комедия"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 26,
+      "seasons": 3,
+      "endYear": 2014
+    }
+  },
+  {
+    "title": "Кибердеревня",
+    "originalTitle": "Кибердеревня",
+    "year": 2023,
+    "description": "2100 год. Николай счастливо живет с семьей в кибердеревне на Марсе. Он спокойно ведет роботизированное хозяйство, пока на планету не прилетает руководитель огромной корпорации — Барагозин, который хочет построить на месте деревни новый завод. Николай отправляется в полное опасностей и приключений путешествие до Земли, чтобы спасти свой дом.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10953618/22898033-9a50-4018-9c08-80793dea6df6/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "5019944",
+        "rating": 8.125,
+        "genres": [
+          "приключения",
+          "фантастика",
+          "комедия"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 20,
+      "seasons": 2,
+      "endYear": 2025
+    }
+  },
+  {
+    "title": "Мир! Дружба! Жвачка!",
+    "originalTitle": "Мир! Дружба! Жвачка!",
+    "year": 2020,
+    "description": "1993 год. 14-летний Санька Рябинин живет обычной подростковой жизнью — ищет приключений, пытается защититься от районных хулиганов, не хочет ходить в музыкалку, не знает, как общаться с девчонками и с кого из взрослых брать пример. С одной стороны — честная, но бедная семья с мамой-продавщицей и папой-доцентом, с другой — опасный мир афганского ветерана дяди Алика. А тут еще и девочка Женя, знакомство с которой запускает череду необратимых событий, которые навсегда изменят жизнь Саньки, его семьи и друзей Вовки и Илюши. Сбегая от хулиганов, Санька угоняет машину местного криминального авторитета, и в один миг все меняется. А дальше - разборки со взрослыми кавказцами, ровесниками, между родителями на кухне, со своими пацанами и так далее. Сможет ли он справиться со всеми проблемами, оказавшись в самом сердце событий? Удастся ли ему спасти семью и понять, наконец, – кто он? Понятно только одно – жизнь уже не будет такой как прежде. Ни для самого Саньки, ни для всей России.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4774061/47eebe97-9498-4ec9-8e52-3f6330424ede/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "1306638",
+        "rating": 8.134,
+        "genres": [
+          "драма",
+          "комедия",
+          "криминал"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 24,
+      "seasons": 3,
+      "endYear": 2023
+    }
+  },
+  {
+    "title": "Секс. До и после",
+    "originalTitle": "Секс. До и после",
+    "year": 2023,
+    "description": "О том, что приводит к сексу, и что происходит сразу после него. В одной из новелл парень соглашается завести ребенка со своей лучшей подругой, не подозревая о ее коварном плане. В другой — случайное знакомство заставляет веганку задуматься, не противоречит ли секс ее убеждениям. А спор двух незнакомцев о феминизме решается в постели, где женщина не собирается оставаться в долгу перед мужчиной. Герои историй рассказывают не о сексе, а о том, что его окружает.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/9784475/230bca87-6e7d-48c3-9910-6b04e5e47206/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "5249437",
+        "rating": 7.368,
+        "genres": [
+          "драма",
+          "комедия"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 26,
+      "seasons": 2,
+      "endYear": 2026
+    }
+  },
+  {
+    "title": "Обратная сторона Луны",
+    "originalTitle": "Обратная сторона Луны",
+    "year": 2012,
+    "description": "Капитан московской полиции Михаил Соловьев расследует дело маньяка по кличке Рыжий. В день, когда должно состояться задержание, преступник сбивает Соловьева, а когда тот приходит в себя, то оказывается в Москве 1979 года, в погонах своего отца, старшего лейтенанта милиции. Михаил пытается разобраться, как ему вернуться в настоящее время, и попутно разыскивает Рыжего, который вместе с ним перенесся во времени.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1629390/dd8d80f6-f58e-4676-9758-a6feb13d8cef/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "622652",
+        "rating": 7.731,
+        "genres": [
+          "фантастика",
+          "триллер",
+          "драма",
+          "криминал",
+          "детектив"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 32,
+      "seasons": 2,
+      "endYear": 2016
+    }
+  },
+  {
+    "title": "Строго на юг",
+    "originalTitle": "Due South",
+    "year": 1994,
+    "description": "Бентон Фрейзер приехал в Чикаго, пытаясь найти убийц своего отца. После того, как расследование завершилось, он решил оглядеться и устроился на работу в Канадское консульство….",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1900788/88537637-6c2e-438c-87b7-ff3e4b5cde90/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "251702",
+        "rating": 8.004,
+        "genres": [
+          "драма",
+          "комедия",
+          "криминал",
+          "приключения"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 43,
+      "seasons": 4,
+      "endYear": 1999
+    }
+  },
+  {
+    "title": "Камбэк",
+    "originalTitle": "Камбэк",
+    "year": 2025,
+    "description": "Нижний Новгород, начало 2000-х. В телефонах — только звонки и «змейка», во дворах качают под Дельфина и Hi-Fi, а богатые чаще всего связаны с криминалом. Трое школьных друзей — Юра, Птаха и Олег — решают выручить одноклассницу Дашу, но вместо этого вляпываются в серьёзные неприятности. \nИ неожиданно их спасает бездомный по прозвищу Компот. Он скитается в поисках заработка, его подкармливают в школьной столовой, а сам он ничего не помнит о своём прошлом — однажды он просто очнулся после тяжелых травм. Ребята понимают: этот человек спас им жизнь, и теперь они хотят раскопать тайну Компота и помочь ему вернуть себя настоящего.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10893610/39a9d0fb-844a-4faa-9eb0-9cc162189f38/600x900",
+    "type": MediaType.Series,
+    "aggregators": [
+      {
+        "type": AggregatorType.Kinopoisk,
+        "id": "6605654",
+        "rating": 8.078,
+        "genres": [
+          "драма",
+          "триллер"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes":8,
+	  "seasons": 1,
+      "endYear": 2025
+    }
   }
 ];
