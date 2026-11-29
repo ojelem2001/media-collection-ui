@@ -36,7 +36,14 @@ export const TV_SHOWS_MOCKS: IMedia[] =
     "seriesInfo": {
       "seasons": 5,
       "episodes": 111,
-      "endYear": 1989
+      "endYear": 1989,
+      "seasonDetails": [
+        { "number": 1, "year": 1984, "endYear": 1985, "episodes": 22, "description": "Первый сезон.", "posterUrl": "https://resizing.flixster.com/e9eUsEHrrGMruRp-qMFoev2yfko=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183928_i_v9_ab.jpg" },
+        { "number": 2, "year": 1985, "endYear": 1986, "episodes": 23, "description": "Второй сезон.", "posterUrl": "https://resizing.flixster.com/e9eUsEHrrGMruRp-qMFoev2yfko=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183928_i_v9_ab.jpg" },
+        { "number": 3, "year": 1986, "endYear": 1987, "episodes": 24, "description": "Третий сезон.", "posterUrl": "https://resizing.flixster.com/e9eUsEHrrGMruRp-qMFoev2yfko=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183928_i_v9_ab.jpg" },
+        { "number": 4, "year": 1987, "endYear": 1988, "episodes": 22, "description": "Четвёртый сезон.", "posterUrl": "https://resizing.flixster.com/e9eUsEHrrGMruRp-qMFoev2yfko=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183928_i_v9_ab.jpg" },
+        { "number": 5, "year": 1988, "endYear": 1989, "episodes": 20, "description": "Пятый сезон.", "posterUrl": "https://resizing.flixster.com/e9eUsEHrrGMruRp-qMFoev2yfko=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183928_i_v9_ab.jpg" }
+      ]
     }
   },
   {

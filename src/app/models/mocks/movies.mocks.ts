@@ -677,6 +677,7 @@ export const MOVIES_MOCKS: IMedia[] =
     ]
   },
   {
+    "id": "e33ade56-1121-507e-87e5-fed781b27ec6",
     "title": "Адвокат дьявола",
     "originalTitle": "The Devil's Advocate",
     "year": 1997,

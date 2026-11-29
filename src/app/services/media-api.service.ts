@@ -1,4 +1,4 @@
-import { Injectable, } from '@angular/core';
+import { Injectable } from '@angular/core';
 import { IMedia } from '../models/media.interface';
 import { ICuratedCollection } from '../models/curated-collection.interface';
 import { ICuratedCollectionItems } from '../models/curated-collection-items.interface';
@@ -11,19 +11,31 @@ import { Observable, of } from 'rxjs';
 @Injectable({
   providedIn: 'root'
 })
-export class MediaService {
+export class MediaApiService {
   constructor(private http: HttpClient) {}
 
- getMedia(userId: string): Observable<IMedia[]> {
-   const url = `${environment.apiUrl}/api/users/${userId}/media`;
-    return of(MEDIA_MOCKS)
-  };
+  getMedia(userId: string): Observable<IMedia[]> {
+    const url = `${environment.apiUrl}/api/users/${userId}/media`;
+    
+    // В моковом режиме используем MOCKS, в продакшене делаем запрос
+    if (environment.useMocks) {
+      return of(MEDIA_MOCKS);
+    }
+    
+    return this.http.get<IMedia[]>(url);
+  }
   
   getCuratedMedia(userId: string): Observable<ICuratedCollection[]> {
-   const url = `${environment.apiUrl}/api/users/${userId}curated`;
-    return of(CURATED_MOCKS)};
+    if (environment.useMocks) {
+      return of(CURATED_MOCKS);
+    }
+    return this.http.get<ICuratedCollection[]>(`${environment.apiUrl}/api/users/${userId}/curated`);
+  }
   
   getCollectionItems(userId: string, collectionId: string): Observable<ICuratedCollectionItems> {
-   const url = `${environment.apiUrl}/api/users/${userId}curated/${collectionId}/items`;
-    return of(getCuratedItems(collectionId))};
+    if (environment.useMocks) {
+      return of(getCuratedItems(collectionId));
+    }
+    return this.http.get<ICuratedCollectionItems>(`${environment.apiUrl}/api/users/${userId}/curated/${collectionId}/items`);
+  }
 }

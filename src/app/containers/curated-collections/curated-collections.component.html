@@ -7,14 +7,19 @@
   @if ($loadingList()) {
     <div class="loader-container">Загрузка подборок...</div>
   } @else if ($collections().length === 0) {
-    <div class="empty-box">
-      Кураторских подборок пока нет. Загляни позже.
-    </div>
+    <div class="empty-box">Кураторских подборок пока нет. Загляни позже.</div>
   } @else {
     <div class="curated-grid">
       @for (c of $collections(); track c.id) {
         <article class="curated-card" (click)="openCollection(c.id)">
-          <img class="cover" [src]="c.coverUrl" [alt]="c.title" loading="lazy">
+          <div class="cover-collage">
+            @for (poster of (postersByCollection()[c.id] || []).slice(0, 4); track poster) {
+              <img [src]="poster" [alt]="c.title" loading="lazy">
+            }
+            @if ((postersByCollection()[c.id] || []).length < 4) {
+              <div class="cover-fill"></div>
+            }
+          </div>
           <div class="content">
             <span class="tag">Кураторская подборка</span>
             <h2>{{ c.title }}</h2>

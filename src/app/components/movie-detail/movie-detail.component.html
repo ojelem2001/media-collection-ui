@@ -1,0 +1,47 @@
+<div class="movie-detail">
+
+  <section class="movie-head">
+    <div class="poster-wrap">
+      @if (media.posterUrl) {
+        <img class="poster" [src]="media.posterUrl" [alt]="media.title" loading="lazy">
+      } @else {
+        <div class="poster poster-placeholder">Нет постера</div>
+      }
+    </div>
+
+    <div class="info">
+      <h1 class="title">{{ media.title }}</h1>
+      @if (media.originalTitle && media.originalTitle !== media.title) {
+        <div class="original-title">{{ media.originalTitle }}</div>
+      }
+
+      <div class="meta-row">
+        <span class="year">{{ yearLabel() }}</span>
+      </div>
+
+      @if (genres().length) {
+        <div class="genres">
+          @for (g of genres(); track g) {
+            <span class="genre">{{ g }}</span>
+          }
+        </div>
+      }
+
+      @if (ratings().length) {
+        <div class="ratings">
+          @for (r of ratings(); track r.type) {
+            <span class="rating">
+              <span class="rating-label">{{ r.label }}</span>
+              <span class="rating-value">{{ r.rating }}</span>
+            </span>
+          }
+        </div>
+      }
+
+      @if (description()) {
+        <p class="description">{{ description() }}</p>
+      }
+    </div>
+  </section>
+
+</div>

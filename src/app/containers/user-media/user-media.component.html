@@ -1,28 +1,18 @@
+<app-media-filters
+  [compact]="true"
+  (filterChange)="onFiltersChanged($event)">
+</app-media-filters>
+
 @if ($error()) {
-  <div class="error-box">{{ $error() }}</div>
-}
-
-<app-media-filters />
-
-<!-- ===== СЕТКА ===== -->
-@if ($loading()) {
+  <div class="error-message">{{ $error() }}</div>
+} @else if ($loading()) {
   <div class="loader-container">Загрузка коллекции...</div>
-} @else if ($filtered().length === 0) {
-  <div class="empty-box">Ничего не найдено. Попробуйте изменить фильтры.</div>
+} @else if (filteredMedia().length === 0) {
+  <div class="empty-state">Ничего не найдено</div>
 } @else {
-  <div class="media-grid">
-    @for (m of $filtered(); track m.id) {
-      <a class="media-card"
-         [routerLink]="['/', userId, 'media', m.id]"
-         [title]="m.title">
-        <img [src]="m.posterUrl" [alt]="m.title" loading="lazy">
-        <div class="body">
-          <h3>{{ m.title }}</h3>
-          <div class="meta">
-            {{ m.type }} · {{ m.aggregators?.find(x => x.type === aggregatorType.Kinopoisk)?.genres?.join(', ') }} · {{ m.year }}
-          </div>
-        </div>
-      </a>
-    }
-  </div>
+  <app-media-list
+    [userId]="userId"
+    [medias]="filteredMedia()"
+    [filters]="currentFilters()">
+  </app-media-list>
 }

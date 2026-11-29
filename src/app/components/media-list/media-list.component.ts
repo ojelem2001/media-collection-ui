@@ -1,4 +1,5 @@
-import { Component, computed, input, inject } from '@angular/core';
+import { Component, computed, input, inject, Input } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { IMedia } from '../../models/media.interface';
 import { IFilterOptions } from '../../models/filter-options.interface';
 
@@ -8,11 +9,13 @@ import { MediaItemComponent } from '../media-item/media-item.component';
 @Component({
   selector: 'app-media-list',
   standalone: true,
-  imports:[MediaItemComponent],
+  imports:[MediaItemComponent, RouterLink ],
   templateUrl: './media-list.component.html',
   styleUrls: ['./media-list.component.scss']
 })
 export class MediaListComponent {
+  @Input() userId: string | null = null;
+
   $filters = input.required<IFilterOptions | undefined>({ alias: "filters"});
   $medias = input.required<IMedia[]>({ alias: "medias"});
   

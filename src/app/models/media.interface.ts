@@ -1,6 +1,6 @@
 import { MediaType } from './media.enum';
 import { IMediaPlatform } from './media-platform.interface';
-import { ISeriesModel } from './series.interface';
+import { ISeriesInfo } from './series-info.interface';
 
 export interface IMedia {
   id?: string;
@@ -11,7 +11,7 @@ export interface IMedia {
   posterUrl: string;
   aggregators: IMediaPlatform[],
   type: MediaType;
-  seriesInfo?: ISeriesModel | null,
+  seriesInfo?: ISeriesInfo | null,
   seasons?: number;
   episodes?: number;
   filePath?: string; // Путь к файлу на диске

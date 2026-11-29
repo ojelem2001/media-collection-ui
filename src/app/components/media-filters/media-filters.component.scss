@@ -1,64 +1,177 @@
+.filters-main {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0 var(--page-gutter);
+  margin-top: 16px;
+}
 
-
-.pick-toolbar {
+/* --- Одна строка: поиск, декады, тип, жанр, сброс --- */
+.filters-row {
   display: flex;
   gap: 8px;
   align-items: center;
   flex-wrap: wrap;
 }
 
-.filters-main {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.search-wrapper {
-  width: 100%;
-}
-
-.filters-row {
-  display: flex;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-
 .filter-group {
   display: flex;
   align-items: center;
-  gap: 10px;
-  
+  gap: 6px;
+  flex-shrink: 0;
+
   label {
     font-weight: 500;
     white-space: nowrap;
+    font-size: 13px;
+    color: var(--text-secondary);
   }
-  
+
   select, input {
-    padding: 8px 12px;
-    border-radius: 4px;
-    border: 1px solid var(--text-secondary);
-    background: var(--bg-primary);
+    padding: 7px 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: var(--bg-secondary);
     color: var(--text-primary);
-    min-width: 150px;
+    font-size: 13px;
+    font-family: inherit;
   }
 }
 
-.search-group input {
-  width: 100%;
-  max-width: 500px;
-}
+/* Поиск — фиксированная, короткая */
+.search-group {
+  flex: 0 0 400px;
+  max-width: 400px;
 
-@media (max-width: 768px) { 
-  .filters-row {
-    flex-direction: column;
-    gap: 12px;
-  }
-  
-  .filter-group {
+  input {
     width: 100%;
-    
-    select, input {
-      width: 100%;
-    }
+    min-width: 0;
+  }
+}
+
+/* Декады — по центру свободного места */
+.decades-inline {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  flex: 1 1 auto;
+  justify-content: center;
+  min-width: 0;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar { display: none; }
+}
+
+.decade-btn {
+  flex-shrink: 0;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: none;
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.2s;
+  white-space: nowrap;
+
+  &:hover {
+    border-color: rgba(255, 255, 255, 0.35);
+    color: var(--text-primary);
+  }
+
+  &.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+}
+
+.reset-btn {
+  flex-shrink: 0;
+  margin-left: auto;
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: none;
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+
+  &:hover {
+    border-color: rgba(255, 255, 255, 0.4);
+    color: var(--text-primary);
+  }
+}
+
+/* --- Годы по центру --- */
+.years-wheel {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 4px 0 8px;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar { display: none; }
+}
+
+.year-btn {
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.25s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:hover {
+    border-color: rgba(255, 255, 255, 0.35);
+    transform: translateY(-2px);
+  }
+
+  &.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+    transform: scale(1.1);
+    box-shadow: 0 0 0 4px rgba(var(--accent-rgb), 0.15);
+  }
+}
+
+/* --- Мобиле --- */
+@media (max-width: 900px) {
+  .search-group {
+    flex: 1 1 100%;
+    max-width: none;
+  }
+  .decades-inline {
+    flex: 1 1 100%;
+    justify-content: flex-start;
+    order: 5;
+  }
+  .reset-btn {
+    order: 6;
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .filter-group {
+    flex: 1 1 auto;
+  }
+  .years-wheel {
+    justify-content: flex-start;
   }
 }

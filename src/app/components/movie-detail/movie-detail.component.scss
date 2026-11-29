@@ -1,0 +1,143 @@
+:host {
+  display: block;
+}
+
+.movie-detail {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 20px var(--page-gutter) 60px;
+}
+
+.movie-head {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.poster-wrap {
+  width: 100%;
+}
+
+.poster {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 12px;
+  background: var(--bg-secondary);
+  box-shadow: var(--card-shadow);
+  display: block;
+}
+
+.poster-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  font-size: 13px;
+  text-align: center;
+  padding: 20px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--text-primary);
+  line-height: 1.15;
+}
+
+.original-title {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  font-style: italic;
+  opacity: 0.8;
+}
+
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.year {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.genre {
+  background: var(--bg-secondary);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--text-secondary);
+  border-radius: 100px;
+  padding: 3px 10px;
+  font-size: 12px;
+}
+
+.ratings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 2px;
+}
+
+.rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+
+  .rating-label {
+    color: var(--text-secondary);
+    font-size: 12px;
+  }
+
+  .rating-value {
+    color: var(--text-primary);
+    font-weight: 700;
+  }
+}
+
+.description {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 900px) {
+  .movie-head {
+    grid-template-columns: 200px 1fr;
+    gap: 20px;
+  }
+  .title { font-size: 1.6rem; }
+}
+
+@media (max-width: 600px) {
+  .movie-head {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .poster-wrap {
+    max-width: 220px;
+    margin: 0 auto;
+  }
+  .info { align-items: center; }
+  .meta-row, .genres, .ratings { justify-content: center; }
+}

@@ -3,7 +3,11 @@
 } @else {
   <div class="media-grid">
     @for (media of $filtered(); track media.id;) {
-      <app-media-item [media]="media"></app-media-item>
+      <a class="media-card"
+        [routerLink]="['/', userId, 'media', media.id]"
+        [title]="media.title">
+        <app-media-item [media]="media"></app-media-item>
+      </a>
     }
   </div>
 }

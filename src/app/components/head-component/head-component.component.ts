@@ -1,33 +1,46 @@
-import { isPlatformServer, isPlatformBrowser } from '@angular/common';
-import { Component, Inject, PLATFORM_ID, OnInit, signal } from '@angular/core';
-import { Observable } from 'rxjs';
-import { AuthService } from '../../services';
-import { MediaType } from '../../models/media.enum';
-import { IFilterOptions } from '../../models/filter-options.interface';
-import { IUser } from '../../models/user.interface';
-import { ActivatedRoute, RouterLink } from '@angular/router';          // ← RouterLink
-import { ThemeSwitcherComponent } from '../../components/theme-switcher/theme-switcher.component';
-import { MediaFiltersComponent } from '../../components/media-filters/media-filters.component';
+import { Component, Inject, PLATFORM_ID, OnInit, OnDestroy, signal } from '@angular/core';
+import { isPlatformBrowser } from '@angular/common';
+import { Router, NavigationEnd, RouterLink, RouterLinkActive } from '@angular/router';
+import { filter, Subscription, startWith } from 'rxjs';
 import { AuthFormComponent } from '../auth/auth-form/auth-form.component';
+import { ThemeSwitcherComponent } from '../theme-switcher/theme-switcher.component';
 
 @Component({
   selector: 'app-head',
   standalone: true,
-  imports: [
-    RouterLink,
-    ThemeSwitcherComponent,
-    MediaFiltersComponent,
-    AuthFormComponent
-  ],
+  imports: [RouterLink, RouterLinkActive, AuthFormComponent, ThemeSwitcherComponent],
   templateUrl: './head-component.component.html',
   styleUrls: ['./head-component.component.scss']
 })
-export class HeadComponent {
-   isBrowser = false; 
+export class HeadComponent implements OnInit, OnDestroy {
+  readonly userId = signal<string | null>(null);
+  readonly isBrowser: boolean;
+  private sub?: Subscription;
 
   constructor(
-    @Inject(PLATFORM_ID) platformId: Object
+    @Inject(PLATFORM_ID) platformId: Object,
+    private router: Router
   ) {
     this.isBrowser = isPlatformBrowser(platformId);
+  }
+
+  ngOnInit(): void {
+    this.syncUserId(this.router.url);
+
+    this.sub = this.router.events
+      .pipe(
+        filter(e => e instanceof NavigationEnd),
+        startWith(null)
+      )
+      .subscribe(() => this.syncUserId(this.router.url));
+  }
+
+  ngOnDestroy(): void {
+    this.sub?.unsubscribe();
+  }
+
+  private syncUserId(url: string): void {
+    const first = url.split('?')[0].split('#')[0].split('/').filter(Boolean)[0];
+    this.userId.set(!first || first === 'register' ? null : first);
   }
 }

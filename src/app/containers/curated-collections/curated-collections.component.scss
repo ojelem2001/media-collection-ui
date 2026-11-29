@@ -1,3 +1,20 @@
+:host {
+  display: block;
+}
+
+/* Контейнер по центру */
+.curated-grid,
+.curated-detail-head,
+.media-grid,
+.back-link,
+.loader-container,
+.empty-box,
+.error-box {
+  max-width: 1080px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .curated-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -21,12 +38,29 @@
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
   }
 
-  .cover {
+  /* --- Коллаж из постеров --- */
+  .cover-collage {
+    position: relative;
     width: 100%;
     aspect-ratio: 16 / 10;
-    object-fit: cover;
-    display: block;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 1px;
     background: var(--bg-primary);
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* если постеров меньше 4 — добиваем фоном */
+    .cover-fill {
+      background: var(--bg-primary);
+    }
   }
 
   .content {
@@ -85,7 +119,8 @@
   cursor: pointer;
   font-family: inherit;
   padding: 0;
-  margin: 20px 20px 16px;
+  margin: 20px auto 16px;
+  max-width: 1080px;
 
   &:hover { color: var(--text-primary); }
 }
@@ -130,7 +165,7 @@
   }
 }
 
-/* --- Сетка позиций (совместима с media-list) --- */
+/* --- Сетка позиций --- */
 .media-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -161,9 +196,7 @@
     background: var(--bg-primary);
   }
 
-  .body {
-    padding: 10px 12px;
-  }
+  .body { padding: 10px 12px; }
 
   h3 {
     font-size: 14px;
@@ -189,7 +222,6 @@
 .empty-box,
 .error-box {
   padding: 24px;
-  margin: 20px;
   border-radius: 8px;
   background: var(--bg-secondary);
   color: var(--text-secondary);
@@ -208,8 +240,5 @@
     padding: 16px;
     gap: 12px;
   }
-
-  .curated-card .content {
-    padding: 14px;
-  }
+  .curated-card .content { padding: 14px; }
 }

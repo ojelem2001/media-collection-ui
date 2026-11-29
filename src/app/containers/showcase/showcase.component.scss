@@ -7,30 +7,30 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 40px;
-  padding: 60px 40px;
+  gap: 32px;
+  padding: 36px 28px;
   background: var(--bg-secondary);
   border-radius: 12px;
-  margin: 20px;
-  min-height: 380px;
+  margin: 16px var(--page-gutter);
+  box-shadow: var(--card-shadow);
 }
 
 .hero-content {
-  flex: 1;
+  flex: 1 1 480px;
   max-width: 560px;
 
   h1 {
-    font-size: 2.5rem;
-    margin: 0 0 16px;
+    font-size: 2.1rem;
+    margin: 0 0 12px;
     color: var(--text-primary);
     line-height: 1.15;
   }
 
   p {
-    font-size: 1.1rem;
+    font-size: 1rem;
     color: var(--text-secondary);
     line-height: 1.6;
-    margin: 0 0 28px;
+    margin: 0 0 22px;
   }
 }
 
@@ -42,9 +42,9 @@
 
 .btn-primary,
 .btn-secondary {
-  padding: 14px 28px;
+  padding: 12px 24px;
   border-radius: 8px;
-  font-size: 1rem;
+  font-size: 0.95rem;
   font-weight: 600;
   cursor: pointer;
   text-decoration: none;
@@ -69,15 +69,15 @@
 }
 
 .hero-preview {
-  flex: 1;
+  flex: 1 1 320px;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
-  max-width: 400px;
+  gap: 12px;
+  max-width: 360px;
 
   img {
     width: 100%;
-    height: 200px;
+    height: 160px;
     object-fit: cover;
     border-radius: 8px;
     box-shadow: var(--card-shadow);
@@ -89,56 +89,51 @@
 
 /* ====== Showcase ====== */
 .showcase {
-  padding: 40px 40px 60px;
-  margin: 0 20px 20px;
+  padding: 24px var(--page-gutter) 40px;
+  margin: 0;
 
   h2 {
-    font-size: 1.8rem;
-    margin: 0 0 8px;
+    font-size: 1.5rem;
+    margin: 0 0 6px;
     color: var(--text-primary);
   }
 }
 
 .showcase-subtitle {
   color: var(--text-secondary);
-  margin: 0 0 24px;
+  margin: 0 0 18px;
+  font-size: 0.95rem;
 }
 
 .showcase-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 20px;
-}
-
-.showcase-cta {
-  display: flex;
-  justify-content: center;
-  margin-top: 32px;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 16px;
 }
 
 /* ====== Адаптив ====== */
 @media (max-width: 900px) {
   .hero {
     flex-direction: column;
-    padding: 40px 20px;
+    padding: 28px 20px;
     text-align: center;
   }
 
-  .hero-actions {
-    justify-content: center;
-  }
+  .hero-actions { justify-content: center; }
 
   .hero-preview {
     max-width: 100%;
     width: 100%;
   }
 
-  .showcase {
-    padding: 30px 20px;
-  }
+  .showcase { padding: 20px 16px 32px; }
 }
 
-@media (max-width: 480px) {
-  .hero h1 { font-size: 1.8rem; }
-  .hero-preview img { height: 160px; }
+@media (max-width: 600px) {
+  .hero-content h1 { font-size: 1.6rem; }
+  .hero-preview img { height: 130px; }
+  .showcase-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 12px;
+  }
 }

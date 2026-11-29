@@ -5,11 +5,12 @@ import { MEDIA_MOCKS } from '../../models/mocks/media.mocks';
 import { MediaItemComponent } from '../../components/media-item/media-item.component';
 import { isPlatformBrowser } from '@angular/common';
 import { DEMO_CONFIG } from '../../config/demo.config';
+import { HeadComponent } from '../../components/head-component/head-component.component';
 
 @Component({
   selector: 'app-showcase',
   standalone: true,
-  imports: [RouterLink, MediaItemComponent],
+  imports: [RouterLink, MediaItemComponent, HeadComponent],
   templateUrl: './showcase.component.html',
   styleUrls: ['./showcase.component.scss']
 })

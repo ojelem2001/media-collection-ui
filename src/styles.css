@@ -1,46 +1,62 @@
-/* Общие переменные */
 :root {
+  --bg-primary: #141414;
+  --bg-secondary: #222;
+  --text-primary: #e5e5e5;
+  --text-secondary: #b3b3b3;
+  --card-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+  --play-bg: #e50914;
+  --accent: #e50914;
+  --accent-rgb: 229, 9, 20;
   --transition: all 0.3s ease;
+  --page-gutter: 20px;
+  --head-height: 64px;
 }
 
-/* Базовые стили */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
 body {
   background: var(--bg-primary);
   color: var(--text-primary);
   font-family: 'Roboto', sans-serif;
   transition: var(--transition);
-  margin: 0;
   min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
 }
 
-button.primary {
-  background: var(--accent);
-  color: white;
-  border: none;
-  padding: 8px 16px;
-  border-radius: 4px;
-  cursor: pointer;
+.container {
+  padding: 0;
+  max-width: 100%;
 }
 
-/* Тема Netflix (тёмная) */
 .netflix-theme {
-  --bg-primary: #141414 !important;
+  --bg-primary: #141414;
   --bg-secondary: #222;
   --text-primary: #e5e5e5;
   --text-secondary: #b3b3b3;
   --card-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
-  --play-bg:  #e50914;
-  --accent: #e50914; --accent-rgb: 229, 9, 20;
+  --play-bg: #e50914;
+  --accent: #e50914;
+  --accent-rgb: 229, 9, 20;
 }
 
-/* Тема Letterboxd (светлая) */
 .letterboxd-theme {
   --bg-primary: #f8f9fa;
   --bg-secondary: #ffffff;
   --text-primary: #212529;
   --text-secondary: #495057;
-  --accent: #00a862;
   --card-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
   --play-bg: #212529;
-  --accent: #00a862; --accent-rgb: 0, 168, 98;
+  --accent: #00a862;
+  --accent-rgb: 0, 168, 98;
 }

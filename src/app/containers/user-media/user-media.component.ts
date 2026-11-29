@@ -1,101 +1,82 @@
-// components/pick-yourself/pick-yourself.component.ts
-import {
-  Component, OnInit, inject, signal, computed, DestroyRef
-} from '@angular/core';
-import { CommonModule } from '@angular/common';
-import { FormsModule } from '@angular/forms';
-import { ActivatedRoute, RouterLink } from '@angular/router';
+import { Component, OnInit, inject, signal, computed, DestroyRef, PLATFORM_ID } from '@angular/core';
+import { CommonModule, isPlatformBrowser } from '@angular/common';
+import { ActivatedRoute } from '@angular/router';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
-import { catchError, of } from 'rxjs';
+import { catchError, of, shareReplay } from 'rxjs';
+import { ThemeService } from '../../services/theme.service';
 
-import { MediaService, FilterService } from '../../services';
-import { IMedia } from '../../models/media.interface';
-import { MediaType } from '../../models/media.enum';
-import { DecadeFilter } from '../../models/decade.enum';
-import { AggregatorType } from '../../models/aggregator.enum';
+import { IMedia, IFilterOptions, DecadeFilter, MediaType } from '../../models';
+import { DEFAULT_FILTER_OPTIONS } from '../../models/filter-options.interface';
+import { FilterService } from '../../services/filter.service';
+import { MediaApiService } from '../../services/media-api.service';
 import { MediaFiltersComponent } from '../../components/media-filters/media-filters.component';
+import { MediaListComponent } from '../../components/media-list/media-list.component';
+import { HeadComponent } from '../../components/head-component/head-component.component';
 
 @Component({
   selector: 'app-user-media',
   standalone: true,
-  imports: [CommonModule, FormsModule, RouterLink, MediaFiltersComponent ],
+  imports: [CommonModule, MediaFiltersComponent, MediaListComponent, HeadComponent],
   templateUrl: './user-media.component.html',
   styleUrls: ['./user-media.component.scss']
 })
 export class UserMediaComponent implements OnInit {
   private route = inject(ActivatedRoute);
-  private mediaService = inject(MediaService);
+  private mediaService = inject(MediaApiService);
   private filterService = inject(FilterService);
+  private themeService = inject(ThemeService);
+  private platformId = inject(PLATFORM_ID);
   private destroyRef = inject(DestroyRef);
 
-  // ---------- Состояние ----------
+  readonly isBrowser = isPlatformBrowser(this.platformId);
+
+  // Состояние
   readonly $loading = signal(false);
   readonly $error = signal<string | null>(null);
   readonly $allMedia = signal<IMedia[]>([]);
+  
+  // Фильтры - текущие значения
+  readonly currentFilters = signal<IFilterOptions>({ ...DEFAULT_FILTER_OPTIONS });
 
-  // Фильтры
-  readonly $searchQuery = signal('');
-  readonly $selectedType = signal<MediaType | ''>('');
-  readonly $selectedGenre = signal('');
-  readonly $selectedDecade = signal<DecadeFilter>(DecadeFilter.ALL);
-
-  // Доступные опции из FilterService
-  readonly $availableGenres = signal<string[]>([]);
-  readonly $availableYears = signal<number[]>([]);
-
-  // Десятилетия для колеса
-  readonly decades = [
-    DecadeFilter.ALL, DecadeFilter.Y1950, DecadeFilter.Y1960,
-    DecadeFilter.Y1970, DecadeFilter.Y1980, DecadeFilter.Y1990,
-    DecadeFilter.Y2000, DecadeFilter.Y2010, DecadeFilter.Y2020
-  ];
-
-  readonly mediaType = MediaType;
-  readonly decadeFilter = DecadeFilter;
-  readonly aggregatorType = AggregatorType;
-
-  // Итоговый список
-  readonly $filtered = computed(() => {
+  // Итоговый список с учётом фильтрации
+  readonly filteredMedia = computed(() => {
     let result = this.$allMedia();
+    const filters = this.currentFilters();
 
-    const type = this.$selectedType();
-    if (type) {
-      result = result.filter(m => m.type === type);
+    if (filters.type) {
+      result = result.filter(m => m.type === filters.type);
     }
 
-    const genre = this.$selectedGenre();
-    if (genre) {
-      result = this.filterService.filterByGenre(result, genre);
-    }
+  if (filters.genre) {
+    result = this.filterService.filterByGenre(result, filters.genre);
+  }
 
-    const decade = this.$selectedDecade();
-    if (decade !== DecadeFilter.ALL) {
-      result = this.filterService.filterByDecade(result, decade);
-    }
+  if (filters.decades !== DecadeFilter.ALL) {
+    result = this.filterService.filterByDecade(result, filters.decades);
+  }
 
-    const query = this.$searchQuery().trim();
-    if (query) {
-      result = this.filterService.filterBySearch(result, query);
-    }
+  if (filters.year) {
+    result = result.filter(m => m.year === filters.year);
+  }
 
-    return [...result].sort((a, b) =>
-      a.title.toLowerCase().localeCompare(b.title.toLowerCase())
-    );
-  });
+  if (filters.searchQuery.trim()) {
+    result = this.filterService.filterBySearch(result, filters.searchQuery);
+  }
 
-  readonly $hasFilters = computed(() =>
-    !!this.$searchQuery().trim() ||
-    !!this.$selectedType() ||
-    !!this.$selectedGenre() ||
-    this.$selectedDecade() !== DecadeFilter.ALL
+  return [...result].sort((a, b) =>
+    a.title.toLowerCase().localeCompare(b.title.toLowerCase())
   );
+});
 
   // userId из родительского маршрута
   get userId(): string | null {
     return this.route.parent?.snapshot.paramMap.get('userId') ?? null;
   }
 
-  // ---------- Жизненный цикл ----------
+  // Типы для шаблона
+  readonly mediaType = MediaType;
+  readonly decadeFilter = DecadeFilter;
+
   ngOnInit(): void {
     const userId = this.userId;
     if (!userId) {
@@ -103,48 +84,39 @@ export class UserMediaComponent implements OnInit {
       return;
     }
 
+    this.loadMedia(userId);
+  }
+
+  private loadMedia(userId: string): void {
     this.$loading.set(true);
     this.$error.set(null);
 
-    this.mediaService
-      .getMedia(userId)
-      .pipe(
-        catchError(() => {
-          this.$error.set('Не удалось загрузить коллекцию');
-          this.$loading.set(false);
-          return of([]);
-        }),
-        takeUntilDestroyed(this.destroyRef)
-      )
-      .subscribe(media => {
-        this.$allMedia.set(media);
+    this.mediaService.getMedia(userId).pipe(
+      catchError(() => {
+        this.$error.set('Не удалось загрузить коллекцию');
         this.$loading.set(false);
+        return of([]);
+      }),
+      shareReplay(1),
+      takeUntilDestroyed(this.destroyRef)
+    ).subscribe(media => {
+      this.$allMedia.set(media);
+      
+      // Обновляем доступные опции для фильтров
+      this.filterService.updateAvailableOptions({
+        genres: this.filterService.getAvailableGenres(media),
+        years: [...new Set(media.map(m => m.year).filter(y => !!y))].sort((a, b) => a - b)
       });
-
-    // Доступные жанры/годы
-    this.filterService.availableOptions$
-      .pipe(takeUntilDestroyed(this.destroyRef))
-      .subscribe(options => {
-        this.$availableGenres.set(options.genres);
-        this.$availableYears.set(options.years);
-      });
+      
+      this.$loading.set(false);
+    });
   }
 
-  // ---------- Действия ----------
-  setType(type: MediaType | ''): void {
-    this.$selectedType.set(type);
-  }
-
-  setDecade(decade: DecadeFilter): void {
-    this.$selectedDecade.set(decade);
+  onFiltersChanged(filters: IFilterOptions): void {
+    this.currentFilters.set({ ...DEFAULT_FILTER_OPTIONS, ...filters });
   }
 
   resetFilters(): void {
-    this.$searchQuery.set('');
-    this.$selectedType.set('');
-    this.$selectedGenre.set('');
-    this.$selectedDecade.set(DecadeFilter.ALL);
+    this.currentFilters.set(DEFAULT_FILTER_OPTIONS);
   }
-
-  trackById = (_: number, m: IMedia) => m.id;
 }
