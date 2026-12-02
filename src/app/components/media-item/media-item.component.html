@@ -1,63 +1,50 @@
-@let genres = $genres();
-@let media = $media();
+@let item = $item();
+@let m = media();
+@let genres = this.genres();
 
 <div class="media-card">
   <div class="media-card-img-container">
-    <img [src]="media.posterUrl" [alt]="media.title">
-  </div>
-  <div class="media-info">
-    <h3>{{ media.title }}</h3>
-    @if (media.originalTitle && media.originalTitle !== media.title) {
-      <p class="original-title">
-        {{ media.originalTitle }}
-      </p>
+    @if (item.posterUrl) {
+      <img [src]="item.posterUrl" [alt]="item.displayTitle" loading="lazy">
+    } @else {
+      <div class="poster-placeholder">Нет постера</div>
     }
-    
-    <div class="media-meta">
-      @if (media.type === mediaType.Series) {
-        <div class="media-dates">
-          <span class="year-range">
-            {{media.year + '-' + media.seriesInfo?.endYear}}
-          </span>
-        </div>
-      } @else {
-        <span class="year">{{ media.year }}</span>
-      }
-      
-      @if (media.type === mediaType.Series && media.seriesInfo) {
-        <div class="series-stats">
-          <span class="seasons">
-            <i class="icon seasons-icon"></i>
-            {{ media.seriesInfo.seasons }} сезон{{ media.seriesInfo.seasons > 4 ? 'ов' : media.seriesInfo.seasons > 1 ? 'а' : '' }}
-          </span>
-        </div>
-      } 
-    
-      <span class="genres">{{ genres.slice(0, 2).join(', ') }}</span>
-       @if (genres.length > 2) {
-        <span  class="more-genres">+{{ genres.length - 3 }}</span>
-       }
-    </div>
-    
+    @if (item.seasonNumber) {
+      <span class="season-badge">{{ item.seasonNumber }} сезон</span>
+    }
+  </div>
+
+  <div class="media-info">
+    <h3>{{ item.displayTitle }}</h3>
+
+    @if (m.type !== mediaType.Series || item.seasonNumber) {
+      <div class="media-meta">
+        <span class="year-range">{{ yearsLabel() }}</span>
+        @if (episodesLabel()) {
+          <span class="episodes">· {{ episodesLabel() }}</span>
+        }
+        <span class="genres">{{ genres.slice(0, 2).join(', ') }}</span>
+        @if (genres.length > 2) {
+          <span class="more-genres">+{{ genres.length - 2 }}</span>
+        }
+      </div>
+    }
+
     <div class="ratings">
       <span class="rating">
         <span class="rating-icon imdb-icon"></span>
-        {{ getAggregator(media, aggregatorType.IMDB)?.rating || '-' }}
+        {{ getAggregator(m, aggregatorType.IMDB)?.rating || '-' }}
       </span>
       <span class="rating">
         <span class="rating-icon kinopoisk-icon"></span>
-        {{ getAggregator(media, aggregatorType.Kinopoisk)?.rating || '-' }}
+        {{ getAggregator(m, aggregatorType.Kinopoisk)?.rating || '-' }}
       </span>
       <span class="rating">
         <span class="rating-icon letterboxd-icon"></span>
-        {{ getAggregator(media, aggregatorType.Letterboxd)?.rating || '-' }}
+        {{ getAggregator(m, aggregatorType.Letterboxd)?.rating || '-' }}
       </span>
     </div>
 
-    <p class="description">{{ getAggregator(media, aggregatorType.Kinopoisk)?.description ?? media.description }}</p>
-    
-    <button class="play-button">
-      <span class="vlc-icon"></span> Смотреть
-    </button>
+    <p class="description">{{ getAggregator(m, aggregatorType.Kinopoisk)?.description ?? m.description }}</p>
   </div>
 </div>

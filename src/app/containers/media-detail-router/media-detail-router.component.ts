@@ -13,39 +13,16 @@ import { MovieDetailComponent } from '../../components/movie-detail/movie-detail
   selector: 'app-media-detail-router',
   standalone: true,
   imports: [CommonModule, SeriesDetailComponent, MovieDetailComponent],
-  template: `
-    @if ($loading()) {
-      <div class="loader-container">Загрузка...</div>
-    } @else if ($error()) {
-      <div class="error-box">{{ $error() }}</div>
-    } @else if ($media(); as m) {
-      @switch (m.type) {
-        @case (mediaType.Series) {
-          <app-series-detail [media]="m"></app-series-detail>
-        }
-        @case (mediaType.Movie) {
-          <app-movie-detail [media]="m"></app-movie-detail>
-        }
-        @default {
-          <div class="empty-box">Страница для этого типа ещё не готова.</div>
-        }
-      }
-    }
-  `,
-  styles: [`
-    .loader-container { text-align: center; padding: 40px; color: var(--text-secondary); }
-    .empty-box, .error-box {
-      max-width: 1080px; margin: 20px auto; padding: 24px; border-radius: 8px;
-      background: var(--bg-secondary); color: var(--text-secondary);
-      text-align: center; font-size: 14px;
-    }
-    .error-box { color: #ff7a7a; border: 1px solid rgba(255,122,122,0.25); }
-  `]
+  templateUrl: './media-detail-router.component.html',
+  styleUrls: ['./media-detail-router.component.scss']
 })
 export class MediaDetailRouterComponent implements OnInit {
   private route = inject(ActivatedRoute);
   private mediaService = inject(MediaApiService);
   private destroyRef = inject(DestroyRef);
+
+  readonly userId = this.route.parent?.snapshot.paramMap.get('userId') ?? null;
+  readonly $similar = signal<IMedia[]>([]);
 
   readonly $loading = signal(false);
   readonly $error = signal<string | null>(null);
@@ -63,9 +40,8 @@ export class MediaDetailRouterComponent implements OnInit {
 
     this.$loading.set(true);
 
-    this.mediaService.getMedia(userId)
+    this.mediaService.getMediaById(userId, mediaId)
       .pipe(
-        map(x => x.find(x => x.id == mediaId)),
         catchError(() => {
           this.$error.set('Не удалось загрузить медиа');
           this.$loading.set(false);
@@ -76,6 +52,35 @@ export class MediaDetailRouterComponent implements OnInit {
       .subscribe(media => {
         this.$media.set(media);
         this.$loading.set(false);
+        if (media) this.loadSimilar(userId, media);
       });
+  }
+
+  private loadSimilar(userId: string, current: IMedia): void {
+    if (current.type !== MediaType.Series && current.type !== MediaType.Movie) return;
+
+    const currentGenres = new Set(
+      (current.aggregators ?? []).flatMap(a => a.genres ?? [])
+    );
+    if (!currentGenres.size) return;
+
+    this.mediaService.getMedia(userId).pipe(
+      catchError(() => of([] as IMedia[])),
+      takeUntilDestroyed(this.destroyRef)
+    ).subscribe(all => {
+      const similar = all
+        .filter(m => m.id !== current.id && m.type === current.type)
+        .map(m => {
+          const genres = new Set((m.aggregators ?? []).flatMap(a => a.genres ?? []));
+          const overlap = [...genres].filter(g => currentGenres.has(g)).length;
+          return { media: m, overlap };
+        })
+        .filter(x => x.overlap > 0)
+        .sort((a, b) => b.overlap - a.overlap)
+        .slice(0, 6)
+        .map(x => x.media);
+
+      this.$similar.set(similar);
+    });
   }
 }

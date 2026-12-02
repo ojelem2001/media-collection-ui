@@ -1,22 +1,22 @@
-import { Component, OnInit, inject, signal, computed, DestroyRef, PLATFORM_ID } from '@angular/core';
-import { CommonModule, isPlatformBrowser } from '@angular/common';
+import { Component, OnInit, inject, signal, computed, DestroyRef } from '@angular/core';
+import { CommonModule } from '@angular/common';
 import { ActivatedRoute } from '@angular/router';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
-import { catchError, of, shareReplay } from 'rxjs';
-import { ThemeService } from '../../services/theme.service';
+import { catchError, of } from 'rxjs';
 
 import { IMedia, IFilterOptions, DecadeFilter, MediaType } from '../../models';
 import { DEFAULT_FILTER_OPTIONS } from '../../models/filter-options.interface';
+import { ISeasonCatalogItem } from '../../models/season-catalog-item.interface';
+import { mediaToSeasonCatalogItems } from '../../utils/media-to-season-catalog-items.function';
 import { FilterService } from '../../services/filter.service';
 import { MediaApiService } from '../../services/media-api.service';
 import { MediaFiltersComponent } from '../../components/media-filters/media-filters.component';
 import { MediaListComponent } from '../../components/media-list/media-list.component';
-import { HeadComponent } from '../../components/head-component/head-component.component';
 
 @Component({
   selector: 'app-user-media',
   standalone: true,
-  imports: [CommonModule, MediaFiltersComponent, MediaListComponent, HeadComponent],
+  imports: [CommonModule, MediaFiltersComponent, MediaListComponent],
   templateUrl: './user-media.component.html',
   styleUrls: ['./user-media.component.scss']
 })
@@ -24,56 +24,51 @@ export class UserMediaComponent implements OnInit {
   private route = inject(ActivatedRoute);
   private mediaService = inject(MediaApiService);
   private filterService = inject(FilterService);
-  private themeService = inject(ThemeService);
-  private platformId = inject(PLATFORM_ID);
   private destroyRef = inject(DestroyRef);
 
-  readonly isBrowser = isPlatformBrowser(this.platformId);
-
-  // Состояние
   readonly $loading = signal(false);
   readonly $error = signal<string | null>(null);
   readonly $allMedia = signal<IMedia[]>([]);
-  
-  // Фильтры - текущие значения
   readonly currentFilters = signal<IFilterOptions>({ ...DEFAULT_FILTER_OPTIONS });
 
-  // Итоговый список с учётом фильтрации
-  readonly filteredMedia = computed(() => {
-    let result = this.$allMedia();
+  /**
+   * Ключевое: если выбран год — разворачиваем сериалы в сезоны.
+   * Иначе показываем сериал одной карточкой.
+   */
+  readonly filteredCatalogItems = computed<ISeasonCatalogItem[]>(() => {
     const filters = this.currentFilters();
+    const expandSeries = !!filters.year;
+
+    let items = mediaToSeasonCatalogItems(this.$allMedia(), expandSeries);
 
     if (filters.type) {
-      result = result.filter(m => m.type === filters.type);
+      items = items.filter(i => i.type === filters.type);
     }
 
-  if (filters.genre) {
-    result = this.filterService.filterByGenre(result, filters.genre);
-  }
+    if (filters.genre) {
+      items = items.filter(i => this.hasGenre(i.source, filters.genre));
+    }
 
-  if (filters.decades !== DecadeFilter.ALL) {
-    result = this.filterService.filterByDecade(result, filters.decades);
-  }
+    if (filters.decades !== DecadeFilter.ALL) {
+      items = items.filter(i => this.inDecade(i.year, filters.decades));
+    }
 
-  if (filters.year) {
-    result = result.filter(m => m.year === filters.year);
-  }
+    if (filters.year) {
+      items = items.filter(i => i.year === filters.year);
+    }
 
-  if (filters.searchQuery.trim()) {
-    result = this.filterService.filterBySearch(result, filters.searchQuery);
-  }
+    if (filters.searchQuery.trim()) {
+      const q = filters.searchQuery.toLowerCase();
+      items = items.filter(i => i.displayTitle.toLowerCase().includes(q));
+    }
 
-  return [...result].sort((a, b) =>
-    a.title.toLowerCase().localeCompare(b.title.toLowerCase())
-  );
-});
+    return items.sort((a, b) => a.displayTitle.localeCompare(b.displayTitle));
+  });
 
-  // userId из родительского маршрута
   get userId(): string | null {
     return this.route.parent?.snapshot.paramMap.get('userId') ?? null;
   }
 
-  // Типы для шаблона
   readonly mediaType = MediaType;
   readonly decadeFilter = DecadeFilter;
 
@@ -83,7 +78,6 @@ export class UserMediaComponent implements OnInit {
       this.$error.set('Не найден пользователь');
       return;
     }
-
     this.loadMedia(userId);
   }
 
@@ -95,19 +89,26 @@ export class UserMediaComponent implements OnInit {
       catchError(() => {
         this.$error.set('Не удалось загрузить коллекцию');
         this.$loading.set(false);
-        return of([]);
+        return of([] as IMedia[]);
       }),
-      shareReplay(1),
       takeUntilDestroyed(this.destroyRef)
     ).subscribe(media => {
       this.$allMedia.set(media);
-      
-      // Обновляем доступные опции для фильтров
+
+      // Годы собираем С разворачиванием, чтобы годы сезонов попали в колесо
+      const years = [
+        ...new Set(
+          mediaToSeasonCatalogItems(media, true)
+            .map(i => i.year)
+            .filter((y): y is number => !!y)
+        )
+      ].sort((a, b) => a - b);
+
       this.filterService.updateAvailableOptions({
         genres: this.filterService.getAvailableGenres(media),
-        years: [...new Set(media.map(m => m.year).filter(y => !!y))].sort((a, b) => a - b)
+        years
       });
-      
+
       this.$loading.set(false);
     });
   }
@@ -116,7 +117,13 @@ export class UserMediaComponent implements OnInit {
     this.currentFilters.set({ ...DEFAULT_FILTER_OPTIONS, ...filters });
   }
 
-  resetFilters(): void {
-    this.currentFilters.set(DEFAULT_FILTER_OPTIONS);
+  private hasGenre(media: IMedia, genre: string): boolean {
+    return (media.aggregators ?? []).some(a => a.genres?.includes(genre));
+  }
+
+  private inDecade(year: number, decade: DecadeFilter): boolean {
+    if (decade === DecadeFilter.ALL) return true;
+    const base = parseInt(String(decade).slice(0, 4), 10);
+    return !isNaN(base) && year >= base && year < base + 10;
   }
 }

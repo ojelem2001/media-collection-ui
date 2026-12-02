@@ -703,9 +703,7 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "the-devils-advocate",
         "rating": 3.6
       }
-    ],
-    "vlcProtocolLink": "vlc://L:/Movies/1990th/The.Devil's.Advocate.1997.UNRATED.720p.Bluray.10xRus.Ukr.Eng.HDCLUB.mkv",
-    "filePath": "L:\\Movies\\1990th\\The.Devil's.Advocate.1997.UNRATED.720p.Bluray.10xRus.Ukr.Eng.HDCLUB.mkv"
+    ]
   },
   {
     "title": "Переговорщик",

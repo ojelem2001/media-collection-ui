@@ -10,12 +10,11 @@ import { MediaApiService } from '../../services/media-api.service';
 import { ICuratedCollection } from '../../models/curated-collection.interface';
 import { ICuratedCollectionItems } from '../../models/curated-collection-items.interface';
 import { AggregatorType } from '../../models/aggregator.enum';
-import { HeadComponent } from '../../components/head-component/head-component.component';
 
 @Component({
   selector: 'app-curated-collections',
   standalone: true,
-  imports: [CommonModule, RouterLink, HeadComponent],
+  imports: [CommonModule, RouterLink ],
   templateUrl: './curated-collections.component.html',
   styleUrls: ['./curated-collections.component.scss']
 })

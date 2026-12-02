@@ -1,12 +1,12 @@
-@if ($filtered().length === 0) {
+@if ($sorted().length === 0) {
   <p class="empty">Ничего не найдено. Попробуйте изменить фильтры.</p>
 } @else {
   <div class="media-grid">
-    @for (media of $filtered(); track media.id;) {
+    @for (item of $sorted(); track item.catalogId) {
       <a class="media-card"
-        [routerLink]="['/', userId, 'media', media.id]"
-        [title]="media.title">
-        <app-media-item [media]="media"></app-media-item>
+         [routerLink]="['/', userId, 'media', item.mediaId]"
+         [title]="item.displayTitle">
+        <app-media-item [item]="item"></app-media-item>
       </a>
     }
   </div>

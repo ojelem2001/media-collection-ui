@@ -1,0 +1,17 @@
+@if ($loading()) {
+    <div class="loader-container">Загрузка...</div>
+} @else if ($error()) {
+    <div class="error-box">{{ $error() }}</div>
+} @else if ($media(); as m) {
+    @switch (m.type) {
+        @case (mediaType.Series) {
+            <app-series-detail [media]="m" [userId]="userId" [similar]="$similar()"></app-series-detail>
+        }
+        @case (mediaType.Movie) {
+            <app-movie-detail [media]="m" [userId]="userId" [similar]="$similar()"></app-movie-detail>
+        }
+        @default {
+            <div class="empty-box">Страница для этого типа ещё не готова.</div>
+        }
+    }
+}

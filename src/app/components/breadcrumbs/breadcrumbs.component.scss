@@ -1,0 +1,13 @@
+.breadcrumbs {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+      font-size: 13px; color: var(--text-secondary);
+      max-width: 1080px; margin: 16px auto 0;
+      padding: 0 var(--page-gutter);
+    }
+    .breadcrumbs a {
+      color: var(--text-secondary); text-decoration: none;
+      transition: color 0.2s;
+    }
+    .breadcrumbs a:hover { color: var(--accent); }
+    .sep { opacity: 0.5; }
+    .current { color: var(--text-primary); font-weight: 500; }

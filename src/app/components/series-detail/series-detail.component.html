@@ -1,88 +1,152 @@
-<div class="series-detail">
+<app-breadcrumbs [items]="breadcrumbs()"></app-breadcrumbs>
 
+<div class="series-detail">
   <!-- ===== Шапка ===== -->
   <section class="series-head">
     <div class="poster-wrap">
       @if (media.posterUrl) {
-        <img class="poster" [src]="media.posterUrl" [alt]="media.title" loading="lazy">
+      <img class="poster" [src]="media.posterUrl" [alt]="media.title" loading="lazy">
       } @else {
-        <div class="poster poster-placeholder">Нет постера</div>
+      <div class="poster poster-placeholder">Нет постера</div>
       }
     </div>
 
     <div class="info">
       <h1 class="title">{{ media.title }}</h1>
       @if (media.originalTitle && media.originalTitle !== media.title) {
-        <div class="original-title">{{ media.originalTitle }}</div>
+      <div class="original-title">{{ media.originalTitle }}</div>
       }
 
       <div class="meta-row">
         <span class="years">{{ yearsLabel() }}</span>
         @if (media.seriesInfo?.seasons) {
-          <span class="dot">·</span>
-          <span>{{ media.seriesInfo!.seasons }} сезонов</span>
+        <span class="dot">·</span>
+        <span>{{ media.seriesInfo!.seasons }} сезонов</span>
         }
         @if (media.seriesInfo?.episodes) {
-          <span class="dot">·</span>
-          <span>{{ media.seriesInfo!.episodes }} серий</span>
+        <span class="dot">·</span>
+        <span>{{ media.seriesInfo!.episodes }} серий</span>
         }
       </div>
 
       @if (genres().length) {
-        <div class="genres">
-          @for (g of genres(); track g) {
-            <span class="genre">{{ g }}</span>
-          }
-        </div>
+      <div class="genres">
+        @for (g of genres(); track g) {
+        <span class="genre">{{ g }}</span>
+        }
+      </div>
       }
 
       @if (ratings().length) {
-        <div class="ratings">
-          @for (r of ratings(); track r.type) {
-            <span class="rating">
-              <span class="rating-label">{{ r.label }}</span>
-              <span class="rating-value">{{ r.rating }}</span>
-            </span>
-          }
-        </div>
+      <div class="ratings">
+        @for (r of ratings(); track r.type) {
+        <span class="rating">
+          <span class="rating-icon" [ngClass]="r.iconClass"></span>
+          <span class="rating-value">{{ r.rating }}</span>
+        </span>
+        }
+      </div>
       }
 
       @if (description()) {
-        <p class="description">{{ description() }}</p>
+      <p class="description" [class.clamped]="!$descExpanded()">{{ description() }}</p>
+      @if (isLongDescription()) {
+      <button class="read-more" (click)="$descExpanded.set(!$descExpanded())">
+        {{ $descExpanded() ? 'Свернуть' : 'Читать далее' }}
+      </button>
       }
+      }
+
+      <!-- ===== Кнопки действий ===== -->
+      <div class="actions-row">
+        <button class="action-btn primary">
+          <span class="icon">▶</span> Смотреть
+        </button>
+        <button class="action-btn">
+          <span class="icon">＋</span> В избранное
+        </button>
+        <button class="action-btn" [class.done]="isWatched()" (click)="toggleWatched()">
+          ✓ {{ isWatched() ? 'Просмотрено' : 'Отметить просмотренным' }}
+        </button>
+      </div>
     </div>
   </section>
 
   <!-- ===== Сезоны ===== -->
   <section class="seasons-section">
     <h2 class="section-title">Сезоны</h2>
-
     @if (seasons().length === 0) {
-      <div class="empty-box">Информации о сезонах пока нет.</div>
+    <div class="empty-box">Информации о сезонах пока нет.</div>
     } @else {
-      <div class="seasons-grid">
-        @for (season of seasons(); track season.number) {
-          <article class="season-card">
-            <div class="season-poster-wrap">
-              @if (season.posterUrl) {
-                <img class="season-poster" [src]="season.posterUrl" [alt]="media.title + ' — ' + season.number + ' сезон'" loading="lazy">
-              } @else if (media.posterUrl) {
-                <img class="season-poster" [src]="media.posterUrl" [alt]="media.title" loading="lazy">
-              } @else {
-                <div class="season-poster poster-placeholder">Нет постера</div>
-              }
-              <span class="season-number">{{ season.number }} сезон</span>
-            </div>
-            <div class="season-body">
-              <div class="season-label">{{ seasonLabel(season) }}</div>
-              @if (season.description) {
-                <p class="season-desc">{{ season.description }}</p>
-              }
-            </div>
-          </article>
-        }
-      </div>
+    <div class="seasons-grid">
+      @for (season of seasons(); track season.number) {
+      <article class="season-card">
+        <div class="season-poster-wrap">
+          @if (season.posterUrl) {
+          <img class="season-poster" [src]="season.posterUrl" [alt]="media.title + ' — ' + season.number + ' сезон'"
+            loading="lazy">
+          } @else if (media.posterUrl) {
+          <img class="season-poster" [src]="media.posterUrl" [alt]="media.title" loading="lazy">
+          } @else {
+          <div class="season-poster poster-placeholder">Нет постера</div>
+          }
+          <span class="season-number">{{ season.number }} сезон</span>
+        </div>
+        <div class="season-body">
+          <div class="season-label">{{ seasonLabel(season) }}</div>
+          <p class="season-desc" *ngIf="season.description">{{ season.description }}</p>
+          <button class="season-watch-btn" [class.done]="isSeasonWatched(season.number)"
+            (click)="toggleSeason(season.number)">
+            ✓ {{ isSeasonWatched(season.number) ? 'Просмотрен' : 'Отметить' }}
+          </button>
+        </div>
+      </article>
+      }
+    </div>
     }
   </section>
 
+  <!-- ===== В ролях ===== -->
+  @if (cast().length) {
+  <section class="cast-section">
+    <h2 class="section-title">В ролях</h2>
+    <div class="cast-grid">
+      @for (person of cast(); track person.name) {
+      <div class="cast-card">
+        @if (person.photoUrl) {
+        <img [src]="person.photoUrl" [alt]="person.name" loading="lazy">
+        } @else {
+        <div class="cast-photo-placeholder">{{ person.name[0] }}</div>
+        }
+        <div class="cast-name">{{ person.name }}</div>
+        @if (person.role) {
+        <div class="cast-role">{{ person.role }}</div>
+        }
+      </div>
+      }
+    </div>
+  </section>
+  }
+
+  <!-- ===== Похожие ===== -->
+  @if (similarSeries().length) {
+  <section class="similar-section">
+    <h2 class="section-title">Похожие сериалы</h2>
+    <div class="similar-grid">
+      @for (m of similarSeries(); track m.id) {
+      <a class="similar-card" [routerLink]="['/', userId, 'media', m.id]" [title]="m.title">
+        @if (m.posterUrl) {
+        <img [src]="m.posterUrl" [alt]="m.title" loading="lazy">
+        } @else {
+        <div class="poster-placeholder">Нет постера</div>
+        }
+        <div class="similar-body">
+          <h3>{{ m.title }}</h3>
+          <div class="similar-meta">{{ m.year }}</div>
+        </div>
+      </a>
+      }
+    </div>
+  </section>
+  }
 </div>

@@ -1,20 +1,32 @@
-import { Component, Input, computed } from '@angular/core';
+import { Component, Input, computed, inject, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { IMedia } from '../../models/media.interface';
-import { ISeasonInfo } from '../../models/season-info.interface';
+import { RouterLink } from '@angular/router';
+import { IMedia } from '../../models';
+import {  ISeasonInfo } from '../../models/season-info.interface';
+import { ICastMember } from '../../models/cast-member.interface';
 import { AggregatorType } from '../../models/aggregator.enum';
+import { ProgressService } from '../../services/progress.service';
+import { BreadcrumbsComponent, IBreadcrumb } from '../../components/breadcrumbs/breadcrumbs.component';
 
 @Component({
   selector: 'app-series-detail',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, RouterLink, BreadcrumbsComponent],
   templateUrl: './series-detail.component.html',
   styleUrls: ['./series-detail.component.scss']
 })
 export class SeriesDetailComponent {
-  @Input({ required: true }) media!: IMedia;
+ @Input({ required: true }) media!: IMedia;
+  @Input() userId: string | null = null;
+  @Input() similar: IMedia[] = [];   // передаём из роутера, чтобы не грузить дважды
+
+  private progress = inject(ProgressService);
+ 
+  readonly $descExpanded = signal(false);
 
   readonly aggregatorType = AggregatorType;
+  
+  readonly isLongDescription = computed(() => (this.description()?.length ?? 0) > 280);
 
   /** Сезоны, отсортированные по номеру */
   readonly seasons = computed<ISeasonInfo[]>(() => {
@@ -27,11 +39,26 @@ export class SeriesDetailComponent {
     return (this.media.aggregators ?? [])
       .filter(a => a.rating != null)
       .map(a => ({
-        type: a.type,
-        label: this.aggregatorLabel(a.type),
-        rating: a.rating
+      type: a.type,
+      iconClass: this.iconClass(a.type),
+      rating: a.rating
       }));
   });
+
+ // ----- Крошки -----
+  readonly breadcrumbs = computed<IBreadcrumb[]>(() => {
+    const base: IBreadcrumb[] = [{ label: 'Коллекция', link: this.userId ? `/${this.userId}/collection` : '/' }];
+    return [...base, { label: this.media.title }];
+  });
+
+  // ----- Актёры -----
+  readonly cast = computed<ICastMember[]>(() => this.media.cast ?? []);
+
+  // ----- Похожие -----
+  readonly similarSeries = computed<IMedia[]>(() => this.similar.slice(0, 6));
+
+  // ----- Прогресс -----
+  readonly isWatched = computed(() => this.media.id ? this.progress.isMediaWatched(this.media.id): false);
 
   /** Жанры: берём из Кинопоиска, если есть, иначе из IMDb */
   readonly genres = computed<string[]>(() => {
@@ -52,8 +79,23 @@ export class SeriesDetailComponent {
     const end = this.media.seriesInfo?.endYear;
     return end && end !== start ? `${start}–${end}` : `${start}`;
   });
+isSeasonWatched(seasonNumber: number): boolean {
+    return this.media.id ? this.progress.isSeasonWatched(this.media.id, seasonNumber) : false;
+  }
 
-  /** Подпись под сезоном: «1984–1985 · 22 серии» */
+  toggleWatched(): void {
+    if (this.media.id){
+       this.progress.toggleMedia(this.media.id);
+    }
+  }
+
+  toggleSeason(seasonNumber: number): void {
+    if (this.media.id){
+    this.progress.toggleSeason(this.media.id, seasonNumber);
+    }
+  }
+
+  // ----- Хелперы -----
   seasonLabel(season: ISeasonInfo): string {
     const years = season.endYear && season.endYear !== season.year
       ? `${season.year}–${season.endYear}`
@@ -62,12 +104,12 @@ export class SeriesDetailComponent {
     return [years, episodes].filter(Boolean).join(' · ');
   }
 
-  private aggregatorLabel(type: AggregatorType): string {
+  iconClass(type: AggregatorType): string {
     switch (type) {
-      case AggregatorType.IMDB: return 'IMDb';
-      case AggregatorType.Kinopoisk: return 'Кинопоиск';
-      case AggregatorType.Letterboxd: return 'Letterboxd';
-      default: return String(type);
+      case AggregatorType.IMDB: return 'imdb-icon';
+      case AggregatorType.Kinopoisk: return 'kinopoisk-icon';
+      case AggregatorType.Letterboxd: return 'letterboxd-icon';
+      default: return '';
     }
   }
 }

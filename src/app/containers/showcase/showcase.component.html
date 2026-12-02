@@ -1,4 +1,3 @@
-<!-- ====== HERO ====== -->
 <section class="hero">
   <div class="hero-content">
     <h1>Ваша коллекция фильмов и сериалов</h1>
@@ -15,7 +14,7 @@
   </div>
 
   <div class="hero-preview">
-    @for (item of heroPosters; track item.id) {
+    @for (item of $heroPosters(); track item.id) {
       <img [src]="item.posterUrl" [alt]="item.title" loading="lazy">
     }
   </div>
@@ -29,8 +28,8 @@
   </p>
 
   <div class="showcase-grid">
-    @for (item of showcaseMedia; track item.id) {
-      <app-media-item [media]="item"></app-media-item>
+    @for (item of $showcaseItems(); track item.catalogId) {
+      <app-media-item [item]="item"></app-media-item>
     }
   </div>
 </section>

@@ -25,7 +25,11 @@ export const TV_SHOWS_MOCKS: IMedia[] =
         "id": "83805",
         "rating": 7.9,
         "genres": ["Криминал", "Драма"],
-        "description": "Детективы Сонни Крокет и Рико Таббс работают под прикрытием в отделе по борьбе с наркотиками полиции Майами."
+        "description": `Культовый сериал 80-х, который задал стандарт полицейских драм на десятилетия вперёд. Детективы Джеймс «Сонни» Крокетт и Рико Таббс работают под прикрытием 
+                в отделе по борьбе с наркотиками Майами, погружаясь в мир колумбийских картелей, торговцев оружием и коррумпированных чиновников. Их будни — это опасные операции, 
+                дорогие костюмы, спортивные машины и неоновые ночи, но за внешним блеском скрываются выгорание, моральные компромиссы и цена, 
+                которую платят те, кто годами живёт чужой жизнью. Сериал, который принёс миру стиль Майами-вайс, 
+                unforgettable саундтрек и одного из самых харизматичных дуэтов в истории телевидения — для тех, кто ценит атмосферные криминальные драмы с характером`
       },
       {
         "type": AggregatorType.Letterboxd,
@@ -38,11 +42,11 @@ export const TV_SHOWS_MOCKS: IMedia[] =
       "episodes": 111,
       "endYear": 1989,
       "seasonDetails": [
-        { "number": 1, "year": 1984, "endYear": 1985, "episodes": 22, "description": "Первый сезон.", "posterUrl": "https://resizing.flixster.com/e9eUsEHrrGMruRp-qMFoev2yfko=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183928_i_v9_ab.jpg" },
-        { "number": 2, "year": 1985, "endYear": 1986, "episodes": 23, "description": "Второй сезон.", "posterUrl": "https://resizing.flixster.com/e9eUsEHrrGMruRp-qMFoev2yfko=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183928_i_v9_ab.jpg" },
-        { "number": 3, "year": 1986, "endYear": 1987, "episodes": 24, "description": "Третий сезон.", "posterUrl": "https://resizing.flixster.com/e9eUsEHrrGMruRp-qMFoev2yfko=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183928_i_v9_ab.jpg" },
-        { "number": 4, "year": 1987, "endYear": 1988, "episodes": 22, "description": "Четвёртый сезон.", "posterUrl": "https://resizing.flixster.com/e9eUsEHrrGMruRp-qMFoev2yfko=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183928_i_v9_ab.jpg" },
-        { "number": 5, "year": 1988, "endYear": 1989, "episodes": 20, "description": "Пятый сезон.", "posterUrl": "https://resizing.flixster.com/e9eUsEHrrGMruRp-qMFoev2yfko=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183928_i_v9_ab.jpg" }
+        { "number": 1, "year": 1984, "endYear": 1985, "episodes": 22, "description": "Знакомство с детективами Санни Крокеттом и Рико Таббсом, которые объединяются для борьбы с колумбийским наркобароном Кальдероном", "posterUrl": "https://images-s.kinorium.com/movie/cover/79824/w1500_55512165.jpg" },
+        { "number": 2, "year": 1985, "endYear": 1986, "episodes": 23, "description": "Крокетт и Таббс продолжают преследовать преступников под палящим солнцем Майами, а тень Кальдерона возвращается, ставя под угрозу жизнь Таббса", "posterUrl": "https://images-s.kinorium.com/movie/cover/79824/w1500_37683654.jpg" },
+        { "number": 3, "year": 1986, "endYear": 1987, "episodes": 24, "description": "Отдел нравов работает под прикрытием, внедряясь в наркокартели и тюремные банды, а также сталкивается с торговлей оружием и сложными личными дилеммами", "posterUrl": "https://images-s.kinorium.com/movie/cover/79824/w1500_37683653.jpg" },
+        { "number": 4, "year": 1987, "endYear": 1988, "episodes": 22, "description": "Крокетт переживает личную драму, включая женитьбу на рок-звезде, в то время как команда расследует дела, связанные с якудза, крионикой и коррумпированными копами", "posterUrl": "https://images-s.kinorium.com/movie/cover/79824/w1500_37683655.jpg" },
+        { "number": 5, "year": 1988, "endYear": 1989, "episodes": 20, "description": "Финальный сезон, в котором Крокетт страдает амнезией и оказывается по другую сторону закона в роли наркобарона Бернетта, а команде предстоит вернуть его и завершить опасные дела", "posterUrl": "https://images-s.kinorium.com/movie/cover/79824/w1500_37683656.jpg" }
       ]
     }
   },

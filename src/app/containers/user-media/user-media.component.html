@@ -7,12 +7,11 @@
   <div class="error-message">{{ $error() }}</div>
 } @else if ($loading()) {
   <div class="loader-container">Загрузка коллекции...</div>
-} @else if (filteredMedia().length === 0) {
+} @else if (filteredCatalogItems().length === 0) {
   <div class="empty-state">Ничего не найдено</div>
 } @else {
   <app-media-list
     [userId]="userId"
-    [medias]="filteredMedia()"
-    [filters]="currentFilters()">
+    [items]="filteredCatalogItems()">
   </app-media-list>
 }

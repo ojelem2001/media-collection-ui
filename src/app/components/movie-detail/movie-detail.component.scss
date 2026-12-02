@@ -126,7 +126,10 @@
     grid-template-columns: 200px 1fr;
     gap: 20px;
   }
-  .title { font-size: 1.6rem; }
+
+  .title {
+    font-size: 1.6rem;
+  }
 }
 
 @media (max-width: 600px) {
@@ -134,10 +137,42 @@
     grid-template-columns: 1fr;
     text-align: center;
   }
+
   .poster-wrap {
     max-width: 220px;
     margin: 0 auto;
   }
-  .info { align-items: center; }
-  .meta-row, .genres, .ratings { justify-content: center; }
+
+  .info {
+    align-items: center;
+  }
+
+  .meta-row,
+  .genres,
+  .ratings {
+    justify-content: center;
+  }
+}
+
+.actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.2s;
 }
