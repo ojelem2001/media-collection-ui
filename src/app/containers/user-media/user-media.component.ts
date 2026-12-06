@@ -3,7 +3,6 @@ import { CommonModule } from '@angular/common';
 import { ActivatedRoute } from '@angular/router';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { catchError, of } from 'rxjs';
-
 import { IMedia, IFilterOptions, DecadeFilter, MediaType } from '../../models';
 import { DEFAULT_FILTER_OPTIONS } from '../../models/filter-options.interface';
 import { ISeasonCatalogItem } from '../../models/season-catalog-item.interface';

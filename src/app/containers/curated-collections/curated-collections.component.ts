@@ -7,6 +7,7 @@ import { ActivatedRoute, RouterLink } from '@angular/router';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { catchError, of, map, forkJoin, Observable } from 'rxjs';
 import { MediaApiService } from '../../services/media-api.service';
+import { DEMO_CONFIG } from '../../config/demo.config';
 import { ICuratedCollection } from '../../models/curated-collection.interface';
 import { ICuratedCollectionItems } from '../../models/curated-collection-items.interface';
 import { AggregatorType } from '../../models/aggregator.enum';
@@ -37,10 +38,17 @@ export class CuratedCollectionsComponent implements OnInit {
 
   // кэш постеров по подборке: { [collectionId]: string[] }
   readonly postersByCollection = signal<Record<string, string[]>>({});
-
-  userId: string | undefined;
+ 
   readonly aggregatorType = AggregatorType;
+get userId(): string | null {
+  return this.route.parent?.snapshot.paramMap.get('userId')
+      ?? this.route.snapshot.paramMap.get('userId')
+      ?? null;
+}
 
+get isGuest(): boolean {
+  return this.route.snapshot.data['guest'] === true;
+}
   constructor() {
     effect((onCleanup) => {
       const id = this.$userId();
@@ -68,15 +76,14 @@ export class CuratedCollectionsComponent implements OnInit {
   }
 
   ngOnInit(): void {
-    this.route.paramMap
-      .pipe(
-        map(x => x.get('userId')),
-        takeUntilDestroyed(this.destroyRef)
-      )
-      .subscribe(id => {
-        this.$userId.set(id);
-        this.userId = id ?? undefined;
-      });
+   const id = this.userId;
+  if (id) {
+    this.$userId.set(id);
+  } else if (this.isGuest) {
+    // Гостевой режим: берём демо-пользователя из конфига
+    const demoId = DEMO_CONFIG.userIds[0];
+    if (demoId) this.$userId.set(demoId);
+  }
   }
 
   // Подгружаем постеры для превью всех подборок параллельно

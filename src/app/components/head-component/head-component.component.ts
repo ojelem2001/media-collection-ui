@@ -1,46 +1,34 @@
-import { Component, Inject, PLATFORM_ID, OnInit, OnDestroy, signal } from '@angular/core';
-import { isPlatformBrowser } from '@angular/common';
-import { Router, NavigationEnd, RouterLink, RouterLinkActive } from '@angular/router';
-import { filter, Subscription, startWith } from 'rxjs';
+import { Component, Inject, PLATFORM_ID, inject } from '@angular/core';
+import { CommonModule, isPlatformBrowser } from '@angular/common';
+import { RouterLink, RouterLinkActive } from '@angular/router';
+import { AuthService } from '../../services/auth-api.service';
 import { AuthFormComponent } from '../auth/auth-form/auth-form.component';
 import { ThemeSwitcherComponent } from '../theme-switcher/theme-switcher.component';
 
 @Component({
   selector: 'app-head',
   standalone: true,
-  imports: [RouterLink, RouterLinkActive, AuthFormComponent, ThemeSwitcherComponent],
+  imports: [
+    CommonModule,
+    RouterLink,
+    RouterLinkActive,
+    AuthFormComponent,
+    ThemeSwitcherComponent
+  ],
   templateUrl: './head-component.component.html',
   styleUrls: ['./head-component.component.scss']
 })
-export class HeadComponent implements OnInit, OnDestroy {
-  readonly userId = signal<string | null>(null);
+export class HeadComponent {
+  private auth = inject(AuthService);
   readonly isBrowser: boolean;
-  private sub?: Subscription;
 
-  constructor(
-    @Inject(PLATFORM_ID) platformId: Object,
-    private router: Router
-  ) {
+  constructor(@Inject(PLATFORM_ID) platformId: Object) {
     this.isBrowser = isPlatformBrowser(platformId);
   }
 
-  ngOnInit(): void {
-    this.syncUserId(this.router.url);
+  /** computed<string | null> из AuthService */
+  readonly userId = this.auth.userId;
 
-    this.sub = this.router.events
-      .pipe(
-        filter(e => e instanceof NavigationEnd),
-        startWith(null)
-      )
-      .subscribe(() => this.syncUserId(this.router.url));
-  }
-
-  ngOnDestroy(): void {
-    this.sub?.unsubscribe();
-  }
-
-  private syncUserId(url: string): void {
-    const first = url.split('?')[0].split('#')[0].split('/').filter(Boolean)[0];
-    this.userId.set(!first || first === 'register' ? null : first);
-  }
+  /** computed<boolean> из AuthService */
+  readonly isAuthenticated = this.auth.isAuthenticated;
 }

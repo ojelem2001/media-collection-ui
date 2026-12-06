@@ -16,13 +16,19 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0112384",
         "rating": 7.7,
-        "genres": ["Drama", "History"]
+        "genres": [
+          "Drama",
+          "History"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "326",
         "rating": 7.9,
-        "genres": ["драма", "история"],
+        "genres": [
+          "драма",
+          "история"
+        ],
         "description": "История космического корабля «Аполлон-13», который должен был доставить людей на Луну, но из-за аварии превратился в хрупкую скорлупку, плывущую в безвоздушном пространстве."
       },
       {
@@ -30,7 +36,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "apollo-13",
         "rating": 3.9
       }
-    ]
+    ],
+    "id": "f4a18946-b6a6-5658-8a9c-22bae9e43d31"
   },
   {
     "title": "Эйс Вентура: Розыск домашних животных",
@@ -44,13 +51,19 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0109040",
         "rating": 6.9,
-        "genres": ["Comedy", "Crime"]
+        "genres": [
+          "Comedy",
+          "Crime"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "42664",
         "rating": 7.3,
-        "genres": ["комедия", "криминал"],
+        "genres": [
+          "комедия",
+          "криминал"
+        ],
         "description": "Эксцентричный детектив Эйс Вентура специализируется на розыске пропавших животных. Когда исчезает дельфин — талисман футбольной команды «Майами Долфинс», — к нему обращается владелица команды."
       },
       {
@@ -58,7 +71,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "ace-ventura-pet-detective",
         "rating": 3.1
       }
-    ]
+    ],
+    "id": "28bedd38-f43e-52a7-a5cb-fa94ce169ae1"
   },
   {
     "title": "Общество мертвых поэтов",
@@ -72,13 +86,18 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0097165",
         "rating": 8.1,
-        "genres": ["Comedy", "Drama"]
+        "genres": [
+          "Comedy",
+          "Drama"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "448",
         "rating": 8.3,
-        "genres": ["драма"],
+        "genres": [
+          "драма"
+        ],
         "description": "Джон Китинг — новый преподаватель английской словесности в консервативном американском колледже. От чопорной массы учителей его выгодно отличают легкость общения, эксцентричное поведение и пренебрежение к программе обучения."
       },
       {
@@ -86,7 +105,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "dead-poets-society",
         "rating": 4.1
       }
-    ]
+    ],
+    "id": "bdf17f36-d03b-5e2d-9faf-1eadaccffb81"
   },
   {
     "title": "Тринадцатый этаж",
@@ -99,14 +119,21 @@ export const MOVIES_MOCKS: IMedia[] =
       {
         "type": AggregatorType.IMDB,
         "id": "tt0139809",
-        "rating": 7.0,
-        "genres": ["Mystery", "Sci-Fi", "Thriller"]
+        "rating": 7,
+        "genres": [
+          "Mystery",
+          "Sci-Fi",
+          "Thriller"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "19044",
         "rating": 7.2,
-        "genres": ["фантастика", "триллер"],
+        "genres": [
+          "фантастика",
+          "триллер"
+        ],
         "description": "Программист Дуглас Холл обнаруживает, что его мир — лишь компьютерная симуляция, созданная ученым Ханноном Фуллером."
       },
       {
@@ -114,7 +141,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "the-13th-floor",
         "rating": 3.4
       }
-    ]
+    ],
+    "id": "49c823cf-0151-586b-bdda-2c30ac775eef"
   },
   {
     "title": "Лучший из лучших",
@@ -128,13 +156,20 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0096928",
         "rating": 6.6,
-        "genres": ["Action", "Drama", "Sport"]
+        "genres": [
+          "Action",
+          "Drama",
+          "Sport"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "46424",
         "rating": 6.8,
-        "genres": ["боевик", "спорт"],
+        "genres": [
+          "боевик",
+          "спорт"
+        ],
         "description": "Сборная США по тхэквондо готовится к ответственным соревнованиям с командой Кореи. Тренер отбирает лучших из лучших, но сможет ли он сплотить их в настоящую команду?"
       },
       {
@@ -142,7 +177,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "best-of-the-best",
         "rating": 2.9
       }
-    ]
+    ],
+    "id": "76cc4fa1-b2fa-5d90-bdb6-6aa35aa92550"
   },
   {
     "title": "Копланд",
@@ -156,13 +192,20 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0118887",
         "rating": 6.8,
-        "genres": ["Crime", "Drama", "Thriller"]
+        "genres": [
+          "Crime",
+          "Drama",
+          "Thriller"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40876",
         "rating": 7.1,
-        "genres": ["криминал", "драма"],
+        "genres": [
+          "криминал",
+          "драма"
+        ],
         "description": "Фредди Хефлин — шериф тихого городка, населенного нью-йоркскими полицейскими. Когда он начинает расследовать подозрительное ДТП, то сталкивается с коррупцией и заговорами."
       },
       {
@@ -170,7 +213,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "cop-land",
         "rating": 3.3
       }
-    ]
+    ],
+    "id": "ee33d29e-50f0-56df-9bb0-32fbb20832ad"
   },
   {
     "title": "История Бронкса",
@@ -184,13 +228,19 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0106489",
         "rating": 7.8,
-        "genres": ["Crime", "Drama"]
+        "genres": [
+          "Crime",
+          "Drama"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40877",
-        "rating": 8.0,
-        "genres": ["криминал", "драма"],
+        "rating": 8,
+        "genres": [
+          "криминал",
+          "драма"
+        ],
         "description": "Маленький Кало живет в Бронксе 1960-х. Его отец — честный рабочий, но мальчик восхищается местным гангстером Сонни, который становится ему вторым отцом."
       },
       {
@@ -198,10 +248,11 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "a-bronx-tale",
         "rating": 3.8
       }
-    ]
+    ],
+    "id": "b68a0eb6-e2b5-5e2b-af6f-0f317240bca3"
   },
   {
-    "title": "Воздушная Америка",
+    "title": "Эйр Америка",
     "originalTitle": "Air America",
     "year": 1990,
     "description": "Приключения пилотов секретной авиакомпании во время Вьетнамской войны.",
@@ -212,13 +263,19 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0099005",
         "rating": 5.8,
-        "genres": ["Action", "Comedy"]
+        "genres": [
+          "Action",
+          "Comedy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40878",
         "rating": 6.5,
-        "genres": ["комедия", "боевик"],
+        "genres": [
+          "комедия",
+          "боевик"
+        ],
         "description": "Два пилота работают на секретную авиакомпанию ЦРУ во время Вьетнамской войны, занимаясь контрабандой оружия и наркотиков."
       },
       {
@@ -226,7 +283,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "air-america",
         "rating": 2.7
       }
-    ]
+    ],
+    "id": "846a9d9d-3fa4-5616-bd61-09500af7c290"
   },
   {
     "title": "Аэроплан!",
@@ -240,13 +298,17 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0080339",
         "rating": 7.7,
-        "genres": ["Comedy"]
+        "genres": [
+          "Comedy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40879",
         "rating": 7.9,
-        "genres": ["комедия"],
+        "genres": [
+          "комедия"
+        ],
         "description": "Бывший военный летчик Тед Страйкер должен посадить пассажирский самолет после того, как весь экипаж отравился едой. Пародия на фильмы-катастрофы."
       },
       {
@@ -254,7 +316,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "airplane",
         "rating": 3.9
       }
-    ]
+    ],
+    "id": "52e34ecc-619e-5278-bc5a-dca01d357717"
   },
   {
     "title": "Бивис и Баттхед уделывают Америку",
@@ -268,13 +331,20 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0115641",
         "rating": 6.7,
-        "genres": ["Animation", "Adventure", "Comedy"]
+        "genres": [
+          "Animation",
+          "Adventure",
+          "Comedy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40880",
         "rating": 7.2,
-        "genres": ["мультфильм", "комедия"],
+        "genres": [
+          "мультфильм",
+          "комедия"
+        ],
         "description": "Бивис и Баттхед отправляются в путешествие по Америке, чтобы найти свой украденный телевизор, но случайно становятся мишенями для спецслужб."
       },
       {
@@ -282,7 +352,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "beavis-and-butt-head-do-america",
         "rating": 3.3
       }
-    ]
+    ],
+    "id": "a1628947-5c3b-5975-b066-a38308e61a6f"
   },
   {
     "title": "Ребята по соседству",
@@ -296,13 +367,18 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0101507",
         "rating": 7.8,
-        "genres": ["Crime", "Drama"]
+        "genres": [
+          "Crime",
+          "Drama"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40881",
         "rating": 7.9,
-        "genres": ["драма"],
+        "genres": [
+          "драма"
+        ],
         "description": "Три молодых афроамериканца пытаются выжить в криминальном районе Лос-Анджелеса, где банды, наркотики и насилие — часть повседневной жизни."
       },
       {
@@ -310,7 +386,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "boyz-n-the-hood",
         "rating": 3.9
       }
-    ]
+    ],
+    "id": "5c237482-5f4e-569e-aa7e-93ff13d0f76c"
   },
   {
     "title": "Что гложет Гилберта Грейпа",
@@ -324,13 +401,17 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0108550",
         "rating": 7.8,
-        "genres": ["Drama"]
+        "genres": [
+          "Drama"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40882",
         "rating": 8.1,
-        "genres": ["драма"],
+        "genres": [
+          "драма"
+        ],
         "description": "Гилберт Грейп живет в маленьком городке, где он заботится о своем младшем брате Арни, страдающем аутизмом, и тучной матери, которая не выходит из дома."
       },
       {
@@ -338,7 +419,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "what-s-eating-gilbert-grape",
         "rating": 3.9
       }
-    ]
+    ],
+    "id": "c9f2594e-3a2b-56d5-a704-2cef78622909"
   },
   {
     "title": "Насмерть",
@@ -352,13 +434,20 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0097157",
         "rating": 6.3,
-        "genres": ["Action", "Crime", "Thriller"]
+        "genres": [
+          "Action",
+          "Crime",
+          "Thriller"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40883",
         "rating": 6.5,
-        "genres": ["боевик", "триллер"],
+        "genres": [
+          "боевик",
+          "триллер"
+        ],
         "description": "Детектив Джерри Бек расследует убийство полицейского, которое приводит его к неонацистской группировке."
       },
       {
@@ -366,7 +455,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "dead-bang",
         "rating": 2.9
       }
-    ]
+    ],
+    "id": "b24fc40f-103a-5fa3-861e-57870393ba75"
   },
   {
     "title": "Джонни-мнемоник",
@@ -380,13 +470,20 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0113481",
         "rating": 5.6,
-        "genres": ["Action", "Sci-Fi", "Thriller"]
+        "genres": [
+          "Action",
+          "Sci-Fi",
+          "Thriller"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40884",
         "rating": 6.1,
-        "genres": ["фантастика", "киберпанк"],
+        "genres": [
+          "фантастика",
+          "киберпанк"
+        ],
         "description": "Джонни — курьер, который перевозит данные в импланте в своей голове. Когда он получает информацию, за которой охотится якудза, его жизнь превращается в бегство."
       },
       {
@@ -394,7 +491,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "johnny-mnemonic",
         "rating": 2.8
       }
-    ]
+    ],
+    "id": "5189c29a-6227-5a52-bc2d-04815ce1b3c3"
   },
   {
     "title": "Империя Рекордс",
@@ -408,13 +506,20 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0112966",
         "rating": 6.7,
-        "genres": ["Comedy", "Drama", "Music"]
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Music"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40885",
-        "rating": 7.0,
-        "genres": ["комедия", "драма"],
+        "rating": 7,
+        "genres": [
+          "комедия",
+          "драма"
+        ],
         "description": "Один день из жизни сотрудников независимого музыкального магазина, которые пытаются спасти его от поглощения крупной сетью."
       },
       {
@@ -422,7 +527,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "empire-records",
         "rating": 3.4
       }
-    ]
+    ],
+    "id": "005ce3d2-9692-53f4-ab19-e4229370ff8b"
   },
   {
     "title": "С широко закрытыми глазами",
@@ -436,13 +542,20 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0120663",
         "rating": 7.5,
-        "genres": ["Drama", "Mystery", "Thriller"]
+        "genres": [
+          "Drama",
+          "Mystery",
+          "Thriller"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40886",
         "rating": 7.7,
-        "genres": ["драма", "триллер"],
+        "genres": [
+          "драма",
+          "триллер"
+        ],
         "description": "После того как жена признается в своих эротических фантазиях, доктор Билл Харфорд отправляется в ночное путешествие по сексуальному подполью Нью-Йорка."
       },
       {
@@ -450,7 +563,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "eyes-wide-shut",
         "rating": 3.8
       }
-    ]
+    ],
+    "id": "7f35da91-f146-5bf0-bb9b-9428d68eab0a"
   },
   {
     "title": "Голый пистолет",
@@ -464,13 +578,18 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0095705",
         "rating": 7.6,
-        "genres": ["Comedy", "Crime"]
+        "genres": [
+          "Comedy",
+          "Crime"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40887",
         "rating": 7.8,
-        "genres": ["комедия"],
+        "genres": [
+          "комедия"
+        ],
         "description": "Неуклюжий лейтенант Фрэнк Дребин расследует покушение на королеву Елизавету II во время визита в США."
       },
       {
@@ -478,7 +597,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "the-naked-gun-from-the-files-of-police-squad",
         "rating": 3.7
       }
-    ]
+    ],
+    "id": "a8944750-2825-5ef6-b5d7-b96519c27d14"
   },
   {
     "title": "В отрыв!",
@@ -492,13 +612,20 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0188674",
         "rating": 7.1,
-        "genres": ["Comedy", "Drama", "Music"]
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Music"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40888",
         "rating": 7.3,
-        "genres": ["комедия", "драма"],
+        "genres": [
+          "комедия",
+          "драма"
+        ],
         "description": "Пять друзей проводят выходные в кардиффской клубной сцене, погружаясь в мир музыки, наркотиков и ночной жизни."
       },
       {
@@ -506,7 +633,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "human-traffic",
         "rating": 3.5
       }
-    ]
+    ],
+    "id": "d9ab31d2-9c86-52c2-a612-d3a430ccfff4"
   },
   {
     "title": "Крупная рыба",
@@ -519,22 +647,30 @@ export const MOVIES_MOCKS: IMedia[] =
       {
         "type": AggregatorType.IMDB,
         "id": "tt0319061",
-        "rating": 8.0,
-        "genres": ["Adventure", "Drama", "Fantasy"]
+        "rating": 8,
+        "genres": [
+          "Adventure",
+          "Drama",
+          "Fantasy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40889",
         "rating": 8.2,
-        "genres": ["фэнтези", "драма"],
+        "genres": [
+          "фэнтези",
+          "драма"
+        ],
         "description": "Умирающий отец рассказывает сыну невероятные истории своей жизни. Сын пытается отделить правду от вымысла и понять своего отца перед его смертью."
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "big-fish",
-        "rating": 4.0
+        "rating": 4
       }
-    ]
+    ],
+    "id": "8ebde00c-959d-5597-9578-56a5e224ace5"
   },
   {
     "title": "Последний киногерой",
@@ -548,13 +684,20 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0107362",
         "rating": 6.4,
-        "genres": ["Action", "Adventure", "Comedy"]
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40890",
         "rating": 6.7,
-        "genres": ["фантастика", "боевик"],
+        "genres": [
+          "фантастика",
+          "боевик"
+        ],
         "description": "Мальчик Дэнни попадает в мир боевиков своего кумира Джека Слэйтера с помощью волшебного билета в кино."
       },
       {
@@ -562,7 +705,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "last-action-hero",
         "rating": 3.2
       }
-    ]
+    ],
+    "id": "943361eb-24d6-5fc0-874a-938c9898b716"
   },
   {
     "title": "Лоуренс Аравийский",
@@ -576,13 +720,20 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0056172",
         "rating": 8.3,
-        "genres": ["Adventure", "Biography", "Drama"]
+        "genres": [
+          "Adventure",
+          "Biography",
+          "Drama"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40891",
         "rating": 8.5,
-        "genres": ["исторический", "драма"],
+        "genres": [
+          "исторический",
+          "драма"
+        ],
         "description": "Эпическая биография Т.Э. Лоуренса, британского офицера, который возглавил арабское восстание против Османской империи во время Первой мировой войны."
       },
       {
@@ -590,7 +741,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "lawrence-of-arabia",
         "rating": 4.3
       }
-    ]
+    ],
+    "id": "4c91b5ec-ab40-5d67-876f-7b64ef9da4b8"
   },
   {
     "title": "Бездельники",
@@ -604,13 +756,17 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0113749",
         "rating": 6.8,
-        "genres": ["Comedy"]
+        "genres": [
+          "Comedy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40892",
-        "rating": 7.0,
-        "genres": ["комедия"],
+        "rating": 7,
+        "genres": [
+          "комедия"
+        ],
         "description": "Два друга проводят день в торговом центре после того, как их девушки бросают их, и попадают в череду абсурдных ситуаций."
       },
       {
@@ -618,7 +774,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "mallrats",
         "rating": 3.3
       }
-    ]
+    ],
+    "id": "2b12ff8d-0277-55a5-89e1-962214076bc2"
   },
   {
     "title": "Сквозь горизонт",
@@ -632,13 +789,20 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0119081",
         "rating": 6.6,
-        "genres": ["Horror", "Sci-Fi", "Thriller"]
+        "genres": [
+          "Horror",
+          "Sci-Fi",
+          "Thriller"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40893",
         "rating": 6.8,
-        "genres": ["ужасы", "фантастика"],
+        "genres": [
+          "ужасы",
+          "фантастика"
+        ],
         "description": "В 2047 году спасательная команда отправляется на поиски пропавшего корабля 'Event Horizon', который неожиданно появился на орбите Нептуна после семи лет отсутствия. На борту они обнаруживают следы ужасных событий."
       },
       {
@@ -646,7 +810,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "event-horizon",
         "rating": 3.3
       }
-    ]
+    ],
+    "id": "7f88e925-c8d5-5a5a-97d4-b5205049b23f"
   },
   {
     "title": "Специалист",
@@ -660,13 +825,19 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0111255",
         "rating": 5.6,
-        "genres": ["Action", "Thriller"]
+        "genres": [
+          "Action",
+          "Thriller"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40894",
-        "rating": 6.0,
-        "genres": ["боевик", "триллер"],
+        "rating": 6,
+        "genres": [
+          "боевик",
+          "триллер"
+        ],
         "description": "Экс-агент ЦРУ Рэй Куик специализируется на взрывах. Когда к нему обращается женщина с просьбой помочь отомстить мафии за убийство родителей, он соглашается, не подозревая, что это ловушка."
       },
       {
@@ -674,10 +845,10 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "the-specialist",
         "rating": 2.7
       }
-    ]
+    ],
+    "id": "c6fc1965-3d23-5fd1-87ec-a3e3163f2e7d"
   },
   {
-    "id": "e33ade56-1121-507e-87e5-fed781b27ec6",
     "title": "Адвокат дьявола",
     "originalTitle": "The Devil's Advocate",
     "year": 1997,
@@ -689,13 +860,21 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0118971",
         "rating": 7.5,
-        "genres": ["Drama", "Horror", "Thriller"]
+        "genres": [
+          "Drama",
+          "Horror",
+          "Thriller"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40895",
         "rating": 7.8,
-        "genres": ["фэнтези", "триллер", "драма"],
+        "genres": [
+          "фэнтези",
+          "триллер",
+          "драма"
+        ],
         "description": "Молодой адвокат Кевин Ломакс получает предложение работы в престижной нью-йоркской фирме. Вскоре он понимает, что его босс Джон Милтон - не кто иной, как сам дьявол."
       },
       {
@@ -703,7 +882,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "the-devils-advocate",
         "rating": 3.6
       }
-    ]
+    ],
+    "id": "e33ade56-1121-507e-87e5-fed781b27ec6"
   },
   {
     "title": "Переговорщик",
@@ -717,13 +897,20 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0120768",
         "rating": 7.3,
-        "genres": ["Action", "Crime", "Drama"]
+        "genres": [
+          "Action",
+          "Crime",
+          "Drama"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40896",
         "rating": 7.6,
-        "genres": ["триллер", "криминал"],
+        "genres": [
+          "триллер",
+          "криминал"
+        ],
         "description": "Лучший переговорщик полиции Чикаго Дэнни Роман, обвиненный в убийстве напарника и коррупции, берет в заложники сотрудников внутреннего расследования, чтобы доказать свою невиновность."
       },
       {
@@ -731,7 +918,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "the-negotiator",
         "rating": 3.4
       }
-    ]
+    ],
+    "id": "6319ea79-c716-5013-8651-465305df0acc"
   },
   {
     "title": "Невиновный",
@@ -745,13 +933,17 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0120483",
         "rating": 5.7,
-        "genres": ["Comedy"]
+        "genres": [
+          "Comedy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40897",
-        "rating": 6.0,
-        "genres": ["комедия"],
+        "rating": 6,
+        "genres": [
+          "комедия"
+        ],
         "description": "Пародия на триллеры в исполнении Лесли Нильсена. Герой оказывается в центре заговора и вынужден скрываться, доказывая свою невиновность."
       },
       {
@@ -759,7 +951,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "wrongfully-accused",
         "rating": 2.8
       }
-    ]
+    ],
+    "id": "2f0337fc-2f41-5ebe-b4f7-b772e3c6349c"
   },
   {
     "title": "Гудзонский ястреб",
@@ -773,13 +966,20 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0102070",
         "rating": 5.7,
-        "genres": ["Action", "Adventure", "Comedy"]
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40898",
         "rating": 6.2,
-        "genres": ["комедия", "боевик"],
+        "genres": [
+          "комедия",
+          "боевик"
+        ],
         "description": "Вор-джентльмен Эдди 'Ястреб' Хадсон выходит из тюрьмы и сразу же втягивается в авантюру по похищению произведений искусства Леонардо да Винчи для таинственных заказчиков."
       },
       {
@@ -787,7 +987,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "hudson-hawk",
         "rating": 2.9
       }
-    ]
+    ],
+    "id": "7e7310fc-be2b-5421-9b5a-798c46c9be68"
   },
   {
     "title": "Джерри Магуайер",
@@ -801,13 +1002,21 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0116695",
         "rating": 7.3,
-        "genres": ["Comedy", "Drama", "Romance"]
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Romance"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40899",
         "rating": 7.6,
-        "genres": ["драма", "комедия", "спорт"],
+        "genres": [
+          "драма",
+          "комедия",
+          "спорт"
+        ],
         "description": "Спортивный агент Джерри Магуайер теряет работу после того, как публикует манифест о честности в спортивном бизнесе. Единственный, кто остается с ним - футболист Род Тидвелл и влюбленная в него секретарша."
       },
       {
@@ -815,7 +1024,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "jerry-maguire",
         "rating": 3.5
       }
-    ]
+    ],
+    "id": "86ff9f85-8bd0-5957-9325-338114fa7ef6"
   },
   {
     "title": "История о нас",
@@ -829,21 +1039,29 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0160916",
         "rating": 6.3,
-        "genres": ["Comedy", "Drama", "Romance"]
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Romance"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40900",
         "rating": 6.5,
-        "genres": ["драма", "мелодрама"],
+        "genres": [
+          "драма",
+          "мелодрама"
+        ],
         "description": "Бен и Кэти Джордан проводят лето отдельно друг от друга, размышляя о 15 годах брака и решая, стоит ли им продолжать отношения или подать на развод."
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "the-story-of-us",
-        "rating": 3.0
+        "rating": 3
       }
-    ]
+    ],
+    "id": "598ef9e8-8ac0-559c-905f-d34ee7873e8d"
   },
   {
     "title": "Казино",
@@ -857,13 +1075,19 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0112641",
         "rating": 8.2,
-        "genres": ["Crime", "Drama"]
+        "genres": [
+          "Crime",
+          "Drama"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40901",
         "rating": 8.4,
-        "genres": ["криминал", "драма"],
+        "genres": [
+          "криминал",
+          "драма"
+        ],
         "description": "Лас-Вегас, 1970-е. Сэм 'Ас' Ротштейн управляет казино 'Танжерс' для мафии. Его друг Ники Санторо обеспечивает безопасность, но их отношения осложняются, когда Сэм женится на бывшей проститутке Джинджер."
       },
       {
@@ -871,7 +1095,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "casino",
         "rating": 4.1
       }
-    ]
+    ],
+    "id": "92d96677-64a5-577e-9e8f-00dc4f14b0ab"
   },
   {
     "title": "Кикбоксер",
@@ -885,13 +1110,17 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0097659",
         "rating": 6.8,
-        "genres": ["Action"]
+        "genres": [
+          "Action"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40902",
         "rating": 7.1,
-        "genres": ["боевик"],
+        "genres": [
+          "боевик"
+        ],
         "description": "Курт Слоан едет в Таиланд, чтобы отомстить за жестокое избиение своего брата Эрика, чемпиона по кикбоксингу, которое организовал местный боец Тонг По."
       },
       {
@@ -899,7 +1128,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "kickboxer",
         "rating": 3.2
       }
-    ]
+    ],
+    "id": "54f6a495-cef2-5a68-9ea6-0e7687f05ae8"
   },
   {
     "title": "Мэверик",
@@ -912,14 +1142,21 @@ export const MOVIES_MOCKS: IMedia[] =
       {
         "type": AggregatorType.IMDB,
         "id": "tt0110478",
-        "rating": 7.0,
-        "genres": ["Action", "Adventure", "Comedy"]
+        "rating": 7,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40903",
         "rating": 7.3,
-        "genres": ["комедия", "вестерн"],
+        "genres": [
+          "комедия",
+          "вестерн"
+        ],
         "description": "Бретт Мэверик - ловкий игрок в покер, который стремится собрать деньги для участия в крупном турнире. В пути он встречает красивую мошенницу Аннабелль и загадочного маршала."
       },
       {
@@ -927,7 +1164,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "maverick",
         "rating": 3.3
       }
-    ]
+    ],
+    "id": "7e983d49-e684-5a7c-9cb4-fe6220bef158"
   },
   {
     "title": "Последний бойскаут",
@@ -940,14 +1178,20 @@ export const MOVIES_MOCKS: IMedia[] =
       {
         "type": AggregatorType.IMDB,
         "id": "tt0102266",
-        "rating": 7.0,
-        "genres": ["Action", "Comedy", "Crime"]
+        "rating": 7,
+        "genres": [
+          "Action",
+          "Comedy",
+          "Crime"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40904",
         "rating": 7.3,
-        "genres": ["боевик"],
+        "genres": [
+          "боевик"
+        ],
         "description": "Частный детектив Джо Халленбек и бывший футболист Джимми Дикс вынуждены объединиться, чтобы расследовать убийство подруги Джимми и раскрыть коррупционный заговор в профессиональном футболе."
       },
       {
@@ -955,7 +1199,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "the-last-boy-scout",
         "rating": 3.4
       }
-    ]
+    ],
+    "id": "f44ef6eb-c077-5e2b-9347-609c791a2092"
   },
   {
     "title": "Правдивая ложь",
@@ -969,13 +1214,19 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0111503",
         "rating": 7.2,
-        "genres": ["Action", "Comedy"]
+        "genres": [
+          "Action",
+          "Comedy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "462",
         "rating": 7.9,
-        "genres": ["Боевик", "Комедия"],
+        "genres": [
+          "Боевик",
+          "Комедия"
+        ],
         "description": "Гарри — супершпион, работающий на американскую разведку. Он скрывает свою истинную профессию от жены Хелен, которая считает его скучным продавцом компьютеров. Когда Гарри узнаёт, что Хелен флиртует с подозрительным мужчиной, он использует все свои навыки, чтобы разоблачить его."
       },
       {
@@ -983,7 +1234,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "true-lies",
         "rating": 3.5
       }
-    ]
+    ],
+    "id": "d2c9faea-97ca-5018-b509-ee862420350a"
   },
   {
     "title": "Рождённый четвёртого июля",
@@ -997,13 +1249,20 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0096969",
         "rating": 7.2,
-        "genres": ["Biography", "Drama", "War"]
+        "genres": [
+          "Biography",
+          "Drama",
+          "War"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "460",
         "rating": 7.7,
-        "genres": ["Военный", "Драма"],
+        "genres": [
+          "Военный",
+          "Драма"
+        ],
         "description": "Рон Ковик — патриотично настроенный молодой человек, который отправляется во Вьетнам, полный желания служить своей стране. Однако война меняет его взгляды на жизнь, и он становится активным участником антивоенного движения."
       },
       {
@@ -1011,7 +1270,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "born-on-the-fourth-of-july",
         "rating": 3.7
       }
-    ]
+    ],
+    "id": "ec0c82e7-c043-5008-b122-444c15efc358"
   },
   {
     "title": "Совершенно секретно!",
@@ -1025,13 +1285,17 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0088286",
         "rating": 7.2,
-        "genres": ["Comedy"]
+        "genres": [
+          "Comedy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "461",
         "rating": 7.5,
-        "genres": ["Комедия"],
+        "genres": [
+          "Комедия"
+        ],
         "description": "Американский рок-певец Ник Риверс приезжает с гастролями в Восточную Германию, где случайно оказывается вовлечён в деятельность подпольного сопротивления. Фильм пародирует шпионские боевики и мюзиклы эпохи холодной войны."
       },
       {
@@ -1039,7 +1303,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "top-secret",
         "rating": 3.6
       }
-    ]
+    ],
+    "id": "33b170eb-243b-5062-8d71-89d1a2db18ce"
   },
   {
     "title": "Шакал",
@@ -1053,13 +1318,19 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0119395",
         "rating": 6.4,
-        "genres": ["Action", "Thriller"]
+        "genres": [
+          "Action",
+          "Thriller"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "463",
         "rating": 7.1,
-        "genres": ["Боевик", "Триллер"],
+        "genres": [
+          "Боевик",
+          "Триллер"
+        ],
         "description": "Таинственный наёмник по прозвищу Шакал получает задание убить высокопоставленного американского чиновника. ФБР и российская мафия объединяются, чтобы остановить его, используя бывшего заключённого в качестве приманки."
       },
       {
@@ -1067,7 +1338,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "the-jackal",
         "rating": 2.9
       }
-    ]
+    ],
+    "id": "ba35623e-c174-5dd5-ba58-158b1702b4b8"
   },
   {
     "title": "Матрица",
@@ -1081,13 +1353,19 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0133093",
         "rating": 8.7,
-        "genres": ["Action", "Sci-Fi"]
+        "genres": [
+          "Action",
+          "Sci-Fi"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "464",
         "rating": 8.5,
-        "genres": ["Фантастика", "Боевик"],
+        "genres": [
+          "Фантастика",
+          "Боевик"
+        ],
         "description": "Хакер по кличке Нео узнаёт страшную правду: мир, в котором он живёт, — это иллюзия, созданная разумными машинами, поработившими человечество. Нео присоединяется к группе повстанцев, которые борются против системы."
       },
       {
@@ -1095,7 +1373,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "the-matrix",
         "rating": 4.2
       }
-    ]
+    ],
+    "id": "8d979f89-2762-5566-9a07-37248a8275e3"
   },
   {
     "title": "Матрица: Перезагрузка",
@@ -1109,13 +1388,19 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0234215",
         "rating": 7.2,
-        "genres": ["Action", "Sci-Fi"]
+        "genres": [
+          "Action",
+          "Sci-Fi"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "465",
         "rating": 7.8,
-        "genres": ["Фантастика", "Боевик"],
+        "genres": [
+          "Фантастика",
+          "Боевик"
+        ],
         "description": "Нео, Тринити и Морфеус продолжают борьбу против машин. Нео пытается понять природу своих способностей, в то время как армия машин готовится к атаке на последний оплот человечества — город Зион."
       },
       {
@@ -1123,9 +1408,11 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "the-matrix-reloaded",
         "rating": 3.5
       }
-    ]
+    ],
+    "id": "f4430883-1781-5d1e-b7b0-c7c534807d51"
   },
   {
+     "id": "f1c3e166-4886-5e6f-a557-c28782e9c4c3",
     "title": "Матрица: Революция",
     "originalTitle": "The Matrix Revolution",
     "year": 2003,
@@ -1137,13 +1424,19 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0242653",
         "rating": 6.8,
-        "genres": ["Action", "Sci-Fi"]
+        "genres": [
+          "Action",
+          "Sci-Fi"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "466",
         "rating": 7.5,
-        "genres": ["Фантастика", "Боевик"],
+        "genres": [
+          "Фантастика",
+          "Боевик"
+        ],
         "description": "Заключительная часть трилогии. Нео отправляется в Матрицу, чтобы встретиться с Архитектором, в то время как жители Зиона готовятся к последней битве с армией машин. Судьба человечества висит на волоске."
       },
       {
@@ -1165,21 +1458,28 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0388795",
         "rating": 7.7,
-        "genres": ["Drama", "Romance"]
+        "genres": [
+          "Drama",
+          "Romance"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "467",
         "rating": 7.9,
-        "genres": ["Драма", "Мелодрама"],
+        "genres": [
+          "Драма",
+          "Мелодрама"
+        ],
         "description": "Двое молодых ковбоев, Эннис и Джек, встречаются на работе летом 1963 года и обнаруживают, что их связывает не только дружба. Их отношения продолжаются на протяжении многих лет, несмотря на социальные нормы и личные обязательства."
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "brokeback-mountain",
-        "rating": 4.0
+        "rating": 4
       }
-    ]
+    ],
+    "id": "a65c31bf-0b27-5188-9979-59b4a96b4a97"
   },
   {
     "title": "Где моя тачка, чувак?",
@@ -1193,13 +1493,17 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0242423",
         "rating": 5.5,
-        "genres": ["Comedy"]
+        "genres": [
+          "Comedy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "468",
         "rating": 6.3,
-        "genres": ["Комедия"],
+        "genres": [
+          "Комедия"
+        ],
         "description": "Джесси и Честер просыпаются после бурной вечеринки и не могут вспомнить, где оставили свою машину. Их поиски превращаются в череду абсурдных приключений с участием инопланетян, стриптизёрш и культистов."
       },
       {
@@ -1207,9 +1511,11 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "dude-wheres-my-car",
         "rating": 2.7
       }
-    ]
+    ],
+    "id": "a40287a8-35ef-5722-80b4-fa78042358c3"
   },
   {
+    "id": "fc0f94d1-9a6c-5c67-a89a-24d27cce2b9f",
     "title": "Фанатик",
     "originalTitle": "The Believer",
     "year": 2001,
@@ -1221,13 +1527,19 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0247199",
         "rating": 7.1,
-        "genres": ["Drama", "Thriller"]
+        "genres": [
+          "Drama",
+          "Thriller"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "469",
         "rating": 7.3,
-        "genres": ["Триллер", "Драма"],
+        "genres": [
+          "Триллер",
+          "Драма"
+        ],
         "description": "Дэнни Бэлнт — молодой еврей, который становится неонацистом. Его внутренний конфликт и ненависть к самому себе приводят к трагическим последствиям. Фильм основан на реальной истории."
       },
       {
@@ -1238,34 +1550,7 @@ export const MOVIES_MOCKS: IMedia[] =
     ]
   },
   {
-    "title": "Призрачный мир",
-    "originalTitle": "Ghost World",
-    "year": 2001,
-    "description": "Две подруги-подростки пытаются найти свое место в мире после школы.",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTI4NzI5NzEwNl5BMl5BanBnXkFtZTcwNjc1NjQyMQ@@._V1_.jpg",
-    "type": MediaType.Movie,
-    "aggregators": [
-      {
-        "type": AggregatorType.IMDB,
-        "id": "tt0162346",
-        "rating": 7.3,
-        "genres": ["Comedy", "Drama"]
-      },
-      {
-        "type": AggregatorType.Kinopoisk,
-        "id": "470",
-        "rating": 7.5,
-        "genres": ["Драма", "Комедия"],
-        "description": "Энид и Ребекка — две подруги-подростки, которые только что окончили школу. Они цинично наблюдают за окружающим миром, но постепенно их пути расходятся, когда Энид начинает общаться с одиноким коллекционером пластинок."
-      },
-      {
-        "type": AggregatorType.Letterboxd,
-        "id": "ghost-world",
-        "rating": 3.8
-      }
-    ]
-  },
-  {
+    "id": "4a371d34-ec51-5e27-8100-dbbc7409257c",
     "title": "Гитлер капут!",
     "originalTitle": "Гитлер капут!",
     "year": 2008,
@@ -1277,13 +1562,19 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt1230165",
         "rating": 5.2,
-        "genres": ["Comedy", "War"]
+        "genres": [
+          "Comedy",
+          "War"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "471",
         "rating": 6.1,
-        "genres": ["Комедия", "Военный"],
+        "genres": [
+          "Комедия",
+          "Военный"
+        ],
         "description": "Сатирическая комедия о Великой Отечественной войне, где советские разведчики внедряются в ближайшее окружение Гитлера. Фильм пародирует как советские, так и немецкие военные фильмы."
       },
       {
@@ -1305,13 +1596,21 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0320661",
         "rating": 7.2,
-        "genres": ["Adventure", "Drama", "History"]
+        "genres": [
+          "Adventure",
+          "Drama",
+          "History"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "472",
         "rating": 7.6,
-        "genres": ["Исторический", "Драма", "Военный"],
+        "genres": [
+          "Исторический",
+          "Драма",
+          "Военный"
+        ],
         "description": "XII век. Балиан, французский кузнец, после смерти жены отправляется в Иерусалим, где становится защитником города во время осады крестоносцами. Ему предстоит сделать трудный выбор между верой и долгом."
       },
       {
@@ -1319,7 +1618,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "kingdom-of-heaven",
         "rating": 3.7
       }
-    ]
+    ],
+    "id": "02b23257-eff0-5d21-8e28-d05da6f4583d"
   },
   {
     "title": "Дорожное приключение",
@@ -1333,13 +1633,17 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0215129",
         "rating": 6.4,
-        "genres": ["Comedy"]
+        "genres": [
+          "Comedy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "473",
         "rating": 6.7,
-        "genres": ["Комедия"],
+        "genres": [
+          "Комедия"
+        ],
         "description": "Группа студентов колледжа отправляется в безумное путешествие через всю страну, чтобы вернуть компрометирующую видеокассету, которую случайно отправили девушке одного из них. По пути их ждут невероятные приключения."
       },
       {
@@ -1347,7 +1651,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "road-trip",
         "rating": 2.9
       }
-    ]
+    ],
+    "id": "77c19105-cd55-5af1-9c66-d29d9c3bbb95"
   },
   {
     "title": "Самый лучший фильм",
@@ -1361,13 +1666,18 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt1230166",
         "rating": 4.5,
-        "genres": ["Comedy"]
+        "genres": [
+          "Comedy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "474",
         "rating": 5.8,
-        "genres": ["Комедия", "Пародия"],
+        "genres": [
+          "Комедия",
+          "Пародия"
+        ],
         "description": "Пародийный фильм, высмеивающий клише российского кино и телевидения 2000-х годов. Главный герой — простой парень, который случайно становится звездой, но его слава оказывается мимолётной."
       },
       {
@@ -1375,7 +1685,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "samyj-luchshij-film",
         "rating": 2.1
       }
-    ]
+    ],
+    "id": "a0124612-884c-5d53-990b-669e610cad4d"
   },
   {
     "title": "Отступники",
@@ -1389,13 +1700,21 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0407887",
         "rating": 8.5,
-        "genres": ["Crime", "Drama", "Thriller"]
+        "genres": [
+          "Crime",
+          "Drama",
+          "Thriller"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "475",
         "rating": 8.3,
-        "genres": ["Криминал", "Триллер", "Драма"],
+        "genres": [
+          "Криминал",
+          "Триллер",
+          "Драма"
+        ],
         "description": "Бостон, 2000-е годы. Полиция внедряет своего агента в ирландскую мафию, в то время как мафия внедряет своего человека в полицию. Оба лагеря пытаются вычислить предателя в своих рядах, что приводит к кровавой развязке."
       },
       {
@@ -1403,7 +1722,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "the-departed",
         "rating": 4.1
       }
-    ]
+    ],
+    "id": "de93a71a-6bbb-5cc2-b98f-99e18bd4bbe5"
   },
   {
     "title": "Ванильное небо",
@@ -1417,13 +1737,21 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0259711",
         "rating": 6.9,
-        "genres": ["Fantasy", "Mystery", "Romance"]
+        "genres": [
+          "Fantasy",
+          "Mystery",
+          "Romance"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "476",
         "rating": 7.4,
-        "genres": ["Фантастика", "Триллер", "Драма"],
+        "genres": [
+          "Фантастика",
+          "Триллер",
+          "Драма"
+        ],
         "description": "Дэвид Эймс — богатый и успешный издатель, чья жизнь меняется после автомобильной аварии, устроенной его ревнивой любовницей. Он оказывается в странном мире, где реальность смешивается с кошмарами, и пытается понять, что с ним происходит."
       },
       {
@@ -1431,35 +1759,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "vanilla-sky",
         "rating": 3.5
       }
-    ]
-  },
-  {
-    "title": "Вавилон",
-    "originalTitle": "Babel",
-    "year": 2006,
-    "description": "Переплетенные истории людей из разных стран, связанные одним выстрелом.",
-    "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwup8wFe6TH4iF1zUBMd94Deka4ayhAuwopQ&s",
-    "type": MediaType.Movie,
-    "aggregators": [
-      {
-        "type": AggregatorType.IMDB,
-        "id": "tt0449467",
-        "rating": 7.4,
-        "genres": ["Drama"]
-      },
-      {
-        "type": AggregatorType.Kinopoisk,
-        "id": "477",
-        "rating": 7.6,
-        "genres": ["Драма"],
-        "description": "Четыре истории, происходящие в разных уголках мира, связаны между собой случайным выстрелом из винтовки. Фильм исследует тему непонимания между людьми разных культур и языков."
-      },
-      {
-        "type": AggregatorType.Letterboxd,
-        "id": "babel",
-        "rating": 3.7
-      }
-    ]
+    ],
+    "id": "231d8a8b-fe4b-5af0-b0b9-cc126cb74182"
   },
   {
     "title": "Возвращение",
@@ -1473,13 +1774,22 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0460740",
         "rating": 7.1,
-        "genres": ["Comedy", "Drama", "Fantasy"]
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Fantasy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "478",
         "rating": 7.3,
-        "genres": ["Драма", "Мелодрама", "Комедия", "Фэнтези"],
+        "genres": [
+          "Драма",
+          "Мелодрама",
+          "Комедия",
+          "Фэнтези"
+        ],
         "description": "После болезненного расставания с девушкой Бен страдает от бессонницы. Чтобы занять себя, он устраивается на ночную смену в супермаркет, где обнаруживает удивительную способность останавливать время. Это даёт ему возможность по-новому взглянуть на жизнь и искусство."
       },
       {
@@ -1487,7 +1797,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "cashback",
         "rating": 3.4
       }
-    ]
+    ],
+    "id": "5a0ae0a7-1ad3-5bd5-a549-10095e460997"
   },
   {
     "title": "Константин: Повелитель тьмы",
@@ -1500,14 +1811,22 @@ export const MOVIES_MOCKS: IMedia[] =
       {
         "type": AggregatorType.IMDB,
         "id": "tt0360486",
-        "rating": 7.0,
-        "genres": ["Action", "Fantasy", "Horror"]
+        "rating": 7,
+        "genres": [
+          "Action",
+          "Fantasy",
+          "Horror"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "479",
         "rating": 7.2,
-        "genres": ["Фантастика", "Ужасы", "Фэнтези"],
+        "genres": [
+          "Фантастика",
+          "Ужасы",
+          "Фэнтези"
+        ],
         "description": "Джон Константин — экзорцист, который может видеть ангелов и демонов, скрывающихся среди людей. Когда полицейская Анджела Додсон обращается к нему за помощью в расследовании смерти своей сестры, Константин оказывается втянут в битву между небом и адом."
       },
       {
@@ -1515,7 +1834,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "constantine",
         "rating": 3.3
       }
-    ]
+    ],
+    "id": "cd36352b-a88b-5f38-b844-f4e066db3975"
   },
   {
     "title": "Самый лучший фильм 3-ДЭ",
@@ -1529,21 +1849,30 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt1937109",
         "rating": 3.2,
-        "genres": ["Comedy", "Parody"]
+        "genres": [
+          "Comedy",
+          "Parody"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "462682",
         "rating": 4.1,
-        "genres": ["Комедия", "Пародия"]
+        "genres": [
+          "Комедия",
+          "Пародия"
+        ]
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "the-best-movie-3d",
         "rating": 2.8,
-        "genres": ["Comedy"]
+        "genres": [
+          "Comedy"
+        ]
       }
-    ]
+    ],
+    "id": "5cfb93d3-12ed-509d-81ac-38b8f9308614",
   },
   {
     "title": "Шестой день",
@@ -1557,21 +1886,33 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0216216",
         "rating": 5.9,
-        "genres": ["Action", "Sci-Fi", "Thriller"]
+        "genres": [
+          "Action",
+          "Sci-Fi",
+          "Thriller"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "588",
         "rating": 6.8,
-        "genres": ["Фантастика", "Боевик", "Триллер"]
+        "genres": [
+          "Фантастика",
+          "Боевик",
+          "Триллер"
+        ]
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "the-6th-day",
         "rating": 5.7,
-        "genres": ["Science Fiction", "Action"]
+        "genres": [
+          "Science Fiction",
+          "Action"
+        ]
       }
-    ]
+    ],
+    "id": "5c2aca75-2604-5512-8a88-f0c995016bff"
   },
   {
     "title": "Бегущий по лезвию 2049",
@@ -1584,22 +1925,34 @@ export const MOVIES_MOCKS: IMedia[] =
       {
         "type": AggregatorType.IMDB,
         "id": "tt1856101",
-        "rating": 8.0,
-        "genres": ["Action", "Drama", "Mystery"]
+        "rating": 8,
+        "genres": [
+          "Action",
+          "Drama",
+          "Mystery"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "589290",
         "rating": 7.5,
-        "genres": ["Фантастика", "Драма", "Детектив"]
+        "genres": [
+          "Фантастика",
+          "Драма",
+          "Детектив"
+        ]
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "blade-runner-2049",
         "rating": 4.1,
-        "genres": ["Science Fiction", "Drama"]
+        "genres": [
+          "Science Fiction",
+          "Drama"
+        ]
       }
-    ]
+    ],
+    "id": "3f80fad2-d229-5ee4-85b0-723915f071e0"
   },
   {
     "title": "Яркость",
@@ -1613,21 +1966,33 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt5519340",
         "rating": 6.3,
-        "genres": ["Action", "Crime", "Fantasy"]
+        "genres": [
+          "Action",
+          "Crime",
+          "Fantasy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "1045582",
         "rating": 6.1,
-        "genres": ["Фэнтези", "Боевик", "Криминал"]
+        "genres": [
+          "Фэнтези",
+          "Боевик",
+          "Криминал"
+        ]
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "bright-2017",
         "rating": 2.9,
-        "genres": ["Fantasy", "Action"]
+        "genres": [
+          "Fantasy",
+          "Action"
+        ]
       }
-    ]
+    ],
+    "id": ""
   },
   {
     "title": "Из Парижа с любовью",
@@ -1641,21 +2006,33 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt1179034",
         "rating": 6.5,
-        "genres": ["Action", "Crime", "Thriller"]
+        "genres": [
+          "Action",
+          "Crime",
+          "Thriller"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "408878",
         "rating": 6.7,
-        "genres": ["Боевик", "Криминал", "Триллер"]
+        "genres": [
+          "Боевик",
+          "Криминал",
+          "Триллер"
+        ]
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "from-paris-with-love",
-        "rating": 3.0,
-        "genres": ["Action", "Thriller"]
+        "rating": 3,
+        "genres": [
+          "Action",
+          "Thriller"
+        ]
       }
-    ]
+    ],
+    "id": "28e76770-c17d-5a01-a886-70f7619e9855"
   },
   {
     "title": "Ла-Ла Ленд",
@@ -1668,22 +2045,34 @@ export const MOVIES_MOCKS: IMedia[] =
       {
         "type": AggregatorType.IMDB,
         "id": "tt3783958",
-        "rating": 8.0,
-        "genres": ["Comedy", "Drama", "Music"]
+        "rating": 8,
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Music"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "841081",
         "rating": 7.8,
-        "genres": ["Мюзикл", "Драма", "Мелодрама"]
+        "genres": [
+          "Мюзикл",
+          "Драма",
+          "Мелодрама"
+        ]
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "la-la-land",
         "rating": 4.1,
-        "genres": ["Musical", "Romance"]
+        "genres": [
+          "Musical",
+          "Romance"
+        ]
       }
-    ]
+    ],
+    "id": "4c2fe69a-b257-53aa-bfe0-f29a8fb346e1"
   },
   {
     "title": "Выстрел в пустоту",
@@ -1697,21 +2086,34 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt4633690",
         "rating": 7.3,
-        "genres": ["Crime", "Drama", "Thriller"]
+        "genres": [
+          "Crime",
+          "Drama",
+          "Thriller"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "1045589",
         "rating": 7.4,
-        "genres": ["Криминал", "Драма", "Триллер"]
+        "genres": [
+          "Криминал",
+          "Драма",
+          "Триллер"
+        ]
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "shot-caller-2017",
         "rating": 3.5,
-        "genres": ["Crime", "Drama", "Thriller"]
+        "genres": [
+          "Crime",
+          "Drama",
+          "Thriller"
+        ]
       }
-    ]
+    ],
+    "id": "94fd86f6-560a-5fac-a3bf-2c10cf101fc1"
   },
   {
     "title": "Остров проклятых",
@@ -1725,21 +2127,32 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt1130884",
         "rating": 8.2,
-        "genres": ["Mystery", "Thriller"]
+        "genres": [
+          "Mystery",
+          "Thriller"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "462360",
         "rating": 8.1,
-        "genres": ["Детектив", "Триллер", "Драма"]
+        "genres": [
+          "Детектив",
+          "Триллер",
+          "Драма"
+        ]
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "shutter-island-2010",
-        "rating": 4.0,
-        "genres": ["Mystery", "Thriller"]
+        "rating": 4,
+        "genres": [
+          "Mystery",
+          "Thriller"
+        ]
       }
-    ]
+    ],
+    "id": "50ad3446-7773-593e-97aa-6a3ddc71448b"
   },
   {
     "title": "Маяк",
@@ -1753,21 +2166,33 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt7984734",
         "rating": 7.5,
-        "genres": ["Drama", "Fantasy", "Horror"]
+        "genres": [
+          "Drama",
+          "Fantasy",
+          "Horror"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "1219149",
         "rating": 7.1,
-        "genres": ["Ужасы", "Драма", "Триллер"]
+        "genres": [
+          "Ужасы",
+          "Драма",
+          "Триллер"
+        ]
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "the-lighthouse-2019",
         "rating": 4.1,
-        "genres": ["Horror", "Drama"]
+        "genres": [
+          "Horror",
+          "Drama"
+        ]
       }
-    ]
+    ],
+    "id": "2722dffc-352d-5b7d-a2b5-cdf031915a07"
   },
   {
     "title": "Невероятная жизнь Уолтера Митти",
@@ -1781,21 +2206,33 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0359950",
         "rating": 7.3,
-        "genres": ["Adventure", "Comedy", "Drama"]
+        "genres": [
+          "Adventure",
+          "Comedy",
+          "Drama"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "677683",
         "rating": 7.8,
-        "genres": ["Приключения", "Драма", "Комедия"]
+        "genres": [
+          "Приключения",
+          "Драма",
+          "Комедия"
+        ]
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "the-secret-life-of-walter-mitty-2013",
         "rating": 3.6,
-        "genres": ["Adventure", "Comedy"]
+        "genres": [
+          "Adventure",
+          "Comedy"
+        ]
       }
-    ]
+    ],
+    "id": "98f34ef9-d561-5fb5-81df-1993e8521e09"
   },
   {
     "title": "Весёлые каникулы",
@@ -1809,21 +2246,33 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt1567609",
         "rating": 6.9,
-        "genres": ["Action", "Crime", "Drama"]
+        "genres": [
+          "Action",
+          "Crime",
+          "Drama"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "573759",
         "rating": 7.1,
-        "genres": ["Боевик", "Криминал", "Драма"]
+        "genres": [
+          "Боевик",
+          "Криминал",
+          "Драма"
+        ]
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "get-the-gringo",
         "rating": 3.2,
-        "genres": ["Action", "Crime"]
+        "genres": [
+          "Action",
+          "Crime"
+        ]
       }
-    ]
+    ],
+    "id": "b813c1b6-22c3-5ea8-822d-ad8c79d0c0ee"
   },
   {
     "title": "Всё самое лучшее",
@@ -1837,21 +2286,33 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt1178663",
         "rating": 6.4,
-        "genres": ["Drama", "Mystery", "Romance"]
+        "genres": [
+          "Drama",
+          "Mystery",
+          "Romance"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "408878",
         "rating": 6.7,
-        "genres": ["Драма", "Триллер", "Мелодрама"]
+        "genres": [
+          "Драма",
+          "Триллер",
+          "Мелодрама"
+        ]
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "all-good-things",
-        "rating": 3.0,
-        "genres": ["Drama", "Mystery"]
+        "rating": 3,
+        "genres": [
+          "Drama",
+          "Mystery"
+        ]
       }
-    ]
+    ],
+    "id": "b56a6058-88d9-5191-b9fd-82b8f0ba12bb"
   },
   {
     "title": "Интерстеллар",
@@ -1865,21 +2326,33 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0816692",
         "rating": 8.6,
-        "genres": ["Adventure", "Drama", "Sci-Fi"]
+        "genres": [
+          "Adventure",
+          "Drama",
+          "Sci-Fi"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "258687",
         "rating": 8.6,
-        "genres": ["Фантастика", "Драма", "Приключения"]
+        "genres": [
+          "Фантастика",
+          "Драма",
+          "Приключения"
+        ]
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "interstellar-2014",
         "rating": 4.2,
-        "genres": ["Science Fiction", "Drama"]
+        "genres": [
+          "Science Fiction",
+          "Drama"
+        ]
       }
-    ]
+    ],
+    "id": "8c3e794a-ebc6-5c50-84b8-649955c52e70"
   },
   {
     "title": "Майор Гром: Чумной Доктор",
@@ -1893,22 +2366,34 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt11704112",
         "rating": 6.3,
-        "genres": ["Action", "Crime", "Drama"]
+        "genres": [
+          "Action",
+          "Crime",
+          "Drama"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "1219149",
         "rating": 6.8,
-        "genres": ["Боевик", "Криминал", "Драма"],
+        "genres": [
+          "Боевик",
+          "Криминал",
+          "Драма"
+        ],
         "description": "Игорь Гром — опытный следователь из Петербурга, известный своим пренебрежением к бюрократии и умением раскрывать самые сложные преступления. Когда в городе появляется таинственный преступник, называющий себя Чумным Доктором, Гром вынужден выйти на тропу войны."
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "mayor-grom-plague-doctor",
         "rating": 3.1,
-        "genres": ["Action", "Crime"]
+        "genres": [
+          "Action",
+          "Crime"
+        ]
       }
-    ]
+    ],
+    "id": "847013a5-7203-512f-a0b8-d008e7759610"
   },
   {
     "title": "Майор Гром: Трудное детство",
@@ -1922,51 +2407,34 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt12345678",
         "rating": 7.2,
-        "genres": ["Action", "Crime", "Adventure"]
+        "genres": [
+          "Action",
+          "Crime",
+          "Adventure"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "1234567",
         "rating": 7.5,
-        "genres": ["Боевик", "Криминал", "Приключения"],
+        "genres": [
+          "Боевик",
+          "Криминал",
+          "Приключения"
+        ],
         "description": "Молодой Игорь Гром сталкивается с несправедливостью в родном городе, что заставляет его пересмотреть свои взгляды на жизнь и выбрать путь служения закону."
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "major-grom-plague-doctor",
         "rating": 3.8,
-        "genres": ["Action", "Crime"]
+        "genres": [
+          "Action",
+          "Crime"
+        ]
       }
-    ]
-  },
-  {
-    "title": "Вавилон",
-    "originalTitle": "Babylon",
-    "year": 2022,
-    "description": "Эпическая история о взлетах и падениях нескольких персонажей во времена перехода Голливуда от немого кино к звуковому.",
-    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNjlkYjc4NGMtZjc3MS00NjQ3LTk4MmUtMTkwZGZjODE1ZDVlXkEyXkFqcGdeQXVyODk4OTc3MTY@._V1_.jpg",
-    "type": MediaType.Movie,
-    "aggregators": [
-      {
-        "type": AggregatorType.IMDB,
-        "id": "tt10640346",
-        "rating": 7.3,
-        "genres": ["Drama", "Comedy"]
-      },
-      {
-        "type": AggregatorType.Kinopoisk,
-        "id": "1234568",
-        "rating": 7.1,
-        "genres": ["Драма", "Комедия"],
-        "description": "Грандиозная панорама Голливуда 1920-х годов, где смешались гении, безумцы и новые технологии кинематографа."
-      },
-      {
-        "type": AggregatorType.Letterboxd,
-        "id": "babylon-2022",
-        "rating": 3.9,
-        "genres": ["Drama", "Comedy"]
-      }
-    ]
+    ],
+    "id": "bfe8c670-6eeb-5fea-a9ca-3065d9ff79e8"
   },
   {
     "title": "Ужин по-американски",
@@ -1979,52 +2447,35 @@ export const MOVIES_MOCKS: IMedia[] =
       {
         "type": AggregatorType.IMDB,
         "id": "tt8262802",
-        "rating": 7.0,
-        "genres": ["Comedy", "Drama", "Romance"]
+        "rating": 7,
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Romance"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "1234569",
         "rating": 7.3,
-        "genres": ["Комедия", "Драма", "Мелодрама"],
+        "genres": [
+          "Комедия",
+          "Драма",
+          "Мелодрама"
+        ],
         "description": "Неожиданная встреча между панк-музыкантом и молодой женщиной приводит к серии безумных приключений, которые меняют их жизни."
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "dinner-in-america",
         "rating": 3.7,
-        "genres": ["Comedy", "Drama"]
+        "genres": [
+          "Comedy",
+          "Drama"
+        ]
       }
-    ]
-  },
-  {
-    "title": "Идеальные дни",
-    "originalTitle": "Perfect Days",
-    "year": 2023,
-    "description": "История токийского уборщика туалетов, который находит красоту в простых повседневных моментах.",
-    "posterUrl": "https://upload.wikimedia.org/wikipedia/ru/2/24/Perfect_Days.jpeg",
-    "type": MediaType.Movie,
-    "aggregators": [
-      {
-        "type": AggregatorType.IMDB,
-        "id": "tt12345679",
-        "rating": 7.8,
-        "genres": ["Drama"]
-      },
-      {
-        "type": AggregatorType.Kinopoisk,
-        "id": "1234570",
-        "rating": 7.9,
-        "genres": ["Драма"],
-        "description": "Трогательная история о человеке, нашедшем гармонию в простых вещах и ежедневных ритуалах жизни в большом городе."
-      },
-      {
-        "type": AggregatorType.Letterboxd,
-        "id": "perfect-days",
-        "rating": 4.1,
-        "genres": ["Drama"]
-      }
-    ]
+    ],
+    "id": "9da6aecb-0e39-5e2a-9c88-8f6d4a57f8d8"
   },
   {
     "title": "RRR",
@@ -2038,22 +2489,34 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt8178634",
         "rating": 7.9,
-        "genres": ["Action", "Drama", "History"]
+        "genres": [
+          "Action",
+          "Drama",
+          "History"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "1234571",
         "rating": 8.2,
-        "genres": ["Боевик", "Драма", "Исторический"],
+        "genres": [
+          "Боевик",
+          "Драма",
+          "Исторический"
+        ],
         "description": "Грандиозный индийский блокбастер о дружбе двух революционеров, боровшихся против британского колониализма."
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "rrr",
         "rating": 4.3,
-        "genres": ["Action", "Drama"]
+        "genres": [
+          "Action",
+          "Drama"
+        ]
       }
-    ]
+    ],
+    "id": "bd7279fa-2805-5391-a2b1-c6fa5850304d"
   },
   {
     "title": "Субботний вечер",
@@ -2067,22 +2530,32 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt12345680",
         "rating": 6.5,
-        "genres": ["Comedy", "Drama"]
+        "genres": [
+          "Comedy",
+          "Drama"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "1234572",
         "rating": 6.8,
-        "genres": ["Комедия", "Драма"],
+        "genres": [
+          "Комедия",
+          "Драма"
+        ],
         "description": "Один вечер, который перевернет жизни нескольких друзей, заставив их пересмотреть свои ценности и отношения."
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "saturday-night",
         "rating": 3.2,
-        "genres": ["Comedy", "Drama"]
+        "genres": [
+          "Comedy",
+          "Drama"
+        ]
       }
-    ]
+    ],
+    "id": "9966a7b4-7f54-50b1-8e0e-4805c37280b8"
   },
   {
     "title": "Закусочная",
@@ -2096,22 +2569,29 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt12345681",
         "rating": 6.7,
-        "genres": ["Comedy"]
+        "genres": [
+          "Comedy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "1234573",
         "rating": 6.9,
-        "genres": ["Комедия"],
+        "genres": [
+          "Комедия"
+        ],
         "description": "Ностальгическая комедия о летних приключениях подростков, пытающихся заработать на собственном маленьком бизнесе."
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "snack-shack",
         "rating": 3.4,
-        "genres": ["Comedy"]
+        "genres": [
+          "Comedy"
+        ]
       }
-    ]
+    ],
+    "id": "118aaf10-426b-5196-96f9-d871a0ba42d7"
   },
   {
     "title": "Банши Инишерина",
@@ -2125,51 +2605,32 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt11813216",
         "rating": 7.8,
-        "genres": ["Drama", "Comedy"]
+        "genres": [
+          "Drama",
+          "Comedy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "1234574",
         "rating": 7.9,
-        "genres": ["Драма", "Комедия"],
+        "genres": [
+          "Драма",
+          "Комедия"
+        ],
         "description": "Трагикомическая история о разрыве дружбы, которая приводит к цепочке неожиданных событий на маленьком ирландском острове."
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "the-banshees-of-inisherin",
         "rating": 4.2,
-        "genres": ["Drama", "Comedy"]
+        "genres": [
+          "Drama",
+          "Comedy"
+        ]
       }
-    ]
-  },
-  {
-    "title": "Громовержцы",
-    "originalTitle": "Thunderbolts",
-    "year": 2025,
-    "description": "Группа антигероев Marvel объединяется для выполнения опасных миссий.",
-    "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk-pt_lg77D_FEn9K4VBBmxZZ7tGrx2bwliA&s",
-    "type": MediaType.Movie,
-    "aggregators": [
-      {
-        "type": AggregatorType.IMDB,
-        "id": "tt12345682",
-        "rating": undefined,
-        "genres": ["Action", "Adventure", "Sci-Fi"]
-      },
-      {
-        "type": AggregatorType.Kinopoisk,
-        "id": "1234575",
-        "rating": undefined,
-        "genres": ["Фантастика", "Боевик", "Приключения"],
-        "description": "Команда антигероев из вселенной Marvel собирается для выполнения специальных миссий под руководством Валентины Аллегры де Фонтейн."
-      },
-      {
-        "type": AggregatorType.Letterboxd,
-        "id": "thunderbolts",
-        "rating": undefined,
-        "genres": ["Action", "Sci-Fi"]
-      }
-    ]
+    ],
+    "id": "b50c387e-a14b-5a8a-8205-7229a3fb1449"
   },
   {
     "title": "Изображая бога",
@@ -2183,13 +2644,21 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0119878",
         "rating": 5.5,
-        "genres": ["Crime", "Drama", "Thriller"]
+        "genres": [
+          "Crime",
+          "Drama",
+          "Thriller"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40810",
         "rating": 6.2,
-        "genres": ["триллер", "драма", "криминал"],
+        "genres": [
+          "триллер",
+          "драма",
+          "криминал"
+        ],
         "description": "Блестящего хирурга лишают лицензии за употребление наркотиков — у него под ножом умерла пациентка. Избрав себе в качестве утешителя синтетический заменитель героина, он большую часть времени пребывает в состоянии, позволяющем забыть о прошлом и будущем. При покупке очередной дозы в баре он становится свидетелем бандитской разборки и спасает жизнь одному из раненых, применив свой талант хирурга. Глава одной из группировок предлагает доктору практиковать нелегально. 10000 за операцию — а пациентов хватает — оказываются веским аргументом, да и у самого хирурга руки тоскуют по скальпелю. Он соглашается…"
       },
       {
@@ -2197,7 +2666,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "playing-god-1997",
         "rating": 2.7
       }
-    ]
+    ],
+    "id": "d9e4af52-94d7-5cda-9a8d-d4dbde0ab03b"
   },
   {
     "title": "Фирма",
@@ -2211,13 +2681,21 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0106918",
         "rating": 6.8,
-        "genres": ["Drama", "Mystery", "Thriller"]
+        "genres": [
+          "Drama",
+          "Mystery",
+          "Thriller"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "46438",
         "rating": 7.5,
-        "genres": ["триллер", "драма", "криминал"],
+        "genres": [
+          "триллер",
+          "драма",
+          "криминал"
+        ],
         "description": "Выпускника юрфака Гарварда приглашают работать на отличных условиях в небольшую юридическую фирму. Молодой фирмач мечтает о высотах карьеры, однако вскоре обнаруживает, что его фирма обслуживает влиятельные мафиозные кланы Чикаго. Отказаться от сотрудничества с ними - значит подписать себе смертельный приговор. С другой стороны, за ним начинает следить ФБР."
       },
       {
@@ -2225,7 +2703,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "the-firm-1993",
         "rating": 3.4
       }
-    ]
+    ],
+    "id": "6149fd18-a9ae-5208-83d5-310a838f4218"
   },
   {
     "title": "Офисное пространство",
@@ -2239,13 +2718,17 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0151804",
         "rating": 7.7,
-        "genres": ["Comedy"]
+        "genres": [
+          "Comedy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "6791",
         "rating": 7.6,
-        "genres": ["комедия"],
+        "genres": [
+          "комедия"
+        ],
         "description": "Питер Гиббонс после неудачного сеанса гипноза становится человеком с поменявшимися жизненными взглядами. Его новая философия - «забей на работу». Если он и показывается теперь в офисе, то только для того, чтобы играть в компьютерные игры, нарушать внутренний распорядок, а также говорить своему боссу, куда тому следует засунуть свои идиотские распоряжения. Но подобные действия, как ни странно, только поднимают его авторитет, зарплату и должность. Используя новые возможности, он разрабатывает схему присвоения чужих денег."
       },
       {
@@ -2253,7 +2736,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "office-space-1999",
         "rating": 3.9
       }
-    ]
+    ],
+    "id": "ef20c760-0934-508a-8636-c8092ca25e67"
   },
   {
     "title": "Октябрьское небо",
@@ -2267,21 +2751,29 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0132477",
         "rating": 7.8,
-        "genres": ["Biography", "Drama", "Family"]
+        "genres": [
+          "Biography",
+          "Drama",
+          "Family"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "6790",
-        "rating": 8.0,
-        "genres": ["драма", "биография"],
+        "rating": 8,
+        "genres": [
+          "драма",
+          "биография"
+        ],
         "description": "В октябре 1957 года произошло событие эпохального значения. Советский Союз впервые в истории человечества запустил на земную орбиту первый «Спутник». Мир стал другим. Запуск советской ракеты произвел неизгладимое впечатление на мальчика по имени Хомер Хикэм из небольшого шахтерского городка Колвуд в Западной Вирджинии. Всерьез «заболевший» космосом, Хомер решает построить собственную ракету. В этом ему начинают помогать трое друзей и школьная учительница. Однако отец Хомера, шахтер - работяга, видящий сына только в роли продолжателя своего нелегкого дела, категорически противится стремлениям своего ребенка. Но, несмотря ни на что, мальчик сделает все возможное и невозможное, чтобы его мечта стала явью..."
       },
       {
         "type": AggregatorType.Letterboxd,
         "id": "october-sky-1999",
-        "rating": 4.0
+        "rating": 4
       }
-    ]
+    ],
+    "id": "53f656d0-bf3f-5f71-9bbd-911df4144e55"
   },
   {
     "title": "Красота по-американски",
@@ -2295,13 +2787,17 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0169547",
         "rating": 8.3,
-        "genres": ["Drama"]
+        "genres": [
+          "Drama"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "679",
         "rating": 8.3,
-        "genres": ["драма"],
+        "genres": [
+          "драма"
+        ],
         "description": "Лестер Бернэм переживает кризис среднего возраста. Его не уважают и не ценят на работе, а от счастливой семьи осталась лишь видимость. У жены Кэролайн страстный роман с коллегой по работе, а угрюмая дочь-подросток Джейн увлечена соседским парнем, побывавшим в психиатрической больнице. Терзаемый душевными муками Лестер впадает в депрессию. Но неожиданно для себя влюбляется в одноклассницу дочери Анджелу, и эта страсть дает Лестеру мощный жизненный импульс. Он ощущает прилив сил и желаний и готов снова радоваться красоте."
       },
       {
@@ -2309,7 +2805,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "american-beauty-1999",
         "rating": 4.1
       }
-    ]
+    ],
+    "id": "eaf461ff-cbda-5500-8faa-80ab30534bcc"
   },
   {
     "title": "Жизнь Чака",
@@ -2323,13 +2820,19 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt19611750",
         "rating": 7.4,
-        "genres": ["Drama", "Fantasy"]
+        "genres": [
+          "Drama",
+          "Fantasy"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "1425278",
         "rating": 7.7,
-        "genres": ["драма", "фэнтези"],
+        "genres": [
+          "драма",
+          "фэнтези"
+        ],
         "description": "В жизни Чака происходит нечто странное: мир вокруг постепенно рушится, а повсюду появляются загадочные послания со словами благодарности ему. Кто же такой Чак и почему он оказывается связан с судьбой целого мира? Оказывается, за внешней простотой его бытия скрываются глубокие переживания, радость, боль и удивительные открытия, которые делают эту жизнь по-настоящему невероятной."
       },
       {
@@ -2337,7 +2840,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "the-life-of-chuck-2024",
         "rating": 3.7
       }
-    ]
+    ],
+    "id": "e3796a64-c30a-5024-be37-d1ddd08b66b8"
   },
   {
     "title": "Смертельный выстрел",
@@ -2351,13 +2855,19 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0159365",
         "rating": 7.4,
-        "genres": ["Drama", "War"]
+        "genres": [
+          "Drama",
+          "War"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40811",
         "rating": 7.6,
-        "genres": ["драма", "военный"],
+        "genres": [
+          "драма",
+          "военный"
+        ],
         "description": "Опытный лос-анджелесский полицейский Джерри Бек расследует убийство офицера полиции и выходит на след злодейского заговора банды белых расистов."
       },
       {
@@ -2365,7 +2875,8 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "shot-through-the-heart-1998",
         "rating": 3.6
       }
-    ]
+    ],
+    "id": "b24fc40f-103a-5fa3-861e-57870393ba75"
   },
   {
     "title": "Игра с огнём",
@@ -2379,13 +2890,21 @@ export const MOVIES_MOCKS: IMedia[] =
         "type": AggregatorType.IMDB,
         "id": "tt0099797",
         "rating": 6.4,
-        "genres": ["Crime", "Drama", "Thriller"]
+        "genres": [
+          "Crime",
+          "Drama",
+          "Thriller"
+        ]
       },
       {
         "type": AggregatorType.Kinopoisk,
         "id": "40812",
         "rating": 6.5,
-        "genres": ["триллер", "драма", "криминал"],
+        "genres": [
+          "триллер",
+          "драма",
+          "криминал"
+        ],
         "description": "Откуда приехал Гарри Мэдокс в этот захолустный техасский городишко, чем занимался прежде — неизвестно. Но совершенно понятно, что он человек случайный и долго тут не задержится. Единственная его проблема — как убить время. Разве что пойти в местный бар, известный как «Горячая точка», да напиться там до посинения. Или откликнуться на зазывный женский взгляд, забыв о том, что это жена твоего начальника. Впрочем, есть еще один вариант: ограбить местный банк."
       },
       {
@@ -2393,6 +2912,7 @@ export const MOVIES_MOCKS: IMedia[] =
         "id": "the-hot-spot-1990",
         "rating": 3.2
       }
-    ]
+    ],
+    "id": "6a98bb70-448f-5873-a9cb-d9c81c9a8b78"
   }
 ];

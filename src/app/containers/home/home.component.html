@@ -1,0 +1,60 @@
+@if ($currentMedia(); as media) {
+  <main class="home"
+        (mouseenter)="onMouseEnter()"
+        (mouseleave)="onMouseLeave()">
+
+    <div class="wheel-title">Что вышло в этом году?</div>
+
+    <!-- Колесо -->
+    <div class="wheel">
+      <div class="wheel-track" #wheelTrack>
+        @for (group of yearGroups; track group.year; let i = $index) {
+          <button class="wheel-year"
+                  [class.active]="i === $currentIndex()"
+                  [class.near]="Math.abs(i - $currentIndex()) <= 2 && i !== $currentIndex()"
+                  (click)="selectYear(i)">
+            {{ group.year }}
+          </button>
+        }
+      </div>
+    </div>
+
+    <!-- Карточка медиа -->
+    <div class="media-showcase">
+      <img class="media-poster"
+           [src]="media.posterUrl"
+           [alt]="media.title"
+           loading="lazy">
+
+      <div class="media-info">
+        <h2>{{ media.title }}</h2>
+        @if (media.originalTitle && media.originalTitle !== media.title) {
+          <div class="media-original">{{ media.originalTitle }}</div>
+        }
+
+        <div class="media-meta">
+          <span class="year-tag">{{ $currentYear() }}</span>
+          <span class="dot">·</span>
+          <span>{{ $metaLine() }}</span>
+          @if ($yearCount() > 1) {
+            <span class="dot">·</span>
+            <span>1 из {{ $yearCount() }}</span>
+          }
+        </div>
+
+        @if ($description()) {
+          <p class="media-desc">{{ $description() }}</p>
+        }
+
+        <div class="media-actions">
+          <a class="btn-primary"
+             [routerLink]="['/', userId, 'media', media.id]">Подробнее</a>
+        </div>
+      </div>
+    </div>
+  </main>
+} @else {
+  <div class="home-empty">
+    В демо-коллекции пока нет медиа с постерами.
+  </div>
+}
