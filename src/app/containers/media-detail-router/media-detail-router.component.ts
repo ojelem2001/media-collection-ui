@@ -30,33 +30,38 @@ export class MediaDetailRouterComponent implements OnInit {
   readonly mediaType = MediaType;
 
   ngOnInit(): void {
-    const mediaId = this.route.snapshot.paramMap.get('mediaId');
-    const userId = this.route.parent?.snapshot.paramMap.get('userId');
+     this.route.paramMap
+    .pipe(takeUntilDestroyed(this.destroyRef))
+    .subscribe(params => {
+      const mediaId = params.get('mediaId');
+      if (!mediaId) {
+        this.$error.set('Не найден медиа');
+        return;
+      }
 
-    if (!mediaId || !userId) {
-      this.$error.set('Не найден медиа');
-      return;
-    }
+      this.$loading.set(true);
+      this.$error.set(null);
+      this.$media.set(null);
+      this.$similar.set([]);
 
-    this.$loading.set(true);
-
-    this.mediaService.getMediaById(userId, mediaId)
-      .pipe(
-        catchError(() => {
-          this.$error.set('Не удалось загрузить медиа');
+      this.mediaService.getMediaById(mediaId)
+        .pipe(
+          catchError(() => {
+            this.$error.set('Не удалось загрузить медиа');
+            this.$loading.set(false);
+            return of(null);
+          }),
+          takeUntilDestroyed(this.destroyRef)
+        )
+        .subscribe(media => {
+          this.$media.set(media);
           this.$loading.set(false);
-          return of(null);
-        }),
-        takeUntilDestroyed(this.destroyRef)
-      )
-      .subscribe(media => {
-        this.$media.set(media);
-        this.$loading.set(false);
-        if (media) this.loadSimilar(userId, media);
-      });
+          if (media) this.loadSimilar(media);
+        });
+    });
   }
 
-  private loadSimilar(userId: string, current: IMedia): void {
+  private loadSimilar(current: IMedia): void {
     if (current.type !== MediaType.Series && current.type !== MediaType.Movie) return;
 
     const currentGenres = new Set(
@@ -64,7 +69,7 @@ export class MediaDetailRouterComponent implements OnInit {
     );
     if (!currentGenres.size) return;
 
-    this.mediaService.getMedia(userId).pipe(
+    this.mediaService.getMedia(this.userId).pipe(
       catchError(() => of([] as IMedia[])),
       takeUntilDestroyed(this.destroyRef)
     ).subscribe(all => {

@@ -4,6 +4,7 @@ import { RegisterComponent } from './components/auth/register/register.component
 import { CuratedCollectionsComponent } from './containers/curated-collections/curated-collections.component';
 import { MediaDetailRouterComponent } from './containers/media-detail-router/media-detail-router.component';
 import { HomeComponent } from './containers/home/home.component';
+import { CuratedCollectionDetailComponent } from './containers/curated-collection-detail/curated-collection-detail.component';
 
 export const routes: Routes = [
   // 1. Конкретные маршруты — сначала
@@ -22,7 +23,16 @@ export const routes: Routes = [
     component: CuratedCollectionsComponent,
     data: { guest: true }
   },
-
+  {
+    path: 'recommendations/:collectionId',
+    component: CuratedCollectionDetailComponent,
+    pathMatch: 'full'
+  },
+  {
+    path: 'media/:mediaId',
+    component: MediaDetailRouterComponent,
+    pathMatch: 'full'
+  },
   {
     path: '',
     component: HomeComponent,
@@ -34,7 +44,6 @@ export const routes: Routes = [
     children: [
       { path: '', redirectTo: 'collection', pathMatch: 'full' },
       { path: 'collection', component: UserMediaComponent },
-      { path: 'media/:mediaId', component: MediaDetailRouterComponent }
     ]
   },
 

@@ -4,7 +4,7 @@
   <div class="media-grid">
     @for (item of $sorted(); track item.catalogId) {
       <a class="media-card"
-         [routerLink]="['/', userId, 'media', item.mediaId]"
+         [routerLink]="['/', 'media', item.mediaId]"
          [title]="item.displayTitle">
         <app-media-item [item]="item"></app-media-item>
       </a>

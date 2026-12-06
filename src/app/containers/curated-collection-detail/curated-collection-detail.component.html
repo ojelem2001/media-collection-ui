@@ -1,0 +1,43 @@
+@if ($error()) {
+  <div class="error-box">{{ $error() }}</div>
+}
+
+@if ($collection(); as active) {
+  <div class="curated-detail-head">
+    <h1>{{ active.title }}</h1>
+    <p class="desc">{{ active.description }}</p>
+    @if (active.fact) {
+      <div class="fact">
+        <span class="fact-label">Почему это тебе</span>
+        {{ active.fact }}
+      </div>
+    }
+  </div>
+} @else if ($loading()) {
+  <div class="loader-container">Загрузка подборки...</div>
+}
+
+@if ($loading()) {
+  <div class="loader-container">Загрузка позиций...</div>
+} @else if ($items().length > 0) {
+  <div class="media-grid">
+    @for (m of $items(); track m.id) {
+      <a class="media-card"
+         [routerLink]="['/media', m.id]"
+         [title]="m.title">
+        <img [src]="m.posterUrl" [alt]="m.title" loading="lazy">
+        <div class="body">
+          <h3>{{ m.title }}</h3>
+          <div class="meta">
+            {{ m.type }}
+            ·
+            {{ m.aggregators?.find(x => x.type === aggregatorType.Kinopoisk)?.genres?.join(', ') }}
+            @if (m.year) { · {{ m.year }} }
+          </div>
+        </div>
+      </a>
+    }
+  </div>
+} @else {
+  <div class="empty-box">В этой подборке пока нет позиций.</div>
+}

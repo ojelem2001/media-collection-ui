@@ -1,12 +1,6 @@
-:host {
-  display: block;
-}
+:host { display: block; }
 
-/* Контейнер по центру */
 .curated-grid,
-.curated-detail-head,
-.media-grid,
-.back-link,
 .loader-container,
 .empty-box,
 .error-box {
@@ -30,6 +24,8 @@
   cursor: pointer;
   display: flex;
   flex-direction: column;
+  text-decoration: none;
+  color: inherit;
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 
   &:hover {
@@ -38,7 +34,6 @@
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
   }
 
-  /* --- Коллаж из постеров --- */
   .cover-collage {
     position: relative;
     width: 100%;
@@ -57,10 +52,7 @@
       display: block;
     }
 
-    /* если постеров меньше 4 — добиваем фоном */
-    .cover-fill {
-      background: var(--bg-primary);
-    }
+    .cover-fill { background: var(--bg-primary); }
   }
 
   .content {
@@ -107,112 +99,6 @@
   }
 }
 
-/* --- Деталь подборки --- */
-.back-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  background: none;
-  border: none;
-  color: var(--text-secondary);
-  font-size: 13px;
-  cursor: pointer;
-  font-family: inherit;
-  padding: 0;
-  margin: 20px auto 16px;
-  max-width: 1080px;
-
-  &:hover { color: var(--text-primary); }
-}
-
-.curated-detail-head {
-  padding: 0 20px;
-  margin-bottom: 20px;
-
-  h1 {
-    font-size: 24px;
-    font-weight: 600;
-    color: var(--text-primary);
-    margin: 0 0 8px;
-  }
-
-  .desc {
-    color: var(--text-secondary);
-    font-size: 14px;
-    line-height: 1.55;
-    margin: 0;
-  }
-
-  .fact {
-    background: var(--bg-secondary);
-    border-left: 3px solid var(--accent);
-    border-radius: 8px;
-    padding: 12px 16px;
-    margin-top: 14px;
-    font-size: 13px;
-    color: var(--text-primary);
-    line-height: 1.55;
-
-    .fact-label {
-      display: block;
-      font-size: 10px;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      color: var(--accent);
-      font-weight: 700;
-      margin-bottom: 4px;
-    }
-  }
-}
-
-/* --- Сетка позиций --- */
-.media-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  gap: 16px;
-  padding: 20px;
-}
-
-.media-card {
-  background: var(--bg-secondary);
-  border-radius: 10px;
-  overflow: hidden;
-  text-decoration: none;
-  color: inherit;
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-
-  &:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-  }
-
-  img {
-    width: 100%;
-    aspect-ratio: 2 / 3;
-    object-fit: cover;
-    display: block;
-    background: var(--bg-primary);
-  }
-
-  .body { padding: 10px 12px; }
-
-  h3 {
-    font-size: 14px;
-    font-weight: 600;
-    margin: 0 0 4px;
-    color: var(--text-primary);
-    line-height: 1.3;
-  }
-
-  .meta {
-    font-size: 12px;
-    color: var(--text-secondary);
-  }
-}
-
-/* --- Состояния --- */
 .loader-container {
   text-align: center;
   padding: 40px;
@@ -235,10 +121,6 @@
 }
 
 @media (max-width: 768px) {
-  .curated-grid,
-  .media-grid {
-    padding: 16px;
-    gap: 12px;
-  }
+  .curated-grid { padding: 16px; gap: 12px; }
   .curated-card .content { padding: 14px; }
 }

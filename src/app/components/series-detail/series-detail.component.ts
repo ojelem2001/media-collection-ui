@@ -1,4 +1,4 @@
-import { Component, Input, computed, inject, signal } from '@angular/core';
+import { Component, Input, computed, inject, signal, input } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterLink } from '@angular/router';
 import { IMedia } from '../../models';
@@ -16,9 +16,9 @@ import { BreadcrumbsComponent, IBreadcrumb } from '../../components/breadcrumbs/
   styleUrls: ['./series-detail.component.scss']
 })
 export class SeriesDetailComponent {
- @Input({ required: true }) media!: IMedia;
-  @Input() userId: string | null = null;
-  @Input() similar: IMedia[] = [];   // передаём из роутера, чтобы не грузить дважды
+  readonly media = input.required<IMedia>();
+  readonly userId = input<string | null>(null);
+  readonly similar = input<IMedia[]>([]);
 
   private progress = inject(ProgressService);
  
@@ -30,13 +30,13 @@ export class SeriesDetailComponent {
 
   /** Сезоны, отсортированные по номеру */
   readonly seasons = computed<ISeasonInfo[]>(() => {
-    const list = this.media.seriesInfo?.seasonDetails ?? [];
+    const list = this.media().seriesInfo?.seasonDetails ?? [];
     return [...list].sort((a, b) => a.number - b.number);
   });
 
   /** Рейтинги по агрегаторам для шапки */
   readonly ratings = computed(() => {
-    return (this.media.aggregators ?? [])
+    return (this.media().aggregators ?? [])
       .filter(a => a.rating != null)
       .map(a => ({
       type: a.type,
@@ -48,50 +48,51 @@ export class SeriesDetailComponent {
  // ----- Крошки -----
   readonly breadcrumbs = computed<IBreadcrumb[]>(() => {
     const base: IBreadcrumb[] = [{ label: 'Коллекция', link: this.userId ? `/${this.userId}/collection` : '/' }];
-    return [...base, { label: this.media.title }];
+    return [...base, { label: this.media().title }];
   });
 
   // ----- Актёры -----
-  readonly cast = computed<ICastMember[]>(() => this.media.cast ?? []);
+  readonly cast = computed<ICastMember[]>(() => this.media().cast ?? []);
 
   // ----- Похожие -----
-  readonly similarSeries = computed<IMedia[]>(() => this.similar.slice(0, 6));
+  readonly similarSeries = computed<IMedia[]>(() => this.similar().slice(0, 6));
 
   // ----- Прогресс -----
-  readonly isWatched = computed(() => this.media.id ? this.progress.isMediaWatched(this.media.id): false);
+  readonly isWatched = computed(() => this.media().id ? this.progress.isMediaWatched(this.media().id!): false);
 
   /** Жанры: берём из Кинопоиска, если есть, иначе из IMDb */
   readonly genres = computed<string[]>(() => {
-    const kp = this.media.aggregators?.find(a => a.type === AggregatorType.Kinopoisk);
-    const imdb = this.media.aggregators?.find(a => a.type === AggregatorType.IMDB);
+    const kp = this.media().aggregators?.find(a => a.type === AggregatorType.Kinopoisk);
+    const imdb = this.media().aggregators?.find(a => a.type === AggregatorType.IMDB);
     return kp?.genres?.length ? kp.genres : (imdb?.genres ?? []);
   });
 
   /** Описание: приоритет — Кинопоиск, затем общее */
   readonly description = computed<string | null>(() => {
-    const kp = this.media.aggregators?.find(a => a.type === AggregatorType.Kinopoisk);
-    return kp?.description || this.media.description || null;
+    const kp = this.media().aggregators?.find(a => a.type === AggregatorType.Kinopoisk);
+    return kp?.description || this.media().description || null;
   });
 
   /** Годы показа сериала */
   readonly yearsLabel = computed(() => {
-    const start = this.media.year;
-    const end = this.media.seriesInfo?.endYear;
+    const start = this.media().year;
+    const end = this.media().seriesInfo?.endYear;
     return end && end !== start ? `${start}–${end}` : `${start}`;
   });
-isSeasonWatched(seasonNumber: number): boolean {
-    return this.media.id ? this.progress.isSeasonWatched(this.media.id, seasonNumber) : false;
+  
+  isSeasonWatched(seasonNumber: number): boolean {
+    return this.media().id ? this.progress.isSeasonWatched(this.media().id!, seasonNumber) : false;
   }
 
   toggleWatched(): void {
-    if (this.media.id){
-       this.progress.toggleMedia(this.media.id);
+    if (this.media().id){
+       this.progress.toggleMedia(this.media().id!);
     }
   }
 
   toggleSeason(seasonNumber: number): void {
-    if (this.media.id){
-    this.progress.toggleSeason(this.media.id, seasonNumber);
+    if (this.media().id){
+    this.progress.toggleSeason(this.media().id!, seasonNumber);
     }
   }
 

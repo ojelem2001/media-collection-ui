@@ -4,28 +4,28 @@
   <!-- ===== Шапка ===== -->
   <section class="series-head">
     <div class="poster-wrap">
-      @if (media.posterUrl) {
-      <img class="poster" [src]="media.posterUrl" [alt]="media.title" loading="lazy">
+      @if (media().posterUrl) {
+      <img class="poster" [src]="media().posterUrl" [alt]="media().title" loading="lazy">
       } @else {
       <div class="poster poster-placeholder">Нет постера</div>
       }
     </div>
 
     <div class="info">
-      <h1 class="title">{{ media.title }}</h1>
-      @if (media.originalTitle && media.originalTitle !== media.title) {
-      <div class="original-title">{{ media.originalTitle }}</div>
+      <h1 class="title">{{ media().title }}</h1>
+      @if (media().originalTitle && media().originalTitle !== media().title) {
+      <div class="original-title">{{ media().originalTitle }}</div>
       }
 
       <div class="meta-row">
         <span class="years">{{ yearsLabel() }}</span>
-        @if (media.seriesInfo?.seasons) {
+        @if (media().seriesInfo?.seasons) {
         <span class="dot">·</span>
-        <span>{{ media.seriesInfo!.seasons }} сезонов</span>
+        <span>{{ media().seriesInfo!.seasons }} сезонов</span>
         }
-        @if (media.seriesInfo?.episodes) {
+        @if (media().seriesInfo?.episodes) {
         <span class="dot">·</span>
-        <span>{{ media.seriesInfo!.episodes }} серий</span>
+        <span>{{ media().seriesInfo!.episodes }} серий</span>
         }
       </div>
 
@@ -83,10 +83,10 @@
       <article class="season-card">
         <div class="season-poster-wrap">
           @if (season.posterUrl) {
-          <img class="season-poster" [src]="season.posterUrl" [alt]="media.title + ' — ' + season.number + ' сезон'"
+          <img class="season-poster" [src]="season.posterUrl" [alt]="media().title + ' — ' + season.number + ' сезон'"
             loading="lazy">
-          } @else if (media.posterUrl) {
-          <img class="season-poster" [src]="media.posterUrl" [alt]="media.title" loading="lazy">
+          } @else if (media().posterUrl) {
+          <img class="season-poster" [src]="media().posterUrl" [alt]="media().title" loading="lazy">
           } @else {
           <div class="season-poster poster-placeholder">Нет постера</div>
           }
@@ -134,7 +134,7 @@
     <h2 class="section-title">Похожие сериалы</h2>
     <div class="similar-grid">
       @for (m of similarSeries(); track m.id) {
-      <a class="similar-card" [routerLink]="['/', userId, 'media', m.id]" [title]="m.title">
+      <a class="similar-card" [routerLink]="['/', 'media', m.id]" [title]="m.title">
         @if (m.posterUrl) {
         <img [src]="m.posterUrl" [alt]="m.title" loading="lazy">
         } @else {
