@@ -22,7 +22,9 @@ export class SeriesDetailComponent {
     private auth = inject(AuthService);
 
   private progress = inject(ProgressService);
- 
+  
+  readonly $expandedSeasons = signal<Set<number>>(new Set());
+
   readonly $descExpanded = signal(false);
 
   readonly aggregatorType = AggregatorType;
@@ -107,6 +109,19 @@ export class SeriesDetailComponent {
       case AggregatorType.Letterboxd: return 'letterboxd-icon';
       default: return '';
     }
+  }
+  
+  toggleSeasonDescription(number: number): void {
+    this.$expandedSeasons.update(prev => {
+      const next = new Set(prev);
+      if (next.has(number)) next.delete(number);
+      else next.add(number);
+      return next;
+    });
+  }
+
+  isSeasonExpanded(number: number): boolean {
+    return this.$expandedSeasons().has(number);
   }
 
   readonly breadcrumbs = computed<IBreadcrumb[]>(() => {

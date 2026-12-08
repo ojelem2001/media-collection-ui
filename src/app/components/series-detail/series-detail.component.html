@@ -91,7 +91,14 @@
         </div>
         <div class="season-body">
           <div class="season-label">{{ seasonLabel(season) }}</div>
-          <p class="season-desc" *ngIf="season.description">{{ season.description }}</p>
+          <p class="season-desc" [class.clamped]="!isSeasonExpanded(season.number)">
+            {{ season.description }}
+          </p>
+          @if ((season.description?.length ?? 0) > 120) {
+            <button class="season-read-more" (click)="toggleSeasonDescription(season.number)">
+              {{ isSeasonExpanded(season.number) ? 'Свернуть' : 'Читать далее' }}
+            </button>
+          }
           <button class="season-watch-btn" [class.done]="isSeasonWatched(season.number)"
             (click)="toggleSeason(season.number)">
             ✓ {{ isSeasonWatched(season.number) ? 'Просмотрен' : 'Отметить' }}
