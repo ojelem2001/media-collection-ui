@@ -11,15 +11,16 @@ import { FilterService } from '../../services/filter.service';
 import { MediaApiService } from '../../services/media-api.service';
 import { MediaFiltersComponent } from '../../components/media-filters/media-filters.component';
 import { MediaListComponent } from '../../components/media-list/media-list.component';
+import { normalizeGenre } from '../../utils/normalize-genre.function';
 
 @Component({
-  selector: 'app-user-media',
+  selector: 'app-user-catalog',
   standalone: true,
   imports: [CommonModule, MediaFiltersComponent, MediaListComponent],
-  templateUrl: './user-media.component.html',
-  styleUrls: ['./user-media.component.scss']
+  templateUrl: './user-catalog.component.html',
+  styleUrls: ['./user-catalog.component.scss']
 })
-export class UserMediaComponent implements OnInit {
+export class UserCatalogComponent implements OnInit {
   private route = inject(ActivatedRoute);
   private mediaService = inject(MediaApiService);
   private filterService = inject(FilterService);
@@ -37,10 +38,8 @@ export class UserMediaComponent implements OnInit {
   readonly filteredCatalogItems = computed<ISeasonCatalogItem[]>(() => {
     const filters = this.currentFilters();
     const expandSeries = !!filters.year;
-
     let items = mediaToSeasonCatalogItems(this.$allMedia(), expandSeries);
-
-    if (filters.type) {
+    if (typeof filters.type === 'number') {
       items = items.filter(i => i.type === filters.type);
     }
 
@@ -61,6 +60,7 @@ export class UserMediaComponent implements OnInit {
       items = items.filter(i => i.displayTitle.toLowerCase().includes(q));
     }
 
+    console.log('!!items=',items, ' expandSeries=',expandSeries);
     return items.sort((a, b) => a.displayTitle.localeCompare(b.displayTitle));
   });
 
@@ -77,6 +77,7 @@ export class UserMediaComponent implements OnInit {
       this.$error.set('Не найден пользователь');
       return;
     }
+    
     this.loadMedia(userId);
   }
 
@@ -117,7 +118,10 @@ export class UserMediaComponent implements OnInit {
   }
 
   private hasGenre(media: IMedia, genre: string): boolean {
-    return (media.aggregators ?? []).some(a => a.genres?.includes(genre));
+    const target = normalizeGenre(genre);
+    return (media.aggregators ?? []).some(a =>
+      (a.genres ?? []).some(g => normalizeGenre(g) === target)
+    );
   }
 
   private inDecade(year: number, decade: DecadeFilter): boolean {

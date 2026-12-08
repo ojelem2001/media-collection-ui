@@ -1,0 +1,4614 @@
+[
+  {
+    "id": "95b9f917-36cc-5a61-b2f5-8d8ef1cf00b5",
+    "title": "Теория большого взрыва",
+    "originalTitle": "The Big Bang Theory",
+    "year": 2007,
+    "description": "О жизни группы друзей-ученых.",
+    "posterUrl": "https://m.media-amazon.com/images/I/71qKFGIrv2L._UF1000,1000_QL80_.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt0898266",
+        "rating": 8.1,
+        "genres": [
+          "Comedy",
+          "Romance"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "306084",
+        "rating": 8.3,
+        "genres": [
+          "Комедия",
+          "Ситком"
+        ],
+        "description": "История двух блестящих физиков-теоретиков, их друзей и соседки, которая мечтает стать актрисой и совершенно не разбирается в науке."
+      },
+      {
+        "type": 2,
+        "id": "the-big-bang-theory",
+        "rating": 3.5
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 12,
+      "episodes": 282,
+      "endYear": 2019,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2006,
+          "episodes": 18,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 2,
+          "year": 2008,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/nek7RDBkyuNiqdX6HUHRtlrdFt.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2009,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/emTtkkkesdFNyuMdl8WurvKRGVZ.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2010,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/doCkXMS5IClJ5X5U29JldNqZ0O3.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2011,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/trjcBCgyQPRC5A8Enc2VQji65uC.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2012,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/hoArqR7WUQBe48RM7fBtP6UuvwU.jpg"
+        },
+        {
+          "number": 7,
+          "year": 2013,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/xwDy5JkABNQCRLn1JG0MkU2I32z.jpg"
+        },
+        {
+          "number": 8,
+          "year": 2014,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/sBIjuABo6kqzzvl0XrbXhjEk0XC.jpg"
+        },
+        {
+          "number": 9,
+          "year": 2015,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/wzpguQMGA5YJRFz7h36A6dphZtT.jpg"
+        },
+        {
+          "number": 10,
+          "year": 2017,
+          "episodes": 25,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 11,
+          "year": 2017,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/cVa4fHOJiL5griDFBH4VpzGvH1l.jpg"
+        },
+        {
+          "number": 12,
+          "year": 2018,
+          "episodes": 25,
+          "description": "",
+          "posterUrl": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "a8d3897a-60f4-559f-886f-e0cb43b461db",
+    "title": "Бывает и хуже",
+    "originalTitle": "The Middle",
+    "year": 2009,
+    "description": "О жизни средней американской семьи.",
+    "posterUrl": "https://m.media-amazon.com/images/I/919165pXYHL._UF1000,1000_QL80_.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt1442464",
+        "rating": 7.6,
+        "genres": [
+          "Comedy",
+          "Family"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "474700",
+        "rating": 7.8,
+        "genres": [
+          "Комедия"
+        ],
+        "description": "Ситком о жизни семьи Хек из маленького городка в Индиане, которая пытается свести концы с концами и сохранить семью в условиях постоянного кризиса."
+      },
+      {
+        "type": 2,
+        "id": "the-middle",
+        "rating": 3.4
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 9,
+      "episodes": 215,
+      "endYear": 2018,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2009,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/uKYndAzty5avZcb44o9QSEEdWpx.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2010,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/sQutv57fgz2e54be8RxvoZrQpLt.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2011,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/v6ZMejxdLox7mhvuuFSUbGkihov.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2012,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/7WaBgPSBtS53IS44BvhY4wvCQyo.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2013,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/4M7l0C6QUKfiIjE5fSlVObVO6tw.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2014,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/qkh2K6Zs0AVo8YrWxIhie7nnpQh.jpg"
+        },
+        {
+          "number": 7,
+          "year": 2015,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/aj0Avbgx1wnuxVfLxqxw4Lxgr8k.jpg"
+        },
+        {
+          "number": 8,
+          "year": 2016,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/aK7rPyRLv8NSCUk12qlqxjNNlOk.jpg"
+        },
+        {
+          "number": 9,
+          "year": 2017,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/f9EhfFZMRhqoLrQnWfi3M8zpPQe.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "e7c83045-cba5-5f20-994a-e6f132bd6fe6",
+    "title": "Щит",
+    "originalTitle": "The Shield",
+    "year": 2002,
+    "description": "Криминальная драма о полицейских. Нарушены все клише жанра, ведь героям приходится искать свой путь в жестоком мире, очень похожем на реальный, где принципы морали размыты и неопределённы, а граница между добром и злом пересекается каждый день. Полицейские Лос-Анджелеса готовы на всё, чтобы сохранить порядок на улицах и защитить мирных граждан от криминала. Ради этой благородной цели крутым копам нередко приходится действовать вопреки законам. Дорога к справедливости бывает извилистой! Но всегда ли цель оправдывает средства, и можно ли бороться с преступностью преступными методами?",
+    "posterUrl": "https://ru-images.kinorium.com/movie/200/229716.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt0286486",
+        "rating": 8.7,
+        "genres": [
+          "Crime",
+          "Drama",
+          "Thriller"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "229080",
+        "rating": 8.5,
+        "genres": [
+          "Криминал",
+          "Драма"
+        ],
+        "description": ""
+      },
+      {
+        "type": 2,
+        "id": "the-shield",
+        "rating": 4.3
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 7,
+      "episodes": 89,
+      "endYear": 2008,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2002,
+          "episodes": 13,
+          "description": "Вик Маки — лидер «Ударной группы» полиции Лос-Анджелеса — использует незаконные методы, чтобы бороться с преступностью. Сезон знакомит с командой, их «серыми» схемами и новым капитаном Дэвидом Асеведой, который пытается их приструнить. Финал сезона — убийство детектива Терри Кроули, которое станет тенью на весь сериал.",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/z7n6Kxf9CuBrtUCap3YsQutksfT.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2003,
+          "episodes": 13,
+          "description": "Последствия убийства Кроули давят на команду. Асеведа продолжает копать, а Вик пытается удержать власть. Сезон про паранойю и цену лжи. Появляется Арменян — торговец наркотиками, который становится ключевой фигурой. Команда всё глубже увязает в преступлениях.",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/fnYeiBXeQILzYpJiaHQ5b8vkzMT.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2004,
+          "episodes": 15,
+          "description": "Сезон о деньгах и власти. «Ударная группа» участвует в ограблении «Денежного поезда» — армейского конвоя с деньгами. Это решение приводит к цепочке последствий, которые будут преследовать героев до финала. Асеведа становится жёстче, а Вик — всё более отчаянным.",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/O5bladhWy8hG18X8hny8ogE3Lq.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2005,
+          "episodes": 13,
+          "description": "Сезон о новом капитане Монике Роулинг, которая пытается контролировать «Ударную группу». Вик и его люди пытаются сохранить автономию. Параллельно — линия Шейна Вендрелла, который становится всё более неуравновешенным. Сезон про то, как система пытается перемолоть тех, кто ей не подчиняется.",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/3xtFl32mVGrF30fwLjmHVjqyTYX.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2006,
+          "episodes": 11,
+          "description": "Сезон о последствиях. Расследование «Денежного поезда» возобновляется, и команда оказывается под угрозой. Вик ищет союзников, но доверие уже подорвано. Появляется детектив Кэвэно, который становится главным противником Вика. Один из самых напряжённых сезонов.",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/6c7QJiNjSsuy77gK2PO1DTr3JKk.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2006,
+          "episodes": 11,
+          "description": "Сезон о власти и предательстве. Вик пытается сохранить контроль, но его команда распадается. Шейн совершает непоправимое, и это меняет всё. Вик идёт на сделку с ФБР, которая должна спасти его — но ценой других. Сезон про то, что у всего есть цена.",
+          "posterUrl": "https://images-s.kinorium.com/movie/poster/229716/w1500_3472848.jpg"
+        },
+        {
+          "number": 7,
+          "year": 2008,
+          "episodes": 13,
+          "description": "Финальный сезон. Вик работает с ФБР, пытаясь спасти себя, но каждый шаг отдаляет его от людей, которые были рядом. Команда распадается, а цена правды оказывается выше, чем он готов заплатить.",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/x1p4zOl9pnyGw3hkwRZrO2CL5Vr.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bd3bbb50-8b62-5df2-afd5-01d2d4c4fba2",
+    "title": "Это Англия",
+    "originalTitle": "This Is England",
+    "year": 2010,
+    "description": "1986 год. Великобритания. Через 4 года после Фолклендской войны страну ждет новое потрясение.",
+    "posterUrl": "https://ru-images-s.kinorium.com/movie/1080/539194.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "565746"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 4,
+      "endYear": 2015,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2010,
+          "episodes": 4,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/yTMsjtJBHQHxAcCj5kW90tWIoyU.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dd8dd945-3e45-5f27-8dbc-6c1cc31af0d3",
+    "title": "Два с половиной человека",
+    "originalTitle": "Two and a Half Men",
+    "year": 2003,
+    "description": "О непохожих братьях и сыне одного из них.",
+    "posterUrl": "https://ru-images-s.kinorium.com/movie/1080/288510.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt0369179",
+        "rating": 7,
+        "genres": [
+          "Comedy"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "232247",
+        "rating": 7.5,
+        "genres": [
+          "Комедия",
+          "Ситком"
+        ],
+        "description": "Богатый донжуан Чарли Харпер и его занудный брат Алан, который после развода переезжает к нему с сыном Джейком, вынуждены жить вместе в одном доме в Малибу."
+      },
+      {
+        "type": 2,
+        "id": "two-and-a-half-men",
+        "rating": 2.9
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 12,
+      "episodes": 263,
+      "endYear": 2015,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2003,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://images-s.kinorium.com/movie/poster/288510/w1500_53405900.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2004,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/l03f6HTmnc82LlDCvR2q6pfWO87.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2005,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/I5Hhdvc5UIEyhgpRoNPqj99H49.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2006,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/kcYIXEat3fR5FoVt4dbzQSnUDa6.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2007,
+          "episodes": 19,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/g52E3BZ6jKydQVxoGM15ePOEFXg.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2008,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/kQ2h5wcreCJK7zJMJnAJjjY7rWK.jpg"
+        },
+        {
+          "number": 7,
+          "year": 2009,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/psgfTx3DYM8h8KDXGaHyvFmxroo.jpg"
+        },
+        {
+          "number": 8,
+          "year": 2010,
+          "episodes": 16,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/lV8h3H9IJQU8hqnsjwwg5td2SGA.jpg"
+        },
+        {
+          "number": 9,
+          "year": 2011,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/pbhxwxHyU1nNJEpLKuZGjftyhQv.jpg"
+        },
+        {
+          "number": 10,
+          "year": 2012,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/rkidnuo3bZeQvxbIhcM6PxQbC0N.jpg"
+        },
+        {
+          "number": 11,
+          "year": 2013,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/qH1E5VDtEHZFtOIYHajTe31JUHm.jpg"
+        },
+        {
+          "number": 12,
+          "year": 2014,
+          "episodes": 16,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/t4oM4aGZzeDWHBL2VEToUwpehDj.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b17a726c-9755-5197-b4d7-1e450c3687c9",
+    "title": "Сыны анархии",
+    "originalTitle": "Sons of Anarchy",
+    "year": 2008,
+    "description": "О байкерском клубе в Калифорнии.",
+    "posterUrl": "https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/81be3b3e-719f-4d81-8c52-00b82c4e8674/220x330",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt1124373",
+        "rating": 8.6,
+        "genres": [
+          "Crime",
+          "Drama",
+          "Thriller"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "417846",
+        "rating": 8.5,
+        "genres": [
+          "Криминал",
+          "Драма"
+        ],
+        "description": "Джексон 'Джекс' Теллер пытается управлять байкерским клубом 'Сыны анархии', балансируя между криминалом и семейными обязательствами."
+      },
+      {
+        "type": 2,
+        "id": "sons-of-anarchy",
+        "rating": 4.1
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 7,
+      "episodes": 92,
+      "endYear": 2014,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2008,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/eZJPW8G7o0b2fH7GC7Av4MOKTj3.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2009,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/aIZ8Fze3sJHC0OWtYXIYVCKnpMr.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2011,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/MNJ34FTUqrfqWktuHj3ULZeT6k.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2011,
+          "episodes": 14,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/zdIQEDozzhmyG15h8VFHG2fDZzE.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2012,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/sW67RSH740Ogrp6LGDCgpgGaK1u.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2013,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/jhx1pAks85hmxbXwtg2ib4dnS9e.jpg"
+        },
+        {
+          "number": 7,
+          "year": 2016,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/kiy8BHtIHAslh81rvFcZ4wbNGdY.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "7b572d41-193e-5496-941b-4757843f2d83",
+    "title": "Атланта",
+    "originalTitle": "Atlanta",
+    "year": 2016,
+    "description": "История двух кузенов, пытающихся пробиться в мире рэп-музыки.",
+    "posterUrl": "https://irecommend.ru/sites/default/files/product-images/2708446/tXAyjSWUUlbYCD2m96c2uw.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt4288182",
+        "rating": 8.6,
+        "genres": [
+          "Comedy",
+          "Drama"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "882408",
+        "rating": 8.4,
+        "genres": [
+          "Комедия",
+          "Драма"
+        ],
+        "description": "Уникальный сериал Дональда Гловера о жизни в Атланте, сочетающий социальную сатиру, сюрреализм и глубокие размышления о современной культуре."
+      },
+      {
+        "type": 2,
+        "id": "atlanta",
+        "rating": 4.4
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 4,
+      "episodes": 41,
+      "endYear": 2022,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2016,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/nBzjqwJaSSkQ2MezP6cR4umTOV8.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2018,
+          "episodes": 11,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/nHdawx6KFFDEeMU1fxmk7PF8JWI.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2022,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/tCeTU943Edni7MtJPkVb1uNxJUD.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2022,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/8HZyGMnPLVVb00rmrh6A2SbK9NX.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "7840c7c5-6321-5641-aa5b-92a4cb6e6eb4",
+    "title": "Чёрные паруса",
+    "originalTitle": "Black Sails",
+    "year": 2014,
+    "description": "Пиратская сага, приквел к 'Острову сокровищ'.",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZGZmOGNjNzUtNTNkMC00ZDU2LThjMDAtZGM2OGRjMjE1OGQ5XkEyXkFqcGc@._V1_.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt2375692",
+        "rating": 8.2,
+        "genres": [
+          "Adventure",
+          "Drama"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "714095",
+        "rating": 8.3,
+        "genres": [
+          "Приключения",
+          "Драма",
+          "Исторический"
+        ],
+        "description": "Захватывающая пиратская сага, рассказывающая о событиях, предшествующих роману 'Остров сокровищ'."
+      },
+      {
+        "type": 2,
+        "id": "black-sails",
+        "rating": 4.2
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 4,
+      "episodes": 38,
+      "endYear": 2017,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2014,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/dqK3yfyl3DHM4IKk7NUb0JL8R5D.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2015,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/fKSiM39cm7UFDjsl3zZpcggDTJt.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2016,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/trmGHtCxFSc7mPNFyDD8nRq5q5g.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2017,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/subOEoL9l6q03Qc4KktIvHpW632.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "56a716d5-2cb9-5f5b-a04f-1124bc3d372b",
+    "title": "Реальные пацаны",
+    "originalTitle": "Blue Mountain State",
+    "year": 2010,
+    "description": "О жизни студентов-футболистов колледжа.",
+    "posterUrl": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7930922_b_v8_ac.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt1378167",
+        "rating": 8.2,
+        "genres": [
+          "Comedy",
+          "Sport"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "490346",
+        "rating": 8.1,
+        "genres": [
+          "Комедия",
+          "Спорт"
+        ],
+        "description": "Отвязная комедия о жизни студентов-футболистов колледжа, полная безумных вечеринок и абсурдных ситуаций."
+      },
+      {
+        "type": 2,
+        "id": "blue-mountain-state",
+        "rating": 3.9
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 3,
+      "episodes": 39,
+      "endYear": 2011,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2010,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/56KelRDcvyZKu5S5yK2M9xb27py.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2010,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/7aD4CIRPpw5b7cd1S6Hf4LX7LW7.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2011,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/dPWBuJZa9ARvDTvHBQnwcGic8ue.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "491fa337-ceac-5570-9425-0ff8346829c0",
+    "title": "Подпольная империя",
+    "originalTitle": "Boardwalk Empire",
+    "year": 2010,
+    "description": "1920 год. Через несколько часов Атлантик-Сити — столица развлечений и порока, как и вся Америка, вступит в эпоху «Сухого закона». Енох «Наки» Томпсон, днем — городской казначей, а ночью — хитроумный гангстер со связями на самом «верху», решает воспользоваться ситуацией и получить баснословные прибыли на подпольной торговле алкоголем. Однако не он один жаждет обогатиться на новом промысле…",
+    "posterUrl": "https://ru-images-s.kinorium.com/movie/1080/411463.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "474779"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 5,
+      "episodes": 56,
+      "endYear": 2014,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2010,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/i7pWWzunPNGDhzHlqHoot7qXYRe.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2011,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/d4B8glaJVUvi0sEs9ItsmNSP45L.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2012,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/ikyoujr6jpzn28ulhb6ZUopYpvS.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2013,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/vywEAQJiyjtVJgSH1AMSu65AORA.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2014,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/xzRZ6ghxLTNepZA9YUnSBals1nC.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "e3b13939-3c15-59fc-abed-3fcb1eedafa0",
+    "title": "Гравити Фолз",
+    "originalTitle": "Gravity Falls",
+    "year": 2012,
+    "description": "Близнецы исследуют аномалии в городке Гравити Фолз.",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTEzNDc3MDQ2NzNeQTJeQWpwZ15BbWU4MDYzMzUwMDIx._V1_FMjpg_UX1000_.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt1865718",
+        "rating": 8.9,
+        "genres": [
+          "Animation",
+          "Adventure",
+          "Comedy"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "591929",
+        "rating": 8.8,
+        "genres": [
+          "Мультфильм",
+          "Мистика",
+          "Комедия"
+        ],
+        "description": "Близнецы Диппер и Мэйбл проводят лето у своего дяди Стэна в городке Гравити Фолз, где происходят странные и загадочные события."
+      },
+      {
+        "type": 2,
+        "id": "gravity-falls",
+        "rating": 4.3
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 2,
+      "episodes": 41,
+      "endYear": 2016,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2012,
+          "episodes": 20,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/bGPTvIslaEv2yM4LgnMDCUawjUO.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2014,
+          "episodes": 21,
+          "description": "",
+          "posterUrl": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "2e33ad7a-da60-5c15-b888-04bd16c56771",
+    "title": "Карточный домик",
+    "originalTitle": "House of Cards",
+    "year": 2013,
+    "description": "О беспринципном конгресмене Фрэнке Андервуде.",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTQ4MDczNDYwNV5BMl5BanBnXkFtZTcwNjMwMDk5OA@@._V1_.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt1856010",
+        "rating": 8.7,
+        "genres": [
+          "Drama"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "581937",
+        "rating": 8.2,
+        "genres": [
+          "Драма",
+          "Политика"
+        ],
+        "description": "Амбициозный конгрессмен Фрэнк Андервуд и его жена Клэр готовы на всё, чтобы добиться власти в Вашингтоне."
+      },
+      {
+        "type": 2,
+        "id": "house-of-cards",
+        "rating": 3.9
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 6,
+      "episodes": 73,
+      "endYear": 2018,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2013,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/LmNpot32IewSM90n2xJCWUw98k.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2014,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/32DslWo3ljnfVR9vAiukPdj334.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2015,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/l7OSjubtWubNnopW8yMhiTGp204.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2016,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/a0DuLgJA4LOcXg83mffUT5nv13E.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2017,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/dCQ3YkOlYn4P6MGaIsWangWT6pJ.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2018,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/AuXh9yFdtppv7GpoisnDnPkBjKU.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "d783f051-bfec-565e-b56e-7bcb9a67dd86",
+    "title": "Как преуспеть в Америке",
+    "originalTitle": "How to Make It in America",
+    "year": 2010,
+    "description": "Кэм и Бен постоянно ищут подработки и нелегально перепродают брендовые вещи. Однажды они решают выйти из этого порочного круга неудач и воплотить в жизнь одну из своих гениальных идей — создать фэшн-компанию по изготовлению и продаже джинсов. Для этого они занимают деньги у пытающегося завязать с преступностью Рене и начинают свой путь в модной индустрии.",
+    "posterUrl": "https://ru-images-s.kinorium.com/movie/1080/457527.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "427452"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 2,
+      "episodes": 16,
+      "endYear": 2011,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2010,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/tEdg4XO1j1SrWeFZzFRg9e9gqlh.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2011,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/AqPF8Vf2AvNYMHhF2PmQDl2Tbph.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "0d5a0847-969d-5bf8-b1c6-ac9750197097",
+    "title": "Мужики за работой",
+    "originalTitle": "Men at Work",
+    "year": 2012,
+    "description": "Главные персонажи сериала — работающий в престижном журнале парень по имени Майло и трое его друзей — Нил, Гиббс и Тайлер. После того, как Майло бросила девушка, они помогают ему справиться с депрессией и обрести уверенность в себе; правда, у самих друзей в личной жизни при этом тоже не все гладко.",
+    "posterUrl": "https://ru-images-s.kinorium.com/movie/1080/586027.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "679843"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 2,
+      "episodes": 31,
+      "endYear": 2014,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2012,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/duQN7MKJGlu41BDHm7Q5LiyBcTJ.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2013,
+          "episodes": 11,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 3,
+          "year": 2014,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/m8CH4UPdeTWjHvJBSnH4TzkEwRk.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "3cc830e9-fad0-561e-a4b4-38e1f8e2a115",
+    "title": "Мистер Робот",
+    "originalTitle": "Mr. Robot",
+    "year": 2015,
+    "description": "Хакер Эллиот пытается изменить мир.",
+    "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu8ZaprxvWUtksGRD_FZhknNiJNPjEovTYSg&s",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt4158110",
+        "rating": 8.5,
+        "genres": [
+          "Crime",
+          "Drama",
+          "Thriller"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "859908",
+        "rating": 8.6,
+        "genres": [
+          "Триллер",
+          "Драма",
+          "Киберпанк"
+        ],
+        "description": "Эллиот Алдерсон — молодой инженер кибербезопасности и хакер, страдающий от социальной тревожности и клинической депрессии."
+      },
+      {
+        "type": 2,
+        "id": "mr-robot",
+        "rating": 4.1
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 4,
+      "episodes": 45,
+      "endYear": 2019,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2015,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/1aiNh5Gak36EdpdwhvWHIXzAj50.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2016,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/eiH3zMJV846F2gFM9jX8IX6BFzT.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2017,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/3NWcy4WNLq7tTjO0DVxDEDYlPbN.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2019,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/uI58hNro3yNXCgWwa9dMPTV9KOZ.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ff5c54ce-2d83-5071-8b0c-012bff18584f",
+    "title": "Новенькая",
+    "originalTitle": "New Girl",
+    "year": 2011,
+    "description": "Девушка Джесс переезжает жить к трем парням.",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTQ5MzM1NzMwMl5BMl5BanBnXkFtZTgwNjQ2MzI2NzE@._V1_.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt1826940",
+        "rating": 7.7,
+        "genres": [
+          "Comedy",
+          "Romance"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "581129",
+        "rating": 7.9,
+        "genres": [
+          "Комедия"
+        ],
+        "description": "После расставания с парнем жизнерадостная Джесс переезжает в квартиру к трем незнакомым парням."
+      },
+      {
+        "type": 2,
+        "id": "new-girl",
+        "rating": 3.7
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 7,
+      "episodes": 146,
+      "endYear": 2018,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2011,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/fZPX8u6pO0tosAzuWlRO61pSRCo.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2012,
+          "episodes": 25,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/8NCnvsfZvdCxQGi7d7DVItWbqEi.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2013,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/pAiRE9IX6Ild2p7mNMVFnraRew1.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2014,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/tVCdwM3v7u1PsFFV4lWmcO8HKOK.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2016,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/4qT5lCjHbzrMZfLm5RyB11EeJGs.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2016,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/eY9Xk4KwpPXUi23gnZ3Zjf1yCJ6.jpg"
+        },
+        {
+          "number": 7,
+          "year": 2018,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/pyQ4QVVPzTtFzVBgOU50TaDKGvQ.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "3463088c-614e-585d-ad1b-32f96112d4e2",
+    "title": "Снегопад",
+    "originalTitle": "Snowfall",
+    "year": 2017,
+    "description": "О эпидемии крэка в Лос-Анджелесе 1980-х.",
+    "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxAl0JS9PiK20l5N-y7Qkbf0eLh1KqK-U8Sw&s",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt6439752",
+        "rating": 8.5,
+        "genres": [
+          "Crime",
+          "Drama"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "909854",
+        "rating": 8.1,
+        "genres": [
+          "Криминал",
+          "Драма"
+        ],
+        "description": "Сериал рассказывает о начале эпидемии крэка в Лос-Анджелесе в 1980-х годах и людях, чьи судьбы переплелись с наркоторговлей."
+      },
+      {
+        "type": 2,
+        "id": "snowfall",
+        "rating": 4.1
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 6,
+      "episodes": 61,
+      "endYear": 2023,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2017,
+          "episodes": 11,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 2,
+          "year": 2018,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/tWTwHxmwlU25VXDVnV0wtY4Io66.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2019,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/yzI1nYx3YQ5ibuWhBk28sSZEux.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2021,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/8ZY2XccGcVkrprghuu3Bntaql3t.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2022,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/vtyudjgrfr7y3HPldnePWV543rt.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2023,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/knO7XJXbzIpa0xVcwHrOaV5bwpz.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b86b4013-f27b-5800-ae5e-b67dfbb017b5",
+    "title": "Форс-мажоры",
+    "originalTitle": "Suits",
+    "year": 2011,
+    "description": "Убегая после неудачной попытки сбыта наркотиков, юрист-самоучка Майк Росс, выдающий себя за выпускника Гарварда, попадает на собеседование к одному из лучших адвокатов по сделкам Нью-Йорка Харви Спектру.",
+    "posterUrl": "https://ru-images-s.kinorium.com/movie/1080/528789.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "557806"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 9,
+      "episodes": 134,
+      "endYear": 2019,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2011,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/uAnb09VJUZTJ1D9wPVWs9jr36e1.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2012,
+          "episodes": 16,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/1vqMycxtnVGxvfMFsaExSMHFJkL.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2013,
+          "episodes": 16,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/91drG7LGyEFyxhnzUKkJgAsmkKK.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2014,
+          "episodes": 16,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/nIlq9o7HJRNXY239u8ooPiXKAY7.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2015,
+          "episodes": 16,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/hCjppZ3SYQIRW3HubVmNhUOZ6dE.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2016,
+          "episodes": 16,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/nOsi11j9tQgZqiuwVqUwSDiJ7Rx.jpg"
+        },
+        {
+          "number": 7,
+          "year": 2017,
+          "episodes": 16,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/w126E6YAv1qNgUrDJX6gPbl2xS9.jpg"
+        },
+        {
+          "number": 8,
+          "year": 2018,
+          "episodes": 16,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/rrztnIAOPeqvG3l7bEegwEWhFF4.jpg"
+        },
+        {
+          "number": 9,
+          "year": 2019,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/uEO93DzpoYYwFcUPZCkT6n4JAZC.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "f70c57b4-faab-581e-b7aa-448f75ea1337",
+    "title": "Двойка",
+    "originalTitle": "The Deuce",
+    "year": 2017,
+    "description": "О зарождении порноиндустрии в Нью-Йорке 1970-х.",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/ru/2/2e/The_Deuce_%28TV_series%29.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt4998350",
+        "rating": 8,
+        "genres": [
+          "Drama"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "933326",
+        "rating": 7.8,
+        "genres": [
+          "Драма",
+          "Криминал"
+        ],
+        "description": "Сериал рассказывает о зарождении порноиндустрии в Нью-Йорке 1970-х годов и людях, которые стояли у ее истоков."
+      },
+      {
+        "type": 2,
+        "id": "the-deuce",
+        "rating": 3.7
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 3,
+      "episodes": 25,
+      "endYear": 2019,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2017,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/8QoCL2H3MpmZRKqTTuOWGwNUTRC.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2018,
+          "episodes": 9,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/g26OJTMWE2sN97LQzMwIKsVVdqd.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2019,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/8wxdqIShqykpU4rx9FyNohst63a.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "c272f602-c8f5-5be0-a564-54992e3eae0d",
+    "title": "Винил",
+    "originalTitle": "Vinyl",
+    "year": 2016,
+    "description": "О музыкальной индустрии 1970-х в Нью-Йорке.",
+    "posterUrl": "https://images.justwatch.com/poster/183519255/s718/vinyl.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt3560060",
+        "rating": 7.4,
+        "genres": [
+          "Drama",
+          "Music"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "798660",
+        "rating": 7.2,
+        "genres": [
+          "Драма",
+          "Музыка"
+        ],
+        "description": "Нью-Йорк, 1970-е. Ричи Финестра - владелец звукозаписывающей компании, который пытается спасти свой бизнес и найти новое звучание в эпоху расцвета рок-н-ролла."
+      },
+      {
+        "type": 2,
+        "id": "vinyl",
+        "rating": 3.3
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 10,
+      "endYear": 2016,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2016,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/zZ1eVb0BAbiA0YGVSmHnkQH5gD6.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2baf5a79-5d44-50f2-9e19-eff8c4f84a7b",
+    "title": "Безумная любовь",
+    "originalTitle": "Mad love",
+    "year": 2011,
+    "description": "Российский сериал о сложных отношениях.",
+    "posterUrl": "https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/c577306e-dc46-4a82-a85b-2d17ec3eccf9/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt1837576",
+        "rating": 6.5,
+        "genres": [
+          "Drama",
+          "Romance"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "541919",
+        "rating": 6.8,
+        "genres": [
+          "Драма",
+          "Мелодрама"
+        ],
+        "description": "История сложных взаимоотношений двух пар, чьи жизни переплетаются из-за любовного треугольника и семейных тайн."
+      },
+      {
+        "type": 2,
+        "id": "mad-love",
+        "rating": 2.8
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 13,
+      "endYear": 2011,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2011,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/3GKmX0wLXHgOTZxxcfefkUi8drj.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "7c108e3a-c911-5288-a695-3a6e6cfb1d73",
+    "title": "Зайцев+1",
+    "originalTitle": "Зайцев+1",
+    "year": 2011,
+    "description": "Саша Зайцев – московский студент. Он похож на миллионы своих сверстников, но при этом очень отличается от окружающих. С одной стороны, у Саши есть очки. А еще у Саши есть вид затюканного «ботаника» и неразделенная любовь. С другой стороны, у Саши  - раздвоение личности. Нет, он не разговаривает сам с собой в шапочке из фольги. Просто если Сашу бьют по голове, он «превращается» в Федора, подозрительно похожего на актера Михаила Галустяна. \n\nФедор, в отличие от Саши, знает, что делать со своими желаниями - немедленно исполнять! Хочется нахамить соседу? Зажать на вечеринке однокурсницу? Угнать джип? Мало, кто решится на такое, но Федор может все.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4716873/2804a4f3-58ed-476d-8e4f-0d9b90c87ae7/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "569825",
+        "rating": 4.472,
+        "genres": [
+          "комедия"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 64,
+      "seasons": 3,
+      "endYear": 2014,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2011,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/dRwGK0QlwLFjWvxUvwhdmwUsG6T.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2012,
+          "episodes": 20,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/prxlkgHuXLeXEsgvLVUluNvue2M.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2014,
+          "episodes": 20,
+          "description": "",
+          "posterUrl": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "469d3476-4437-5c56-93d7-d16609f8efff",
+    "title": "Кремниевая долина",
+    "originalTitle": "Silicon Valley",
+    "year": 2014,
+    "description": "О стартаперах в Кремниевой долине.",
+    "posterUrl": "https://ru-images.kinorium.com/movie/1080/679783.jpg?1652086465",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt2575988",
+        "rating": 8.5,
+        "genres": [
+          "Comedy"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "723959",
+        "rating": 8.4,
+        "genres": [
+          "Комедия"
+        ],
+        "description": "Группа гиков пытается создать стартап в конкурентной среде Кремниевой долины, сталкиваясь с абсурдными ситуациями и корпоративными интригами."
+      },
+      {
+        "type": 2,
+        "id": "silicon-valley",
+        "rating": 4
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 6,
+      "episodes": 53,
+      "endYear": 2019,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2014,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": "https://images-s.kinorium.com/movie/poster/679783/w1500_53803247.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2015,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://images-s.kinorium.com/movie/poster/679783/w1500_53803256.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2016,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://images-s.kinorium.com/movie/poster/679783/w1500_53803252.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2017,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://images-s.kinorium.com/movie/poster/679783/w1500_53803253.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2018,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": "https://images-s.kinorium.com/movie/poster/679783/w1500_53803255.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2019,
+          "episodes": 7,
+          "description": "",
+          "posterUrl": "https://images-s.kinorium.com/movie/poster/679783/w1500_53803263.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "c1a11508-da45-5eda-947c-2262d03566b6",
+    "title": "Кухня",
+    "originalTitle": "The Kitchen",
+    "year": 2012,
+    "description": "«Во все времена еда была рядом с людьми. Она искушает, вдохновляет, восхищает, отвращает. Но человек не может без еды, а значит тот, кто создает еду, может управлять миром…». Так думал Максим Лавров, когда шел осуществлять свою мечту — устраиваться поваром в один из самых дорогих ресторанов столицы.",
+    "posterUrl": "https://ru-images-s.kinorium.com/movie/1080/704640.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "687595"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 2,
+      "episodes": 120,
+      "endYear": 2016,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2012,
+          "episodes": 20,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/sdMz8dXgOMPephFqMZn22w9UClv.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2013,
+          "episodes": 20,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/3pyeJAyLjMwTbuwIBouNRjqlRnp.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2014,
+          "episodes": 20,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/bJyuonG5OIAK9DRlqnAa2PYHat4.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2014,
+          "episodes": 20,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/njOlDvg50Psq3JqRQQeQEhyWdx8.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2015,
+          "episodes": 20,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/tTMrsnzVxrzWVgLjfZSa9GbIyYZ.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2016,
+          "episodes": 20,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/57CjnnrXRP3xWjBhWIN0bnQQNxO.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "e2bbf79b-d4b6-517a-a19f-c1ec28d536dc",
+    "title": "Монстры корпораций",
+    "originalTitle": "Corporate",
+    "year": 2018,
+    "description": "О абсурде корпоративной культуры.",
+    "posterUrl": "https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/591519e4-93c6-4047-8c76-26dba02e3393/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt6288124",
+        "rating": 7.3,
+        "genres": [
+          "Comedy"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "1111925",
+        "rating": 7,
+        "genres": [
+          "Комедия"
+        ],
+        "description": "Мэтт и Джейк - младшие менеджеры в бездушной многонациональной корпорации, находящиеся во власти тиранического генерального директора Кристиана Девилля и его главных помощников, подхалимов Джона и Кейт. Выпутываться из постоянно вращающейся череды катастроф им помогает их единственный союзник - Грэйс из отдела кадров."
+      },
+      {
+        "type": 2,
+        "id": "corporate",
+        "rating": 3.4
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 3,
+      "episodes": 26,
+      "endYear": 2020,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2018,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/nwrv0r696zOweaoqIEe0ESMRzpb.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2019,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/lMQMc3HkYoG3ylKUlks59ROkkW8.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2020,
+          "episodes": 6,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/yyNEHFRGGFiTDdpPN0BN5DU90ct.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "f401257a-f057-52d4-a2e5-97be53178f19",
+    "title": "Аркейн",
+    "originalTitle": "Arcane",
+    "year": 2021,
+    "description": "История происхождения двух легендарных чемпионов League of Legends.",
+    "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbSSzHB_KX1vBQBSfx989zlfFNpqjGb80I9g&s",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt11126994",
+        "rating": 9,
+        "genres": [
+          "Animation",
+          "Action",
+          "Adventure"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "4445150",
+        "rating": 9.1,
+        "genres": [
+          "Аниме",
+          "Фантастика",
+          "Драма"
+        ],
+        "description": "Визуально потрясающий анимационный сериал, раскрывающий историю персонажей вселенной League of Legends."
+      },
+      {
+        "type": 2,
+        "id": "arcane",
+        "rating": 4.7,
+        "genres": [
+          "Animation",
+          "Drama"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 18,
+      "endYear": 2021,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2021,
+          "episodes": 9,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/wg1lHGauCXlYw0m2qWWW5TGEmkT.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2024,
+          "episodes": 9,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/lnz4ZdT9NjeIe6kCLw5uewJiFdn.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "a032b2f7-ed98-5acf-9d47-d8f36c993aca",
+    "title": "Братья",
+    "originalTitle": "Brothers",
+    "year": 2026,
+    "description": "Мэттью Макконахи и Вуди Харрельсон уже давно — лучшие друзья. Однажды Вуди, не желая киснуть дома вместе со страдающей от разрыва помолвки дочерью Олив, решает со всей семьёй отправиться к другу в Остин. Правда, момент оказывается не особо подходящим, ведь Мэттью безуспешно трудится над речью в честь покойного отца, чтобы достойно почтить память уважаемого техасца, но у него получается сплошная банальщина. В итоге друзья решают развеяться и пропустить по стаканчику. В процессе совместных развлечений Вуди случайно роняет и разбивает телефон Мэттью, на котором был черновик речи, которую тот должен произнести утром, и это приводит к ссоре. Позже обиженный Вуди, который уже собрался уезжать домой, случайно узнаёт от нетрезвой матери Мэттью, что они с ним, возможно, являются братьями.",
+    "posterUrl": "https://images-s.kinorium.com/movie/poster/2096651/w1500_57745216.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "12898669"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 8,
+      "endYear": 2020,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2026,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "10d60755-3403-59b6-8552-cece8f94cf60",
+    "title": "Первый брак Джорджи и Мэнди",
+    "originalTitle": "Georgie and Mandy's First Marriage",
+    "year": 2024,
+    "description": "Джорджи и Мэнди справляются с трудностями взрослой жизни, воспитывая детей.",
+    "posterUrl": "https://images-s.kinorium.com/movie/poster/10976347/w1500_57074181.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "5518151"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 45,
+      "endYear": 2025,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2024,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/ckYXdQ5QQMsIflFmh21tNB6f00s.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2025,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/ggywGOwy35Zsw2SSVXOW941Bw0g.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2026,
+          "episodes": 1,
+          "description": "",
+          "posterUrl": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "f2c9a9ce-86c7-573d-82ad-3958fdcac11c",
+    "title": "Камбэк",
+    "originalTitle": "Kambek",
+    "year": 2025,
+    "description": "Нижний Новгород, начало 2000-х. В телефонах — только звонки и «змейка», во дворах качают под Дельфина и Hi-Fi, а богатые чаще всего связаны с криминалом. Трое школьных друзей — Юра, Птаха и Олег — решают выручить одноклассницу Дашу, но вместо этого вляпываются в серьёзные неприятности.",
+    "posterUrl": "https://ru-images-s.kinorium.com/movie/1080/11959541.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "6605654"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 8,
+      "endYear": 2025,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2025,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/rFUYYp7GN9Vr547ClvFVFctHQ1P.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b9a3a8c8-b6c9-5eee-92f4-717d7ba06d43",
+    "title": "Кибердеревня",
+    "originalTitle": "Кибердеревня",
+    "year": 2023,
+    "description": "2100 год. Николай счастливо живет с семьей в кибердеревне на Марсе. Он спокойно ведет роботизированное хозяйство, пока на планету не прилетает руководитель огромной корпорации — Барагозин, который хочет построить на месте деревни новый завод. Николай отправляется в полное опасностей и приключений путешествие до Земли, чтобы спасти свой дом.",
+    "posterUrl": "https://ru-images-s.kinorium.com/movie/1080/9677871.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "5019944",
+        "rating": 8.125,
+        "genres": [
+          "приключения",
+          "фантастика",
+          "комедия"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "episodes": 20,
+      "seasons": 2,
+      "endYear": 2025,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2023,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/2IO5Pn22OHOOKZz5inzE6QSounw.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2025,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/2UJ5PYoFoASMZ6kM8MAHlFkKTVW.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "a41157f1-5640-5a37-9b87-d3ebaa771ff5",
+    "title": "Мир! Дружба! Жвачка!",
+    "originalTitle": "Мир! Дружба! Жвачка!",
+    "year": 2020,
+    "description": "1993 год. 14-летний Санька Рябинин живет обычной подростковой жизнью — ищет приключений, пытается защититься от районных хулиганов, не хочет ходить в музыкалку, не знает, как общаться с девчонками и с кого из взрослых брать пример. С одной стороны — честная, но бедная семья с мамой-продавщицей и папой-доцентом, с другой — опасный мир афганского ветерана дяди Алика. А тут еще и девочка Женя, знакомство с которой запускает череду необратимых событий, которые навсегда изменят жизнь Саньки, его семьи и друзей Вовки и Илюши. Сбегая от хулиганов, Санька угоняет машину местного криминального авторитета, и в один миг все меняется. А дальше — разборки со взрослыми кавказцами, ровесниками, между родителями на кухне, со своими пацанами и так далее. Сможет ли он справиться со всеми проблемами, оказавшись в самом сердце событий? Удастся ли ему спасти семью и понять, наконец, — кто он? Понятно только одно — жизнь уже не будет такой как прежде. Ни для самого Саньки, ни для всей России.",
+    "posterUrl": "https://ru-images-s.kinorium.com/movie/1080/2119373.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "1306638"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 3,
+      "episodes": 27,
+      "endYear": 2020,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2020,
+          "episodes": 9,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/4aGSzvnULrYUZLUHWkKKk6aaySb.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2021,
+          "episodes": 9,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/cuujLicLNMgQuqPWZP1i5UeklZO.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2023,
+          "episodes": 9,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/yIdpuNMMGt4oHESWxDDZvXxXylX.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "4faf95a0-5c49-541c-b3bb-3bfc89ace691",
+    "title": "Оби-Ван Кеноби",
+    "originalTitle": "Obi-Wan Kenobi",
+    "year": 2022,
+    "description": "Джедай Оби-Ван Кеноби присматривает за юным Люком Скайуокером и прячется от охотников Империи во время изгнания на Татуине.",
+    "posterUrl": "https://ru-images-s.kinorium.com/movie/1080/1676173.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "1160046"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 6,
+      "endYear": 2022,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2022,
+          "episodes": 6,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/vGV6HR8TKMkWzVYq1MOYJfKIqJR.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "6012afaf-5536-51ae-8757-3b51470d832a",
+    "title": "Джек Ричер",
+    "originalTitle": "Reacher",
+    "year": 2022,
+    "description": "Джек Ричер, бывший майор военной полиции, посещает небольшой городок, где его арестовывают по подозрению в убийстве. Вскоре местные полицейские понимают, что этот здоровяк с опасной внешностью совсем не тот, кого они ищут, и Ричер предлагает им помощь в поисках настоящих убийц.",
+    "posterUrl": "https://images-s.kinorium.com/movie/poster/2093615/w1500_50265830.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "1209839"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 4,
+      "episodes": 34,
+      "endYear": 2026,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2022,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/8vmhDzJr7xqyojmX0P9xgD8ZSk1.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2023,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/fzopSNecr5HrCVTWII8qBTD16nj.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2025,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/zLqlW0rXmHwOZRhmOjeod14sGiT.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2026,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 5,
+          "year": null,
+          "episodes": 1,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 6,
+          "year": null,
+          "episodes": 1,
+          "description": "",
+          "posterUrl": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "958f787e-66c7-50d0-bd07-665f35c92f3c",
+    "title": "Рик и Морти",
+    "originalTitle": "Rick and Morty",
+    "year": 2013,
+    "description": "Безумные приключения ученого и его внука.",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZGQyZjk2MzMtMTcyNC00NGU3LTlmNjItNDExMWM4ZDFhYmQ2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt2861424",
+        "rating": 9.1,
+        "genres": [
+          "Animation",
+          "Adventure",
+          "Comedy"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "685246",
+        "rating": 9,
+        "genres": [
+          "Мультфильм",
+          "Фантастика",
+          "Комедия"
+        ],
+        "description": "Сумасшедшие приключения циничного гениального ученого Рика Санчеза и его наивного, но храброго внука Морти Смита."
+      },
+      {
+        "type": 2,
+        "id": "rick-and-morty",
+        "rating": 4.5
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 6,
+      "episodes": 94,
+      "endYear": 2023,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2014,
+          "episodes": 11,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/wl9UH8jZSRWaNLvBPWMFUOWsxeQ.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2015,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/A3S8YpamrFmo9uEfYnP4XnRCzXZ.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2017,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/n8O3k1Rfb2T4Xmmn6ZaGVReQt3v.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2019,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/5uuL24ewMNs8X9V9gKfZVxl6NLY.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2021,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/2f65S7JiOelrJ7nioY2ZNO7J1Gi.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2022,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/p9Qoy1WGyuzc1p38xcwwnuGpOu9.jpg"
+        },
+        {
+          "number": 7,
+          "year": 2023,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/bfzD06QImwiUNgqu9GCUf8iIenX.jpg"
+        },
+        {
+          "number": 8,
+          "year": 2025,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/ngcMoi2AHHbQXxVxNPMK6zpEpXP.jpg"
+        },
+        {
+          "number": 9,
+          "year": 2026,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 10,
+          "year": null,
+          "episodes": 1,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 11,
+          "year": null,
+          "episodes": 1,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 12,
+          "year": null,
+          "episodes": 1,
+          "description": "",
+          "posterUrl": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "2970da38-d827-5512-bcab-4dba07b19d58",
+    "title": "САС: Неизвестные герои",
+    "originalTitle": "SAS: Rogue Heroes",
+    "year": 2022,
+    "description": "Северная Африка, 1941 год. Молодой и эксцентричный британский офицер Дэвид Стерлинг, убеждённый в неэффективности традиционных методов ведения войны, предлагает радикальный план формирования нового подразделения для выполнения спецопераций и диверсий в тылу нацистов.",
+    "posterUrl": "https://www.kino-teatr.ru/movie/poster/156003/237728.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt13313298",
+        "rating": 8.1,
+        "genres": [
+          "Action",
+          "Drama",
+          "War"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "4441587",
+        "rating": 7.9,
+        "genres": [
+          "Драма",
+          "Военный"
+        ],
+        "description": "История создания британского спецподразделения SAS во время Второй мировой войны группой эксцентричных офицеров под руководством Дэвида Стерлинга."
+      },
+      {
+        "type": 2,
+        "id": "sas-rogue-heroes",
+        "rating": 3.8
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 12,
+      "endYear": 2022,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2022,
+          "episodes": 6,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/uUsYa35BWFypKxuN3V6XXUtWKAU.jpg"
+        },
+        {
+          "number": 2,
+          "year": null,
+          "episodes": 6,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/syVdfS9QW5FWiMg50fbxr01RmU2.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "d91baf4b-88d5-548e-8918-b2d2e9d899c9",
+    "title": "Терапия",
+    "originalTitle": "Shrinking",
+    "year": 2023,
+    "description": "Джимми пытается пережить потерю жены, продолжая исполнять роли отца, друга и врача. Он решает применить новый подход ко всем, кто его окружает — нефильтруемую, жесткую честность. Сможет ли он помочь себе, помогая другим? Вернет ли это его обратно к свету?",
+    "posterUrl": "https://images-s.kinorium.com/movie/poster/2854858/w1500_53440507.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt15677150",
+        "rating": 7.9,
+        "genres": [
+          "Comedy",
+          "Drama"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "4675392",
+        "rating": 7.7,
+        "genres": [
+          "Комедия",
+          "Драма"
+        ],
+        "description": "Терапевт Джимми переживает личную трагедию и решает радикально изменить подход к работе, начав говорить пациентам жесткую правду."
+      },
+      {
+        "type": 2,
+        "id": "shrinking",
+        "rating": 3.8
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 23,
+      "endYear": 2023,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2023,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/7pr4rN2M3i6Z7cQJ8ZyqbJFz6rI.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2024,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/8CdS7vIyg0l6UPYuy6EGYAptaup.jpg"
+        },
+        {
+          "number": 3,
+          "year": null,
+          "episodes": 1,
+          "description": "",
+          "posterUrl": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "1895f1ca-0f16-5de7-b00d-2b2c34178e9a",
+    "title": "Укрытие",
+    "originalTitle": "Silo",
+    "year": 2023,
+    "description": "В разрушенном и отравленном будущем группа людей выживает в гигантской подземной шахте, уходящей вглубь на сотни этажей. Там мужчины и женщины живут в обществе, полном правил, которые, по их мнению, должны их защитить.",
+    "posterUrl": "https://images-s.kinorium.com/movie/poster/2768291/w1500_57252670.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "4541515"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 40,
+      "endYear": 2023,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2023,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/pVsPWmqscpvgv83ld138POqKM6p.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2024,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/fjP8AWQWfR1gojYGCsR6XpN2Gb6.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2026,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 4,
+          "year": null,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "6a41d984-b733-5099-9811-4a30f6c28993",
+    "title": "Паук-Нуар",
+    "originalTitle": "Spider-Noir",
+    "year": 2026,
+    "description": "Нью-Йорк, 1930-е. Частный детектив Бен Райлли, который переживает не лучшие времена, сталкивается со своим прошлым. Бену, единственному супергерою в городе, приходится бороться с внутренними демонами и снова стать Человеком-пауком, чтобы спасти мегаполис и себя.",
+    "posterUrl": "https://images-s.kinorium.com/movie/poster/11255667/w1500_57687627.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "5698586"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 8,
+      "endYear": 2026,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2026,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "6dc279ef-b47a-592b-891d-43a55afbeb65",
+    "title": "Тед Лассо",
+    "originalTitle": "Ted Lasso",
+    "year": 2020,
+    "description": "Тед Лассо — самый обычный тренер студенческой футбольной команды из Канзаса. Теду улыбнулась удача: ему предложили переехать в Англию и стать наставником профессионального клуба. Однако футбол в этой стране заметно отличается от американского.",
+    "posterUrl": "https://images-s.kinorium.com/movie/poster/2138497/w1500_43349433.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "1309707"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 3,
+      "episodes": 44,
+      "endYear": 2023,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2020,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/4GS7qnlbgDZilsOCD0TCvvQFOwn.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2021,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/ePLMFp2wLutk0dvADwjV6613wvb.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2023,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/8VqUZp5cWQwNM6ULLxogGTCvryl.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2026,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/mY563aOoKNg3EHD0EhZBaI88vVK.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "3a6f00cb-2404-50d2-ac68-04b24edbf640",
+    "title": "Эпизод о Мэттью Перри",
+    "originalTitle": "The One About Matthew Perry",
+    "year": 2026,
+    "description": "Этот документальный сериал рассказывает историю успеха, активизма и трагичной смерти любимой зрителями звезды «Друзей» глазами близких к Перри людей.",
+    "posterUrl": "https://images-s.kinorium.com/movie/poster/13139596/w1500_58313632.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "14826349"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 3,
+      "endYear": 2026,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2026,
+          "episodes": 3,
+          "description": "",
+          "posterUrl": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "11fed093-45eb-5ce7-99d1-f507e5925191",
+    "title": "Под знаменем небес",
+    "originalTitle": "Under the Banner of Heaven",
+    "year": 2022,
+    "description": "Вера набожного детектива подвергается испытанию, когда он начинает расследовать жестокое убийство женщины и ее ребенка.",
+    "posterUrl": "https://ru-images-s.kinorium.com/movie/1080/596219.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "601076"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 7,
+      "endYear": 2022,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2022,
+          "episodes": 7,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/gKyXUkyKRg9LdZzZWRzk0eKD5HJ.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bfbfce4f-17fc-5530-8670-1cc3d6ce79a5",
+    "title": "Мы владеем этим городом",
+    "originalTitle": "We Own This City",
+    "year": 2022,
+    "description": "События разворачиваются в Балтиморе в 2015 году. По всему городу вспыхивают беспорядки, жители требуют справедливости в отношении Фредди Грея, 25-летнего чернокожего мужчины, который умер при подозрительных обстоятельствах, находясь под стражей в полиции. Наркотики и насильственные преступления растут, а количество убийств в городе достигло самого высокого уровня за более чем два десятилетия: 342 убийства за один год в городе с населением всего 600 000 человек. Столкнувшись с давлением со стороны мэрии, а также с федеральным расследованием в отношении департамента в связи со смертью Грея, руководство полиции Балтимора обращается к сержанту Уэйну Дженкинсу и его элитному подразделению в штатском, целевой группе по розыску оружия, чтобы помочь убрать с улиц оружие и наркотики. Однако за этими новыми усилиями исправить ситуацию в полицейском управлении разворачивается преступный заговор невиданных масштабов. Дженкинсу было поручено решить проблему наркотиков и оружия в городе, но вместо этого он решил использовать ее в своих целях",
+    "posterUrl": "https://images-s.kinorium.com/movie/poster/2727693/w1500_51594549.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "4473126"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 6,
+      "endYear": 2022,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2022,
+          "episodes": 6,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/qNOYmU6JYMeu2I0xOX9pgCBOBXi.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "7b1a63ef-e2f7-56b2-bc0a-b9f94e25fc64",
+    "title": "Ведьмак",
+    "originalTitle": "The Witcher",
+    "year": 2019,
+    "description": "Ведьмак Геральт, мутант и убийца чудовищ, изо всех сил старается найти своё место в мире, где люди часто оказываются намного хуже монстров.",
+    "posterUrl": "https://images-s.kinorium.com/movie/poster/1614766/w1500_41016586.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "1044004"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 5,
+      "episodes": 33,
+      "endYear": 2023,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2019,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 2,
+          "year": 2021,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 3,
+          "year": 2023,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 4,
+          "year": 2025,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 5,
+          "year": null,
+          "episodes": 1,
+          "description": "",
+          "posterUrl": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "52abfe53-1a27-5bd1-8c27-16643cf5809d",
+    "title": "День Шакала",
+    "originalTitle": "The Day of the Jackal",
+    "year": 2024,
+    "description": "Наемный убийца под именем Шакал выполняет самые сложные заказы и каждый раз скрывается от властей, меняя свою внешность. На след Шакала выходит сотрудница британской разведки Бьянка. Погоня за киллером пронесется через всю Европу, оставляя за собой кровавый след.",
+    "posterUrl": "https://images-s.kinorium.com/movie/poster/11040616/w1500_53477741.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "5461927"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 11,
+      "endYear": 2024,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2024,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/7JXRPUz9cavaouE92L5ksrwClL2.jpg"
+        },
+        {
+          "number": 2,
+          "year": null,
+          "episodes": 1,
+          "description": "",
+          "posterUrl": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "b256d967-4a46-5de9-beb5-3d611a5af374",
+    "title": "Задача трёх тел",
+    "originalTitle": "Three-Body",
+    "year": 2023,
+    "description": "В 2006 году нанотехнолог становится свидетелем череды странных событий в мировой науке — эксперименты на ускорителях частиц дают противоречивые результаты, из-за чего ученые, считая, что предел познания Вселенной достигнут, совершают самоубийства. Герой соглашается участвовать в расследовании, из-за чего ему начинают мерещиться цифры с обратным отсчетом. Военные и спецслужбы приходят к выводу, что кто-то или что-то пытается затормозить научный прогресс на Земле.",
+    "posterUrl": "https://images-s.kinorium.com/movie/poster/2867570/w1500_53780746.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "4540940"
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 30,
+      "endYear": 2023,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2023,
+          "episodes": 30,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/2UBA7KAQj3WfIiEIYQziFbhTVrb.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b4b997f2-0176-5739-9c1c-223de8acee72",
+    "title": "Киностудия",
+    "originalTitle": "The Studio",
+    "year": 2025,
+    "description": "Продюсер Мэтт Ремик получает долгожданное повышение и становится главой кинокомпании Continental Studios. Его первый проект на новой должности — супергеройский дорогостоящий фильм, на который его босс возлагает большие надежды.",
+    "posterUrl": "https://avatars.mds.yandex.net/get-kinopoisk-image/4716873/49fa0f44-c8da-4e24-b9bd-8839afb62e5f/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt12345679",
+        "rating": 0,
+        "genres": [
+          "Comedy"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "1395870",
+        "rating": 0,
+        "genres": [
+          "Комедия"
+        ],
+        "description": "Сатирический взгляд на голливудскую киноиндустрию через призму работы кинокомпании Continental Studios и её нового главы Мэтта Ремика."
+      },
+      {
+        "type": 2,
+        "id": "the-studio",
+        "rating": 0
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 2,
+      "episodes": 5,
+      "endYear": 2026,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2020,
+          "episodes": 5,
+          "description": "",
+          "posterUrl": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "4bff2a27-633a-51d5-a3fa-43fa531fc0fb",
+    "title": "Меломанка",
+    "originalTitle": "High Fidelity",
+    "year": 2020,
+    "description": "О девушке, работающей на виниловом заводе в 1990-х.",
+    "posterUrl": "https://avatars.mds.yandex.net/get-kinopoisk-image/4774061/a59c97f5-ea4a-4708-a1d1-949a34dc3ba3/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt8134470",
+        "rating": 7.3,
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Music"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "1165440",
+        "rating": 7.1,
+        "genres": [
+          "Драма",
+          "Музыка"
+        ],
+        "description": "Робин, владелица винилового магазина в Бруклине, пересматривает свои прошлые отношения под звуки любимых пластинок."
+      },
+      {
+        "type": 2,
+        "id": "high-fidelity",
+        "rating": 3.5
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 10,
+      "endYear": 2020,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2020,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/zsFekBnPWODJbNa4qMnWTMO4HvM.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "0c61998b-3a77-52ce-99d4-51f6ef5a8729",
+    "title": "Полиция Майами",
+    "originalTitle": "Miami Vice",
+    "year": 1984,
+    "description": "Культовый сериал о двух детективах под прикрытием.",
+    "posterUrl": "https://resizing.flixster.com/e9eUsEHrrGMruRp-qMFoev2yfko=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183928_i_v9_ab.jpg",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 0,
+        "id": "tt0086759",
+        "rating": 7.6,
+        "genres": [
+          "Action",
+          "Crime",
+          "Drama"
+        ]
+      },
+      {
+        "type": 1,
+        "id": "84462",
+        "rating": 7.9,
+        "genres": [
+          "Криминал",
+          "Драма"
+        ],
+        "description": "Культовый сериал 80-х, который задал стандарт полицейских драм на десятилетия вперёд. Детективы Джеймс «Сонни» Крокетт и Рико Таббс работают под прикрытием в отделе по борьбе с наркотиками Майами, погружаясь в мир колумбийских картелей, торговцев оружием и коррумпированных чиновников. Их будни — это опасные операции,  дорогие костюмы, спортивные машины и неоновые ночи, но за внешним блеском скрываются выгорание, моральные компромиссы и цена,  которую платят те, кто годами живёт чужой жизнью. Сериал, который принёс миру стиль Майами-вайс,  unforgettable саундтрек и одного из самых харизматичных дуэтов в истории телевидения — для тех, кто ценит атмосферные криминальные драмы с характером"
+      },
+      {
+        "type": 2,
+        "id": "miami-vice",
+        "rating": 3.5
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 5,
+      "episodes": 111,
+      "endYear": 1989,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 1984,
+          "endYear": 1985,
+          "episodes": 22,
+          "description": "Знакомство с детективами Санни Крокеттом и Рико Таббсом, которые объединяются для борьбы с колумбийским наркобароном Кальдероном",
+          "posterUrl": "https://images-s.kinorium.com/movie/cover/79824/w1500_55512165.jpg"
+        },
+        {
+          "number": 2,
+          "year": 1985,
+          "endYear": 1986,
+          "episodes": 23,
+          "description": "Крокетт и Таббс продолжают преследовать преступников под палящим солнцем Майами, а тень Кальдерона возвращается, ставя под угрозу жизнь Таббса",
+          "posterUrl": "https://images-s.kinorium.com/movie/cover/79824/w1500_37683654.jpg"
+        },
+        {
+          "number": 3,
+          "year": 1986,
+          "endYear": 1987,
+          "episodes": 24,
+          "description": "Отдел нравов работает под прикрытием, внедряясь в наркокартели и тюремные банды, а также сталкивается с торговлей оружием и сложными личными дилеммами",
+          "posterUrl": "https://images-s.kinorium.com/movie/cover/79824/w1500_37683653.jpg"
+        },
+        {
+          "number": 4,
+          "year": 1987,
+          "endYear": 1988,
+          "episodes": 22,
+          "description": "Крокетт переживает личную драму, включая женитьбу на рок-звезде, в то время как команда расследует дела, связанные с якудза, крионикой и коррумпированными копами",
+          "posterUrl": "https://images-s.kinorium.com/movie/cover/79824/w1500_37683655.jpg"
+        },
+        {
+          "number": 5,
+          "year": 1988,
+          "endYear": 1989,
+          "episodes": 20,
+          "description": "Финальный сезон, в котором Крокетт страдает амнезией и оказывается по другую сторону закона в роли наркобарона Бернетта, а команде предстоит вернуть его и завершить опасные дела",
+          "posterUrl": "https://images-s.kinorium.com/movie/cover/79824/w1500_37683656.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "02ec3bae-8fcc-544a-a7e7-e2e58a16bb69",
+    "source": {
+      "method": "by_id",
+      "endpoint": "/v1.4/movie/77291",
+      "chosenIndex": 0,
+      "chosenId": 77291,
+      "chosenType": "tv-series",
+      "chosenYear": 1985,
+      "enrichedAt": "2026-12-07T19:06:01.376Z"
+    },
+    "title": "Детективное агентство «Лунный свет»",
+    "originalTitle": "Moonlighting",
+    "year": 1985,
+    "description": "Топ-модель Мэдди Хейс сделала головокружительную карьеру, участвуя в рекламной кампании шампуня под названием «Голубая Луна», и была совершенно счастлива. Но, вернувшись однажды из круиза, Мэдди обнаружила, что осталась без средств к существованию. Кроме того, теперь она является владелицей нескольких разорившихся фирм, в числе которых и детективное агентство. Частный детектив Дэвид Эддисон предлагает Мэдди сделать его равноправным партнёром и попробовать спасти компанию.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1599028/b46de9c6-88dd-496f-a04e-64b4b5af74b4/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "77291",
+        "rating": 7.98,
+        "genres": [
+          "драма",
+          "мелодрама",
+          "комедия",
+          "детектив"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 5,
+      "episodes": 66,
+      "endYear": 1989,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 1985,
+          "episodes": 6,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/pZDjkGkpc4CqYzkLLaUGWpZbT8g.jpg"
+        },
+        {
+          "number": 2,
+          "year": 1985,
+          "episodes": 18,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/lORWH06Smsj39PUhRNza0cUCQlF.jpg"
+        },
+        {
+          "number": 3,
+          "year": 1986,
+          "episodes": 15,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/sNhLV3vk3NexGNTjJjDhtR85N4F.jpg"
+        },
+        {
+          "number": 4,
+          "year": 1987,
+          "episodes": 14,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/b9StpZiCieaCSrYKgaaye9KHr0Q.jpg"
+        },
+        {
+          "number": 5,
+          "year": 1988,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/jJVXx0GyDAWdlY1iDtUEVCSpfxT.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "9d473e81-6b78-5b26-b350-94f0e4042e01",
+    "source": {
+      "method": "by_id",
+      "endpoint": "/v1.4/movie/161265",
+      "chosenIndex": 0,
+      "chosenId": 161265,
+      "chosenType": "tv-series",
+      "chosenYear": 1996,
+      "enrichedAt": "2026-12-07T19:06:01.742Z"
+    },
+    "title": "Детектив Нэш Бриджес",
+    "originalTitle": "Nash Bridges",
+    "year": 1996,
+    "description": "Дон Джонсон играет лейтенанта, главу отдела особого назначения. Этот отдел занимается исключительно самыми запутанными, самыми сложными делами. Формально этот отдел входит в департамент Сан-Франциско, но к обычным полицейским Нэш относится с долей презрения. Друг и партнер Бриджеса - Джо Домингез.\n\nК тому же в отделе работают знаток компьютеров Харви Лик и амбициозный красавчик Эван Кортез. Действие сериала разворачивается в Сан-Франциско и его окрестностях. Чаще всего основные события происходят на пляжах Фриско, в Чайнатауне, на знаменитых холмах одного из красивейших городов Америки.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1900788/955b6717-793b-4da1-91a2-bfac099b083c/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "161265",
+        "rating": 7.325,
+        "genres": [
+          "боевик",
+          "триллер",
+          "драма",
+          "криминал",
+          "детектив"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 6,
+      "episodes": 122,
+      "endYear": 2001,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 1996,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/5ylEPMHJx8TLThYhSZCi6O7qIzO.jpg"
+        },
+        {
+          "number": 2,
+          "year": 1996,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/oPvicaYeEMKLUff3wPY8NlNNDVv.jpg"
+        },
+        {
+          "number": 3,
+          "year": 1997,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/kE5HTxr2QDIvHbsuAiv1J396zVf.jpg"
+        },
+        {
+          "number": 4,
+          "year": 1998,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/8G1AXGjDB8Ovmtvg47G8jppUP3W.jpg"
+        },
+        {
+          "number": 5,
+          "year": 1999,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/4llz11CPurOeON9v8ZiorXkslu.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2000,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/9WXeP1TZqw9ixuA4XM5BvLc0pY5.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "c8684a6d-1556-5a4b-bde6-b8e71fc73f02",
+    "source": {
+      "method": "by_id",
+      "endpoint": "/v1.4/movie/277675",
+      "chosenIndex": 0,
+      "chosenId": 277675,
+      "chosenType": "tv-series",
+      "chosenYear": 1990,
+      "enrichedAt": "2026-12-07T19:06:02.099Z"
+    },
+    "title": "Северная сторона",
+    "originalTitle": "Northern Exposure",
+    "year": 1990,
+    "description": "Доктор Джоэл Флэшман, выпускник университета, отличник с блестящими перспективами, откомандирован в небольшой северный городок для прохождения практики. По приезде на место Джоэл обнаруживает, что это настоящая «дыра» на карте, не предвещающая ничего хорошего для успешной карьеры. Не теряя времени, Джоэл собирается уехать назад в Нью-Йорк, где его ждет невеста и блестящее будущее. Однако, не все так просто, по контракту, Джоэл обязан отработать здесь несколько лет.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1704946/ad7ddc9e-991d-470e-a197-cd192eafa8e9/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "277675",
+        "rating": 7.777,
+        "genres": [
+          "драма",
+          "комедия"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 6,
+      "episodes": 110,
+      "endYear": 1995,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 1990,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/lJiNX43eHq4R6edAayrsDHau6N9.jpg"
+        },
+        {
+          "number": 2,
+          "year": 1991,
+          "episodes": 7,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/nEs5QYL7uWDxw1OlzfRV1od5sZa.jpg"
+        },
+        {
+          "number": 3,
+          "year": 1991,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/wSkI87zVoUMwkNhbqh1A6gFhCbb.jpg"
+        },
+        {
+          "number": 4,
+          "year": 1992,
+          "episodes": 25,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/2M8w6IJUz5YyuFYQlDVdWJqWpKw.jpg"
+        },
+        {
+          "number": 5,
+          "year": 1993,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/yhb6oOXBjUlKyfeja4MVmZheNcj.jpg"
+        },
+        {
+          "number": 6,
+          "year": 1994,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/pzm8gv7qbPLzqvkwtOdMtIkumv2.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "713535c4-4be7-58bb-bd19-73671f7b1934",
+    "source": {
+      "method": "by_id",
+      "endpoint": "/v1.4/movie/343763",
+      "chosenIndex": 0,
+      "chosenId": 343763,
+      "chosenType": "tv-series",
+      "chosenYear": 1996,
+      "enrichedAt": "2026-12-07T19:06:02.458Z"
+    },
+    "title": "Пси Фактор: Хроники паранормальных явлений",
+    "originalTitle": "PSI Factor: Chronicles of the Paranormal",
+    "year": 1996,
+    "description": "Агенты американского правительственного бюро научных исследований проводят расследования различных аномальных ситуаций по всему миру. Многие тайны в конце оказываются вполне объяснимы, но некоторые так и остаются под вопросом.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1704946/d8a2cece-2ca4-44ca-b624-9cc95d719b5f/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "343763",
+        "rating": 7.559,
+        "genres": [
+          "фэнтези",
+          "триллер",
+          "драма",
+          "детектив"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 4,
+      "episodes": 88,
+      "endYear": 2000,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 1996,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/kFY1Qd88YMp7gNYjiMXNCtrEMNT.jpg"
+        },
+        {
+          "number": 2,
+          "year": 1997,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/quI8FJabOuCIPahPappzT5vkAcp.jpg"
+        },
+        {
+          "number": 3,
+          "year": 1998,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/fweUevlRO3Jto1uhGVHeLeydFlv.jpg"
+        },
+        {
+          "number": 4,
+          "year": 1999,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/84joltIkRIAUFEwx27Yhxgph8ya.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dcd03c77-f643-5714-b767-ae9e1703343d",
+    "source": {
+      "method": "by_id",
+      "endpoint": "/v1.4/movie/277627",
+      "chosenIndex": 0,
+      "chosenId": 277627,
+      "chosenType": "tv-series",
+      "chosenYear": 1989,
+      "enrichedAt": "2026-12-07T19:06:02.814Z"
+    },
+    "title": "Сайнфелд",
+    "originalTitle": "Seinfeld",
+    "year": 1989,
+    "description": "Злоключения городского невротика, стэнд-ап комика Джерри Сайнфелда и его настолько же неврастенических нью-йоркских друзей.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1704946/f32a003f-d00d-4a71-9c71-128fc34b83ee/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "277627",
+        "rating": 7.907,
+        "genres": [
+          "комедия"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 9,
+      "episodes": 172,
+      "endYear": 1998,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 1989,
+          "episodes": 5,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/8CcmmI4kdxI3tEzD8OOAXs0vz5.jpg"
+        },
+        {
+          "number": 2,
+          "year": 1991,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/s69REAzzJd0G95s4PQZXmfJTAkX.jpg"
+        },
+        {
+          "number": 3,
+          "year": 1991,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 4,
+          "year": 1992,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 5,
+          "year": 1993,
+          "episodes": 21,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 6,
+          "year": 1994,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 7,
+          "year": 1995,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 8,
+          "year": 1996,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/qI4dkI4YlCGqFMJX7y5knLRAQn5.jpg"
+        },
+        {
+          "number": 9,
+          "year": 1997,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "ff55b358-1c3d-5a99-b46c-abc1e5e80caa",
+    "source": {
+      "method": "by_id",
+      "endpoint": "/v1.4/movie/262317",
+      "chosenIndex": 0,
+      "chosenId": 262317,
+      "chosenType": "tv-series",
+      "chosenYear": 1967,
+      "enrichedAt": "2026-12-07T19:06:03.179Z"
+    },
+    "title": "Ставка больше, чем жизнь",
+    "originalTitle": "Stawka wieksza niz zycie",
+    "year": 1967,
+    "description": "1941 год... Из немецкого концлагеря совершает побег поляк Станислав Колицкий. Ему удается перейти границу СССР, где начинается его карьера разведчика. Под видом немецкого офицера Ганса Клосса он заброшен в тыл врага.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1777765/8f4df1e3-dc3c-4676-9b7d-1798761ce9b3/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "262317",
+        "rating": 7.827,
+        "genres": [
+          "боевик",
+          "военный"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 18,
+      "endYear": 1970,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 1968,
+          "episodes": 18,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/vIIb8jc3gJQ6T3fMdJTX6b7GHvN.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "a88d0487-e4ba-57d7-80dd-20ba4f716667",
+    "source": {
+      "method": "by_id",
+      "endpoint": "/v1.4/movie/251702",
+      "chosenIndex": 0,
+      "chosenId": 251702,
+      "chosenType": "tv-series",
+      "chosenYear": 1994,
+      "enrichedAt": "2026-12-07T19:06:03.538Z"
+    },
+    "title": "Строго на юг",
+    "originalTitle": "Due South",
+    "year": 1994,
+    "description": "Бентон Фрейзер приехал в Чикаго, пытаясь найти убийц своего отца. После того, как расследование завершилось, он решил оглядеться и устроился на работу в Канадское консульство….",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1900788/88537637-6c2e-438c-87b7-ff3e4b5cde90/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "251702",
+        "rating": 8.004,
+        "genres": [
+          "драма",
+          "комедия",
+          "криминал",
+          "приключения"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 4,
+      "episodes": 67,
+      "endYear": 1999,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 1994,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 2,
+          "year": 1995,
+          "episodes": 18,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/wRiKyExVTdDaSRfQBAjEIDxPemE.jpg"
+        },
+        {
+          "number": 3,
+          "year": 1997,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/2x1jEGKVnwS2jsf3QFNpPQK0ECq.jpg"
+        },
+        {
+          "number": 4,
+          "year": 1998,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/rKYZ9NOSMphWFosQ4KDm9zDGIpL.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2888a533-1e80-5866-bdea-a990870ccc0c",
+    "source": {
+      "method": "by_id",
+      "endpoint": "/v1.4/movie/276111",
+      "chosenIndex": 0,
+      "chosenId": 276111,
+      "chosenType": "tv-series",
+      "chosenYear": 1998,
+      "enrichedAt": "2026-12-07T19:06:03.892Z"
+    },
+    "title": "Король Квинса",
+    "originalTitle": "The King of Queens",
+    "year": 1998,
+    "description": "В центре событий — молодая семейная пара из нью-йоркского района Квинс, где селятся «синие воротнички». Добродушный Даг Хеффернан, занимающийся доставкой посылок, и его жена-красавица Керри, судебный секретарь, искренне любят друг друга.\n\nОни живут в скромном доме, который делят с отцом Керри, эксцентричным Артуром Спунером, вдовцом и погорельцем. Супруги нанимают Холли, выгуливающую собак, чтобы та заодно гуляла и с Артуром. Еще есть друзья Дага — Дикон Палмер и Спенс Ольчин — и его кузен Дэнни Хеффернан, отличающиеся грубоватым юмором.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1600647/c507b2ee-392e-43dd-8c43-a4b680cf8882/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "276111",
+        "rating": 7.329,
+        "genres": [
+          "комедия"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 9,
+      "episodes": 207,
+      "endYear": 2007,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 1998,
+          "episodes": 25,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/97JtnahmsQUa0DkhWogscRLLcxC.jpg"
+        },
+        {
+          "number": 2,
+          "year": 1999,
+          "episodes": 25,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/vTACMWMdPGZgZJg9ifO1TimvXcu.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2000,
+          "episodes": 25,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/aplMNZY9nl3B6nEHSIaNKlnx886.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2001,
+          "episodes": 25,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/tZNoCxugCos15goBZ2W9BrTkeod.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2002,
+          "episodes": 25,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/hR3ClnauXZOnZqWMwtvvo0igEva.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2003,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/t7XLbMYvKgVdUiZmTA4u8fhUetJ.jpg"
+        },
+        {
+          "number": 7,
+          "year": 2004,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/8wpC0FTBrRGc73D8h0aXm4damTl.jpg"
+        },
+        {
+          "number": 8,
+          "year": 2005,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/aMuODMd9xeCBmTbqRDVym25fzOh.jpg"
+        },
+        {
+          "number": 9,
+          "year": 2006,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/fqiUzwImwn2BoxFVI0or3H6KGqM.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "0d8aa070-648c-51c4-b255-ad18cb150de7",
+    "source": {
+      "method": "by_id",
+      "endpoint": "/v1.4/movie/79848",
+      "chosenIndex": 0,
+      "chosenId": 79848,
+      "chosenType": "tv-series",
+      "chosenYear": 1999,
+      "enrichedAt": "2026-12-07T19:06:04.247Z"
+    },
+    "title": "Сопрано",
+    "originalTitle": "The Sopranos",
+    "year": 1999,
+    "description": "Мафиозный босс Северного Джерси Тони Сопрано эффективно решает проблемы «семьи». Но с собственной роднёй ситуация сложнее: дети от рук отбились, брак под угрозой, в отношениях с пожилой матерью сплошное недопонимание. После серии панических атак он решает тайно посещать психотерапевта.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1629390/c5539203-bd0a-4d93-920a-11be2fbbd778/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "79848",
+        "rating": 8.87,
+        "genres": [
+          "драма",
+          "криминал"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 6,
+      "episodes": 86,
+      "endYear": 2007,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 1999,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/gDQGPyvi2TDnJTGtvLvGfzKAhYC.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2000,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/fXReiVfEPrd3zKbdwBb5boJaMai.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2001,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/wlvMyXDHl6z03xT6jZoCPNxNHZw.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2002,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/j3DhRgUVBGwBlIz5pkhr7On00DV.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2004,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/naCz3KhCF5FzlcND6Wq69bMe0Mu.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2006,
+          "episodes": 21,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/erzo8pZqYAkBhnjEiNND5JjC1Pg.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "9059dbd6-dea1-56af-9546-b917104acc00",
+    "source": {
+      "method": "by_id",
+      "endpoint": "/v1.4/movie/77046",
+      "chosenIndex": 0,
+      "chosenId": 77046,
+      "chosenType": "tv-series",
+      "chosenYear": 1993,
+      "enrichedAt": "2026-12-07T19:06:04.619Z"
+    },
+    "title": "Секретные материалы",
+    "originalTitle": "The X Files",
+    "year": 1993,
+    "description": "Агентам ФБР Дане Скалли и Фоксу Малдеру поручают работу над проектом «Секретные материалы». Это архив нераскрытых дел, связанных с паранормальными явлениями. Малдер верит в пришельцев и пытается убедить скептика Скалли, что не всё поддаётся разумному объяснению. Постепенно взаимное недоверие перерастает в дружбу и даже в более глубокое чувство.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1898899/3d1c84c2-bac2-4451-b617-4a9bc72164a1/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "77046",
+        "rating": 8.233,
+        "genres": [
+          "фантастика",
+          "детектив",
+          "ужасы",
+          "триллер",
+          "драма",
+          "криминал"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 11,
+      "episodes": 218,
+      "endYear": 2018,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 1993,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/18qw1aoFAumYaXCGGi3cw6zhmfj.jpg"
+        },
+        {
+          "number": 2,
+          "year": 1994,
+          "episodes": 25,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/8xZ1Zf82CclxaltP6grBRtR7Nwg.jpg"
+        },
+        {
+          "number": 3,
+          "year": 1995,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/5MUaZbR136JMbvZTBEQY93EbVHv.jpg"
+        },
+        {
+          "number": 4,
+          "year": 1997,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/zY5Olgc4qFFX9ecUjEa8JKFSu7R.jpg"
+        },
+        {
+          "number": 5,
+          "year": 1997,
+          "episodes": 20,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/vsmzzFgNPXlzOywz295XbLzx2Vf.jpg"
+        },
+        {
+          "number": 6,
+          "year": 1998,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/wIY0Se578f1rMFlNVnJ0zrXkFJq.jpg"
+        },
+        {
+          "number": 7,
+          "year": 1999,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/lfqC1zszFvUY3GJI0pSj4JamLwK.jpg"
+        },
+        {
+          "number": 8,
+          "year": 2000,
+          "episodes": 21,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/jOzHVvM8PKtyEToE7L3H46jJicQ.jpg"
+        },
+        {
+          "number": 9,
+          "year": 2001,
+          "episodes": 20,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/d3GXgDS7oyUjwDUKoECDRF0OOZR.jpg"
+        },
+        {
+          "number": 10,
+          "year": 2016,
+          "episodes": 6,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/4Co0xiBkCRsm8hQa5JM6HUSpcAO.jpg"
+        },
+        {
+          "number": 11,
+          "year": 2018,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/ooKC8WqniGNdbf9gv7neBkBPCCt.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "6e06b6d7-1088-51e0-beca-fa62f0ba8b73",
+    "source": {
+      "method": "by_id",
+      "endpoint": "/v1.4/movie/77044",
+      "chosenIndex": 0,
+      "chosenId": 77044,
+      "chosenType": "tv-series",
+      "chosenYear": 1994,
+      "enrichedAt": "2026-12-07T19:06:04.979Z"
+    },
+    "title": "Друзья",
+    "originalTitle": "Friends",
+    "year": 1994,
+    "description": "Шестеро друзей – Рейчел, Моника, Фиби, Джоуи, Чендлер и Росс – живут по соседству, вместе убивают время, делятся секретами и иногда очень сильно влюбляются.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486454/bae692d9-8260-46a4-9188-8509a72aa005/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "77044",
+        "rating": 9.212,
+        "genres": [
+          "комедия",
+          "мелодрама"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 10,
+      "episodes": 234,
+      "endYear": 2004,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 1994,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/csLpp7HN4001rPSzdNMRCyFHg4U.jpg"
+        },
+        {
+          "number": 2,
+          "year": 1995,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/4rgx5VxYmT7eTkyMvTgDqHzx3v6.jpg"
+        },
+        {
+          "number": 3,
+          "year": 1996,
+          "episodes": 25,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/quW6Oe8d2CSolafHMEVbA6zzZgz.jpg"
+        },
+        {
+          "number": 4,
+          "year": 1997,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 5,
+          "year": 1998,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 6,
+          "year": 1999,
+          "episodes": 25,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 7,
+          "year": 2000,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 8,
+          "year": 2001,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 9,
+          "year": 2002,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/a4sXzTPRc7Jn7wYd27ezwdd1ecX.jpg"
+        },
+        {
+          "number": 10,
+          "year": 2003,
+          "episodes": 17,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/m2dH1FCLyLhIPJhkL2Fw9j4Fv7R.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "a4a631fb-652e-5253-8e3b-439ee3ffcfea",
+    "source": {
+      "method": "by_id",
+      "endpoint": "/v1.4/movie/94249",
+      "chosenIndex": 0,
+      "chosenId": 94249,
+      "chosenType": "tv-series",
+      "chosenYear": 2001,
+      "enrichedAt": "2026-12-07T19:06:05.332Z"
+    },
+    "title": "Братья по оружию",
+    "originalTitle": "Band of Brothers",
+    "year": 2001,
+    "description": "История о боевом пути роты E («Easy») 2-го батальона 506-го парашютно-десантного полка 101-й воздушно-десантной дивизии США от тренировочного лагеря в Таккоа, штат Джорджия, через высадку в Нормандии, Голландскую операцию и осаду Бастони до окончания Второй мировой войны.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1600647/b412f95b-c812-4392-8e91-0d251ea1e085/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "94249",
+        "rating": 8.602,
+        "genres": [
+          "военный",
+          "боевик",
+          "драма",
+          "история"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 10,
+      "endYear": 2001,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2001,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/1FnApRdLIM0rqiKkr24B4A29bm3.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "6e91ddbd-be9d-5fbf-843e-d86615856667",
+    "source": {
+      "method": "search",
+      "endpoint": "/v1.5/movie/search",
+      "params": {
+        "query": "Californication",
+        "year": null,
+        "type": "tv-series"
+      },
+      "candidates": 5,
+      "chosenType": "tv-series",
+      "chosenYear": 2007,
+      "chosenIndex": 0,
+      "chosenId": 394375,
+      "enrichedAt": "2026-12-07T19:06:05.710Z"
+    },
+    "title": "Блудливая Калифорния",
+    "originalTitle": "Californication",
+    "year": 2007,
+    "description": "Известный писатель Хэнк Муди переживает творческий и личностный кризис. За пять лет он не написал ни строчки, лишился любимой женщины и окончательно погряз в пороках: марихуане, алкоголе и однодневных связях. Но он не теряет надежды вновь обрести потерянную семью и вернуться к творчеству.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1600647/6e9dafbf-7ef3-4d19-877c-8ef26f3552b0/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "394375",
+        "rating": 8.059,
+        "genres": [
+          "драма",
+          "комедия"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 7,
+      "episodes": 84,
+      "endYear": 2014,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2007,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/yz46AmvMqeGGkziIl6BMjGTHBzv.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2009,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/6Wt8urpQnDxqSim0haRtUckgLqt.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2009,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/zgiHJJI08sDVH3LmVJMOpVeK99S.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2011,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/yqe2PxiawmqX0EEo7mRk7bc5EAK.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2012,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/h8xW4qtEdrbJgY7oEkU83yW0vH6.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2013,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/eervpw3x78PCQBbDdYZgXP44svv.jpg"
+        },
+        {
+          "number": 7,
+          "year": 2014,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/8NBJCg21mmTLAKWTATnw7YnosZL.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "229da623-1510-568e-9dac-258498690f4a",
+    "source": {
+      "method": "search",
+      "endpoint": "/v1.5/movie/search",
+      "params": {
+        "query": "Entourage",
+        "year": null,
+        "type": "tv-series"
+      },
+      "candidates": 10,
+      "chosenType": "tv-series",
+      "chosenYear": 2004,
+      "chosenIndex": 0,
+      "chosenId": 277548,
+      "enrichedAt": "2026-12-07T19:06:06.087Z"
+    },
+    "title": "Красавцы",
+    "originalTitle": "Entourage",
+    "year": 2004,
+    "description": "Перед нами история восхождения в Голливуде Винсента Чейза – молодого и многообещающего актера из Нью-Йорка. В его ближайшее окружение входят: лучший друг и по совместительству менеджер Эрик Мёрфи, менее успешный брат-актер Джонни «Драма» Чейз, старый друг и личный водитель Черепаха, а также агент Ари Голд.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1600647/f95d6671-4398-4728-8524-37168c758e77/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "277548",
+        "rating": 8.296,
+        "genres": [
+          "комедия",
+          "драма"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 8,
+      "episodes": 96,
+      "endYear": 2011,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2004,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/uxIB6pCQgelxxcZmIwas6L9YHm0.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2005,
+          "episodes": 14,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/vVxX9CVqnFUa8syTKx7FWvAngSy.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2006,
+          "episodes": 20,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/4N10iu4gNiaYkYGMvIGzXQ2Q8YD.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2007,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/eQriSqxWrVHqPY4U6YnkUHDn5Rt.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2008,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/rBBvKt6z1wEVxjd7wXiiHYUhdfu.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2009,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/kDJ2iXyWzN2ngwhCO1qjBdgQIAD.jpg"
+        },
+        {
+          "number": 7,
+          "year": 2010,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/dgynvJXMWTYiI4Rc018BHhJaxCa.jpg"
+        },
+        {
+          "number": 8,
+          "year": 2011,
+          "episodes": 8,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/iUAoMpobmArwnuIC42uCsf8Wf7k.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ff0b1407-4787-50c5-a17b-f5be1cbd2f88",
+    "source": {
+      "method": "search",
+      "endpoint": "/v1.5/movie/search",
+      "params": {
+        "query": "How I Met Your Mother",
+        "year": null,
+        "type": "tv-series"
+      },
+      "candidates": 10,
+      "chosenType": "tv-series",
+      "chosenYear": 2005,
+      "chosenIndex": 0,
+      "chosenId": 401522,
+      "enrichedAt": "2026-12-07T19:06:06.478Z"
+    },
+    "title": "Как я встретил вашу маму",
+    "originalTitle": "How I Met Your Mother",
+    "year": 2005,
+    "description": "«Как я встретил вашу маму» — комедия про Теда и про то, как он влюбился. Все неприятности начинаются с того, что лучший друг Теда, Маршалл, вдруг неожиданно сообщает, что он хочет сделать предложение своей давней подруге Лили, воспитательнице детского сада. К тому времени Тед понимает, что ему нужно прилагать больше усилий, если он действительно надеется найти свою настоящую любовь. Помогает ему в этих поисках его друг Барни - убеждённый холостяк, вечно со своим, иногда чересчур, мнением на всё происходящее, со склонностью к костюмам и верным способом знакомиться с девушками. Когда Тед встречает Робин, он решает, что это любовь с первого взгляда, но у судьбы в запасе есть кое-что ещё.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/6201401/7433609f-a784-4c1c-b592-f7552e3b2541/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "401522",
+        "rating": 8.62,
+        "genres": [
+          "комедия",
+          "мелодрама",
+          "драма"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 9,
+      "episodes": 208,
+      "endYear": 2014,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2005,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/6pUrfUX0ZDLSCWtLDh4hOFpHH0E.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2006,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/3a1l8PkbJT0uWbuU5aanfeBCNfc.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2007,
+          "episodes": 20,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/4QwuGNHzByZxXftS01EMbks7Cn7.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2008,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/6eamw3p4gHZ68NjcFD6oYMLJUOq.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2009,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/dL6KhvXqgmKJMn1cwFinZxkBRsU.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2010,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/zIhAirWXlH7aDUehANlaJ8pOzov.jpg"
+        },
+        {
+          "number": 7,
+          "year": 2011,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/1se2WOKkOTk8HsMLf1yHg0tzYE3.jpg"
+        },
+        {
+          "number": 8,
+          "year": 2012,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/o6BepKycT39kubElBsnj5bWpDPU.jpg"
+        },
+        {
+          "number": 9,
+          "year": 2013,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/original/ynDSoB5ilvp2qnSJp1WFCZSRjbm.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dab1a71e-d145-5cb3-a5a6-f02c5ddb6eb5",
+    "source": {
+      "method": "search",
+      "endpoint": "/v1.5/movie/search",
+      "params": {
+        "query": "Scrubs",
+        "year": null,
+        "type": "tv-series"
+      },
+      "candidates": 10,
+      "chosenType": "tv-series",
+      "chosenYear": 2001,
+      "chosenIndex": 0,
+      "chosenId": 251568,
+      "enrichedAt": "2026-12-07T19:06:06.845Z"
+    },
+    "title": "Клиника",
+    "originalTitle": "Scrubs",
+    "year": 2001,
+    "description": "Отучившись четыре года в медицинской школе, Джон Дориан приходит работать интерном в клинику. Вместе с ним здесь же будет применять полученные знания и его лучший друг со времен колледжа Крис Терк. Не имеющие опыта практической работы молодые специалисты сразу же погружаются в хаотический мир жизни больницы.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1946459/4f0c84e5-6dcd-4253-ab6d-c070af4f71c0/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "251568",
+        "rating": 8.732,
+        "genres": [
+          "комедия",
+          "драма"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 10,
+      "episodes": 191,
+      "endYear": 0,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2001,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 2,
+          "year": 2002,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 3,
+          "year": 2003,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 4,
+          "year": 2004,
+          "episodes": 25,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 5,
+          "year": 2006,
+          "episodes": 24,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 6,
+          "year": 2006,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 7,
+          "year": 2007,
+          "episodes": 11,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 8,
+          "year": 2009,
+          "episodes": 19,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 9,
+          "year": 2009,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": ""
+        },
+        {
+          "number": 10,
+          "year": 2026,
+          "episodes": 9,
+          "description": "",
+          "posterUrl": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "9b6dbcc1-230b-5b07-bac8-adf2657eb59f",
+    "source": {
+      "method": "search",
+      "endpoint": "/v1.5/movie/search",
+      "params": {
+        "query": "Southland",
+        "year": null,
+        "type": "tv-series"
+      },
+      "candidates": 10,
+      "chosenType": "tv-series",
+      "chosenYear": 2009,
+      "chosenIndex": 0,
+      "chosenId": 427129,
+      "enrichedAt": "2026-12-07T19:06:07.223Z"
+    },
+    "title": "Саутленд",
+    "originalTitle": "Southland",
+    "year": 2009,
+    "description": "Главный герой - молодой новобранец Бен Шерман - поступает под командование закаленного лос-анджелеского полицейского Джона Купера. Честный, сугубо деловой подход Купера к делу заставляет Бена задуматься, есть ли у него то, что позволит ему стать хорошим полицейским?",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1773646/d323e102-7181-447a-8656-95bda28c5b84/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "427129",
+        "rating": 8.121,
+        "genres": [
+          "триллер",
+          "драма",
+          "криминал"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 5,
+      "episodes": 43,
+      "endYear": 2013,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2009,
+          "episodes": 7,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/8Fxrjcelw9GKHGGoTaDDlDupF4T.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2010,
+          "episodes": 6,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/7yaEo5rocnppk0z1flmz7RaS8qW.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2011,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/ur2YooLahDluHiZg90e5tq4wMVp.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2012,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/ssAQ4lm8b4PRlLJvB7noQ5QOpPe.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2013,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/48sBziXctXKxoHmrd5Br8RtG0Pp.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "f5e4d363-50b7-54dd-9021-739955e930e2",
+    "source": {
+      "method": "search",
+      "endpoint": "/v1.5/movie/search",
+      "params": {
+        "query": "Supernatural",
+        "year": null,
+        "type": "tv-series"
+      },
+      "candidates": 10,
+      "chosenType": "tv-series",
+      "chosenYear": 2005,
+      "chosenIndex": 0,
+      "chosenId": 178707,
+      "enrichedAt": "2026-12-07T19:06:07.600Z"
+    },
+    "title": "Сверхъестественное",
+    "originalTitle": "Supernatural",
+    "year": 2005,
+    "description": "Сериал рассказывает о приключениях братьев Сэма и Дина Винчестеров, которые путешествуют по Соединённым Штатам на чёрном автомобиле Chevrolet Impala 1967 года, расследуют паранормальные явления, многие из которых основаны на американских городских легендах и фольклоре, и сражаются с порождениями зла, такими как демоны и призраки.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4303601/c2c45ca9-0270-4bb2-bb82-5de3f01effbc/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "178707",
+        "rating": 8.227,
+        "genres": [
+          "фэнтези",
+          "ужасы",
+          "триллер",
+          "драма",
+          "детектив"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 15,
+      "episodes": 328,
+      "endYear": 2020,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2006,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/1tnVNFJLCE7FcPrARmfHz3zzNSk.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2007,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/tSgrMdvZdk7LPCWdfAn4cVClyJc.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2007,
+          "episodes": 16,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/xzoFXCjxV5DeXwWHbs432Y3kpZI.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2011,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/dWmk6TPqro4Z49JSSk3MtR6WXSH.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2012,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/w3JRCa7JRqdGidXyG4RIHfiHNSb.jpg"
+        },
+        {
+          "number": 6,
+          "year": 2010,
+          "episodes": 22,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/1V6fIdQ5OE7K2dstB1Oxw1QtA7y.jpg"
+        },
+        {
+          "number": 7,
+          "year": 2014,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/p37e2rftvLh2x041aN6HV74kd96.jpg"
+        },
+        {
+          "number": 8,
+          "year": 2014,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/nBu34KIISnxbwJuon7WrUrFvXQu.jpg"
+        },
+        {
+          "number": 9,
+          "year": 2015,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/mDoZGjcwnFkgX9jaOc0vxV90tw.jpg"
+        },
+        {
+          "number": 10,
+          "year": 2014,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/n8gHBlv1V4YlvvgvS95DlmE4xyS.jpg"
+        },
+        {
+          "number": 11,
+          "year": 2015,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/ilgQ5e5L4GVpqaugo0DV7BUperC.jpg"
+        },
+        {
+          "number": 12,
+          "year": 2016,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/gkNzVg2k8dF6mXsMnjhaMX1NpUy.jpg"
+        },
+        {
+          "number": 13,
+          "year": 2017,
+          "episodes": 23,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/22BarYiD0QFajKT1AG71RhBrJfH.jpg"
+        },
+        {
+          "number": 14,
+          "year": 2018,
+          "episodes": 20,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/r99bzZxR0qOmV15Jey5NT423SGt.jpg"
+        },
+        {
+          "number": 15,
+          "year": 2019,
+          "episodes": 21,
+          "description": "",
+          "posterUrl": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "476cd373-9fc1-5e2a-8c8c-f6b5dd88073b",
+    "source": {
+      "method": "search",
+      "endpoint": "/v1.5/movie/search",
+      "params": {
+        "query": "The Corner",
+        "year": null,
+        "type": "tv-series"
+      },
+      "candidates": 10,
+      "chosenType": "tv-series",
+      "chosenYear": 2000,
+      "chosenIndex": 0,
+      "chosenId": 438273,
+      "enrichedAt": "2026-12-07T19:06:07.967Z"
+    },
+    "title": "На углу",
+    "originalTitle": "The Corner",
+    "year": 2000,
+    "description": "Хроники из жизни одной семьи в мире нищеты и наркоторговли Западного Балтимора.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4483445/9044f51c-7dc8-4821-ba17-06e998555725/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "438273",
+        "rating": 7.922,
+        "genres": [
+          "драма",
+          "криминал"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 1,
+      "episodes": 6,
+      "endYear": 2000,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2000,
+          "episodes": 6,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/mdZEDLbtbp9CUOFPTvrYh55G5V2.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "a2510df3-7444-54da-9c1b-89f629e8420c",
+    "source": {
+      "method": "search",
+      "endpoint": "/v1.5/movie/search",
+      "params": {
+        "query": "The Wire",
+        "year": null,
+        "type": "tv-series"
+      },
+      "candidates": 10,
+      "chosenType": "tv-series",
+      "chosenYear": 2002,
+      "chosenIndex": 0,
+      "chosenId": 402955,
+      "enrichedAt": "2026-12-07T19:06:08.343Z"
+    },
+    "title": "Прослушка",
+    "originalTitle": "The Wire",
+    "year": 2002,
+    "description": "Подразделение полицейских в Балтиморе пытается с помощью специальных средств и мероприятий по прослушиванию и скрытой видеосъемке довести до суда расследование преступлений организованных преступных групп, которые занимаются незаконным распространением наркотиков.",
+    "posterUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10953618/4e891318-53f6-4bf8-b405-374c5d410ce2/600x900",
+    "type": 1,
+    "aggregators": [
+      {
+        "type": 1,
+        "id": "402955",
+        "rating": 8.478,
+        "genres": [
+          "триллер",
+          "драма",
+          "криминал"
+        ]
+      }
+    ],
+    "seriesInfo": {
+      "seasons": 5,
+      "episodes": 60,
+      "endYear": 2008,
+      "seasonDetails": [
+        {
+          "number": 1,
+          "year": 2002,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/79rgEQtFzEdKJ0e73Q3PvBh0ACy.jpg"
+        },
+        {
+          "number": 2,
+          "year": 2003,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/3NQ1cirnFqgJFfnCx8PgZlEFztP.jpg"
+        },
+        {
+          "number": 3,
+          "year": 2004,
+          "episodes": 12,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/omB2Ia2KV9S7DrJyP1z6cOnt8of.jpg"
+        },
+        {
+          "number": 4,
+          "year": 2006,
+          "episodes": 13,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/7pceV7zfWmZrinQi5jcJQwt45c.jpg"
+        },
+        {
+          "number": 5,
+          "year": 2008,
+          "episodes": 10,
+          "description": "",
+          "posterUrl": "https://imagetmdb.com/t/p/w500/9Owbn9jZRHMM4gi6SYpfpyaUKMh.jpg"
+        }
+      ]
+    }
+  }
+]

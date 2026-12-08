@@ -1,5 +1,5 @@
 <div class="head-container">
-  <a class="logo-link" [routerLink]="userId() ? ['/', userId(), 'home'] : '/'">
+  <a class="logo-link" [routerLink]="'/'">
     <svg class="logo-themeable" width="160" height="40" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
       <rect class="logo-bg" width="200" height="60" rx="4"/>
       <text class="logo-text" x="50" y="40" font-family="Arial, sans-serif" font-size="24" font-weight="300">My Media</text>
@@ -17,7 +17,7 @@
          routerLinkActive="active"
          [routerLinkActiveOptions]="{ exact: true }">Рекомендации</a>
       <span class="mode-sep">·</span>
-      
+
       @if (isAuthenticated() && userId(); as uid) {
         <a [routerLink]="['/', userId(), 'collection']"
           routerLinkActive="active"

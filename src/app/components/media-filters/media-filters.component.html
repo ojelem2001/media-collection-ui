@@ -18,7 +18,7 @@
         <button
           class="decade-btn"
           [class.active]="selectedDecade === decade"
-          (click)="selectedDecade = decade; onDecadeChange()">
+          (click)="onDecadeChange(decade)">
           {{ decade === decadeFilter.ALL ? 'Все' : decade }}
         </button>
       }
@@ -27,8 +27,8 @@
     <div class="filter-group">
       <select id="type" [(ngModel)]="selectedType" (change)="applyFilters()">
         <option value="">Все типы</option>
-        <option [value]="mediaType.Movie">Фильмы</option>
-        <option [value]="mediaType.Series">Сериалы</option>
+        <option [ngValue]="mediaType.Movie">Фильмы</option>
+        <option [ngValue]="mediaType.Series">Сериалы</option>
       </select>
     </div>
 
@@ -44,7 +44,7 @@
     <button class="reset-btn" (click)="resetFilters()">Сбросить</button>
   </div>
 
-  <!-- Годы по центру -->
+  <!-- Годы (видны только при выбранной декаде) -->
   @if (decadeYears.length > 0) {
     <div class="years-wheel">
       @for (year of decadeYears; track year) {

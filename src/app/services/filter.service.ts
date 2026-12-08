@@ -4,6 +4,7 @@ import { DecadeFilter } from '../models/decade.enum';
 import { AggregatorType } from '../models/aggregator.enum';
 import { IAvailableFilterOptions } from '../models/available-filter-options.interface';
 import { BehaviorSubject } from 'rxjs';
+import { normalizeGenre } from '../utils/normalize-genre.function';
 
 @Injectable({
   providedIn: 'root'
@@ -29,12 +30,18 @@ export class FilterService {
     return items.filter(item => item.year === year);
   }
 
-  getAvailableGenres(items: IMedia[]): string[] {
-    const allGenres = items.flatMap(item => 
-      item.aggregators?.find(x => x.type == AggregatorType.Kinopoisk)?.genres ?? []
-    );
-    return [...new Set(allGenres)]; 
-  }
+ getAvailableGenres(items: IMedia[]): string[] {
+  const allGenres = items.flatMap(item =>
+    item.aggregators?.find(x => x.type === AggregatorType.Kinopoisk)?.genres ?? []
+  );
+
+  const normalized = allGenres
+    .map(g => normalizeGenre(g))
+    .filter(g => g.length > 0);
+
+  return [...new Set(normalized)]
+    .sort((a, b) => a.localeCompare(b, 'ru'));
+}
 
   getAvailableYears(items: IMedia[]): number[] {
     const years = items.map(item => item.year).filter(y => y !== undefined);

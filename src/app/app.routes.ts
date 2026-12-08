@@ -1,5 +1,5 @@
 import { Routes } from '@angular/router';
-import { UserMediaComponent } from './containers/user-media/user-media.component';
+import { UserCatalogComponent } from './containers/user-catalog/user-catalog.component';
 import { RegisterComponent } from './components/auth/register/register.component';
 import { CuratedCollectionsComponent } from './containers/curated-collections/curated-collections.component';
 import { MediaDetailRouterComponent } from './containers/media-detail-router/media-detail-router.component';
@@ -43,7 +43,7 @@ export const routes: Routes = [
     path: ':userId',
     children: [
       { path: '', redirectTo: 'collection', pathMatch: 'full' },
-      { path: 'collection', component: UserMediaComponent },
+      { path: 'collection', component: UserCatalogComponent },
     ]
   },
 

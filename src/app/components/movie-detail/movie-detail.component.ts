@@ -5,6 +5,7 @@ import { AggregatorType } from '../../models/aggregator.enum';
 import { BreadcrumbsComponent, IBreadcrumb } from '../../components/breadcrumbs/breadcrumbs.component';
 import { inject } from '@angular/core';
 import { ProgressService } from '../../services/progress.service';
+import { AuthService } from '../../services/auth-api.service';
 
 @Component({
   selector: 'app-movie-detail',
@@ -15,8 +16,9 @@ import { ProgressService } from '../../services/progress.service';
 })
 export class MovieDetailComponent {
   @Input({ required: true }) media!: IMedia;
-  @Input() userId: string | null = null;
   @Input() similar: IMedia[] = [];   // передаём из роутера, чтобы не грузить дважды
+  
+  private auth = inject(AuthService);
 
   private progress = inject(ProgressService);
   readonly isWatched = computed(() => this.media.id ? this.progress.isMediaWatched(this.media.id) : false);
@@ -58,7 +60,20 @@ export class MovieDetailComponent {
   }
 
   readonly breadcrumbs = computed<IBreadcrumb[]>(() => {
-    const base: IBreadcrumb[] = [{ label: 'Коллекция', link: this.userId ? `/${this.userId}/collection` : '/' }];
-    return [...base, { label: this.media.title }];
+    let user = this.auth.currentUser();
+    if (user?.id){
+      const baseLink = `/${user.id}/collection`;
+      return [
+        { label: 'Коллекция', link: baseLink },
+        { label: 'Фильмы', link: baseLink, queryParams: { type: 0 } },
+        { label: this.media.title },
+      ];      
+    }else{
+      const baseLink = '/';
+      return [
+        { label: 'Главная', link: baseLink },
+        { label: this.media.title }
+      ];            
+    }
   });
 }

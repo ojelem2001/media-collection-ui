@@ -1,9 +1,9 @@
 import { IMedia } from './../media.interface';
-import { MOVIES_MOCKS } from './movies.mocks';
-import { TV_SHOWS_MOCKS } from './tvshows.mocks';
+import seriesJson from '../../../assets/series-collection.json';
+import moviesJson from '../../../assets/movies-collection.json';
 
 export const MEDIA_MOCKS: IMedia[] = 
 [
-  ...MOVIES_MOCKS,
-  ...TV_SHOWS_MOCKS,
+  ...moviesJson,
+  ...seriesJson
 ];

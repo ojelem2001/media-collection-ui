@@ -32,16 +32,6 @@
           <div class="media-original">{{ media.originalTitle }}</div>
         }
 
-        <div class="media-meta">
-          <span class="year-tag">{{ $currentYear() }}</span>
-          <span class="dot">·</span>
-          <span>{{ $metaLine() }}</span>
-          @if ($yearCount() > 1) {
-            <span class="dot">·</span>
-            <span>1 из {{ $yearCount() }}</span>
-          }
-        </div>
-
         @if ($description()) {
           <p class="media-desc">{{ $description() }}</p>
         }

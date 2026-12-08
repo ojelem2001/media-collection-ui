@@ -58,7 +58,7 @@ export class HomeComponent implements OnInit, OnDestroy {
   readonly $metaLine = computed(() => {
     const m = this.$currentMedia();
     if (!m) return '';
-    const parts: string[] = [String(m.year)];
+    const parts: string[] = [];
     if (m.type === MediaType.Series) {
       parts.push('Сериал');
       if (m.seriesInfo?.seasons) {

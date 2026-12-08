@@ -1,4 +1,4 @@
 export enum MediaType {
-  Movie = 'Movie',
-  Series = 'Series'
+  Movie = 0,
+  Series = 1
 }

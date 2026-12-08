@@ -4,7 +4,8 @@ import { RouterLink } from '@angular/router';
 
 export interface IBreadcrumb {
   label: string;
-  link?: string;       // если нет — текущая страница
+  link?: string;
+  queryParams?: Record<string, string | number>;
 }
 
 @Component({

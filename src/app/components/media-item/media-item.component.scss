@@ -1,190 +1,51 @@
+:host {
+  display: block;
+  height: 100%;
+}
+
 .media-card {
   display: flex;
   flex-direction: column;
   height: 100%;
-  border-radius: 8px;
+  border-radius: 12px;
   overflow: hidden;
   background: var(--bg-secondary);
   color: var(--text-primary);
   box-shadow: var(--card-shadow);
-  transition: var(--transition);
-  padding: 1px;
-  
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+
   &:hover {
-    transform: translateY(-5px);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
+    border-color: rgba(255, 255, 255, 0.12);
+  }
+
+  /* лёгкий акцент для сериалов — полоска сверху */
+  &.is-series {
+    border-top: 2px solid var(--accent);
   }
 }
 
-.media-card-img-container {
-  height: 470px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+/* ===== Постер ===== */
+.poster-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 3;
   background: var(--bg-primary);
   overflow: hidden;
 }
 
-.media-card img {
+.poster {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
   display: block;
-  transition: var(--transition);
+  transition: transform 0.35s ease;
 }
 
-.media-info {
-  padding: 15px;
-  background: var(--bg-secondary);
-  flex-grow: 1;
-  display: flex;
-  flex-direction: column;
-  
-  h3 {
-    margin: 0 0 5px 0;
-    font-size: 1.1rem;
-    color: var(--text-primary);
-  }
-
-  .original-title {
-    margin: 0px 0px 10px 0px;
-    font-size: 0.85rem;
-    color: var(--text-secondary);
-    font-style: italic;
-    opacity: 0.8;
-  }
-}
-
-.play-button {
-  background: #ff8800;
-  color: white;
-  border: none;
-  padding: 8px 12px;
-  border-radius: 4px;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  
-  margin-top: auto;
-  align-self: flex-start;
-
-  &:hover {
-    background: #e67300;
-    transform: translateY(-2px);
-  }
-
-  .vlc-icon {
-    display: inline-block;
-    width: 16px;
-    height: 16px;
-    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="white" d="M12.65 6L12 5.33 7 10.33 7 6H5V18H7V13.67L12 18.67 12.65 18 17 13.67V18H19V6H17V10.33L12.65 6M17 8V10.33L13.94 7.28L17 4.22V6H19V2H15V4.28L12 7.28L9 4.28V2H5V6H7V4.22L10.06 7.28L7 10.33V8H5V12H7V10.33L12 5.33L17 10.33V12H19V8H17Z"/></svg>');
-    background-size: contain;
-  }
-}
-
-.media-meta {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 0.85rem;
-  color: var(--text-secondary);
-  margin: 8px 0;
-
-  .year {
-    font-weight: 500;
-    color: var(--accent);
-  }
-
-  .divider {
-    opacity: 0.6;
-  }
-
-  .more-genres {
-    background: var(--bg-primary);
-    color: var(--accent);
-    border-radius: 12px;
-    padding: 0 6px;
-    font-size: 0.7rem;
-    cursor: help;
-    position: relative;
-    top: -1px;
-  }
-}
-
-.media-dates {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-}
-
-.year-range {
-  font-size: 0.85rem;
-  color: var(--text-secondary);
-  font-weight: 500;
-}
-
-.ratings {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 5px;
-}
-
-.rating {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  font-size: 0.85rem;
-  font-weight: 500;
-}
-
-.rating-icon {
-  width: 16px;
-  height: 16px;
-  background-size: contain;
-  background-repeat: no-repeat;
-}
-
-.imdb-icon {
-  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="%23f5c518" d="M18.72 14.76c-.14.03-.3.05-.47.05-.97 0-1.57-.62-1.57-1.63v-5.3h1.57v5.29c0 .2.05.33.12.4.07.07.18.1.35.1.1 0 .2-.02.3-.04v.53zm-4.15-6.93h1.57v7.86h-1.57V7.83zm-2.63 0h1.57v7.86h-1.57V7.83zm-2.62 0h1.57v7.86H7.32V7.83zm-2.63 0h1.57v5.3c0 .98.6 1.62 1.57 1.62.17 0 .33-.02.47-.05v.53c-.1.02-.2.04-.3.04-.17 0-.28-.03-.35-.1-.07-.07-.12-.2-.12-.4V7.83H4.69z"/></svg>');
-}
-
-.kinopoisk-icon {
-  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="%23FF6600" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/></svg>');
-}
-
-.letterboxd-icon {
-  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="%2300D474" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/></svg>');
-}
-
-.description {
-  margin: 10px 0 15px;
-  font-size: 0.9rem;
-  line-height: 1.4;
-  color: var(--text-secondary);
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  flex-grow: 1;
-}
-.media-card-img-container {
-  position: relative; /* для бейджа сезона */
-}
-
-.season-badge {
-  position: absolute;
-  left: 8px;
-  top: 8px;
-  background: rgba(0, 0, 0, 0.65);
-  color: #fff;
-  font-size: 11px;
-  font-weight: 700;
-  padding: 3px 8px;
-  border-radius: 6px;
-  letter-spacing: 0.3px;
+.media-card:hover .poster {
+  transform: scale(1.04);
 }
 
 .poster-placeholder {
@@ -197,7 +58,110 @@
   font-size: 12px;
 }
 
-.episodes {
+/* ===== Бейджи на постере ===== */
+.type-badge {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 6px;
+  color: #fff;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.65);
+
+  &.badge-movie {
+    background: rgba(40, 120, 220, 0.85);  // синий
+  }
+
+  &.badge-series {
+    background: rgba(160, 80, 220, 0.85);  // фиолетовый
+  }
+
+  &.badge-season {
+    background: rgba(255, 136, 0, 0.9);    // оранжевый (акцент)
+  }
+}
+
+.season-badge {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+  letter-spacing: 0.3px;
+}
+
+/* ===== Инфо-блок ===== */
+.info {
+  padding: 12px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-height: 0;
+}
+
+.title {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text-primary);
+
+  /* максимум 2 строки */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ===== Мета-строка ===== */
+.meta-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
   color: var(--text-secondary);
-  font-size: 0.85rem;
+
+  .year {
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  .dot { opacity: 0.5; }
+
+  .episodes { opacity: 0.9; }
+}
+
+/* ===== Жанры ===== */
+.genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 2px;
+}
+
+.genre {
+  background: var(--bg-primary);
+  color: var(--text-secondary);
+  border-radius: 100px;
+  padding: 2px 8px;
+  font-size: 0.7rem;
+  line-height: 1.4;
+  white-space: nowrap;
+
+  &.more {
+    color: var(--accent);
+    cursor: help;
+    font-weight: 600;
+  }
 }

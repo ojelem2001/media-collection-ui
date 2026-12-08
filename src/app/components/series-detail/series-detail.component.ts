@@ -7,6 +7,7 @@ import { ICastMember } from '../../models/cast-member.interface';
 import { AggregatorType } from '../../models/aggregator.enum';
 import { ProgressService } from '../../services/progress.service';
 import { BreadcrumbsComponent, IBreadcrumb } from '../../components/breadcrumbs/breadcrumbs.component';
+import { AuthService } from '../../services/auth-api.service';
 
 @Component({
   selector: 'app-series-detail',
@@ -17,8 +18,8 @@ import { BreadcrumbsComponent, IBreadcrumb } from '../../components/breadcrumbs/
 })
 export class SeriesDetailComponent {
   readonly media = input.required<IMedia>();
-  readonly userId = input<string | null>(null);
   readonly similar = input<IMedia[]>([]);
+    private auth = inject(AuthService);
 
   private progress = inject(ProgressService);
  
@@ -43,12 +44,6 @@ export class SeriesDetailComponent {
       iconClass: this.iconClass(a.type),
       rating: a.rating
       }));
-  });
-
- // ----- Крошки -----
-  readonly breadcrumbs = computed<IBreadcrumb[]>(() => {
-    const base: IBreadcrumb[] = [{ label: 'Коллекция', link: this.userId ? `/${this.userId}/collection` : '/' }];
-    return [...base, { label: this.media().title }];
   });
 
   // ----- Актёры -----
@@ -113,4 +108,22 @@ export class SeriesDetailComponent {
       default: return '';
     }
   }
+
+  readonly breadcrumbs = computed<IBreadcrumb[]>(() => {
+    let user = this.auth.currentUser();
+    if (user?.id){
+      const baseLink = `/${user.id}/collection`;
+      return [
+        { label: 'Коллекция', link: baseLink },
+        { label: 'Сериалы', link: baseLink, queryParams: { type: 1 } },
+        { label: this.media().title },
+      ];      
+    }else{
+      const baseLink = '/';
+      return [
+        { label: 'Главная', link: baseLink },
+        { label: this.media().title }
+      ];            
+    }
+  });
 }

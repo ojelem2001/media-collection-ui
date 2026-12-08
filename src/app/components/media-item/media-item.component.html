@@ -1,48 +1,44 @@
 @let item = $item();
-@let m = media();
-@let genres = this.genres();
+@let badge = typeBadge();
+@let vGenres = visibleGenres();
+@let extra = extraGenresCount();
 
-<div class="media-card">
-  <div class="media-card-img-container">
+<article class="media-card" [class.is-series]="badge !== 'movie'">
+  <div class="poster-wrap">
     @if (item.posterUrl) {
-      <img [src]="item.posterUrl" [alt]="item.displayTitle" loading="lazy">
+      <img class="poster" [src]="item.posterUrl" [alt]="item.displayTitle" loading="lazy">
     } @else {
       <div class="poster-placeholder">Нет постера</div>
     }
-    @if (item.seasonNumber) {
-      <span class="season-badge">{{ item.seasonNumber }} сезон</span>
+
+    <!-- Бейдж типа: Фильм / Сериал / Сезон -->
+    @if (badge === 'season') {
+    <span class="type-badge" [class.badge-season]="true">
+      Сезон {{ item.seasonNumber }} 
+    </span>
     }
   </div>
 
-  <div class="media-info">
-    <h3>{{ item.displayTitle }}</h3>
+  <div class="info">
+    <h3 class="title" [title]="item.displayTitle">{{ item.displayTitle }}</h3>
 
-    @if (m.type !== mediaType.Series || item.seasonNumber) {
-      <div class="media-meta">
-        <span class="year-range">{{ yearsLabel() }}</span>
-        @if (episodesLabel()) {
-          <span class="episodes">· {{ episodesLabel() }}</span>
+    <div class="meta-row">
+      <span class="year">{{ yearsLabel() }}</span>
+      @if (episodesLabel()) {
+        <span class="dot">·</span>
+        <span class="episodes">{{ episodesLabel() }}</span>
+      }
+    </div>
+
+    @if (vGenres.length) {
+      <div class="genres">
+        @for (g of vGenres; track g) {
+          <span class="genre">{{ g }}</span>
         }
-        <span class="genres">{{ genres.slice(0, 2).join(', ') }}</span>
-        @if (genres.length > 2) {
-          <span class="more-genres">+{{ genres.length - 2 }}</span>
+        @if (extra > 0) {
+          <span class="genre more" [title]="genres().join(', ')">+{{ extra }}</span>
         }
       </div>
     }
-
-    <div class="ratings">
-      <span class="rating">
-        <span class="rating-icon imdb-icon"></span>
-        {{ getAggregator(m, aggregatorType.IMDB)?.rating || '-' }}
-      </span>
-      <span class="rating">
-        <span class="rating-icon kinopoisk-icon"></span>
-        {{ getAggregator(m, aggregatorType.Kinopoisk)?.rating || '-' }}
-      </span>
-      <span class="rating">
-        <span class="rating-icon letterboxd-icon"></span>
-        {{ getAggregator(m, aggregatorType.Letterboxd)?.rating || '-' }}
-      </span>
-    </div>
   </div>
-</div>
+</article>
