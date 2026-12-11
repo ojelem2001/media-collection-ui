@@ -11,13 +11,35 @@
     @for (c of $collections(); track c.id) {
       <article class="curated-card"
                [routerLink]="['/recommendations', c.id]">
-        <div class="cover-collage">
-          @for (poster of ($postersByCollection()[c.id] || []).slice(0, 4); track $index) {
-            <img [src]="poster" [alt]="c.title" loading="lazy">
+        <div class="cover-diagonal">
+
+          <!-- ===== ЛЕВЫЙ СЛОЙ: занимает 0–35% ширины ===== -->
+          @if (($postersByCollection()[c.id] || [])[0]; as p0) {
+            <div class="diag-layer diag-left" style="z-index: 1;">
+              <img [src]="p0" [alt]="c.title" loading="lazy">
+            </div>
+          } @else {
+            <div class="diag-layer diag-left diag-fill" style="z-index: 1;"></div>
           }
-          @for (_ of [].constructor(4 - ($postersByCollection()[c.id] || []).slice(0,4).length); track $index) {
-            <div class="cover-fill"></div>
+
+          <!-- ===== ЦЕНТР: 32–68% ширины ===== -->
+          @if (($postersByCollection()[c.id] || [])[1]; as p1) {
+            <div class="diag-layer diag-mid" style="z-index: 2;">
+              <img [src]="p1" [alt]="c.title" loading="lazy">
+            </div>
+          } @else {
+            <div class="diag-layer diag-mid diag-fill" style="z-index: 2;"></div>
           }
+
+          <!-- ===== ПРАВЫЙ СЛОЙ: 65–100% ширины ===== -->
+          @if (($postersByCollection()[c.id] || [])[2]; as p2) {
+            <div class="diag-layer diag-right" style="z-index: 3;">
+              <img [src]="p2" [alt]="c.title" loading="lazy">
+            </div>
+          } @else {
+            <div class="diag-layer diag-right diag-fill" style="z-index: 3;"></div>
+          }
+
         </div>
         <div class="content">
           <span class="tag">Кураторская подборка</span>

@@ -418,42 +418,6 @@
     "id": "c9f2594e-3a2b-56d5-a704-2cef78622909"
   },
   {
-    "title": "Насмерть",
-    "originalTitle": "Dead Bang",
-    "year": 1989,
-    "description": "Опытный лос-анджелесский полицейский Джерри Бек расследует убийство офицера полиции и выходит на след злодейского заговора банды белых расистов.",
-    "posterUrl": "https://en-images-s.kinorium.com/movie/1080/88948.jpg",
-    "type": 0,
-    "aggregators": [
-      {
-        "type": 0,
-        "id": "tt0097157",
-        "rating": 6.3,
-        "genres": [
-          "Action",
-          "Crime",
-          "Thriller"
-        ]
-      },
-      {
-        "type": 1,
-        "id": "40883",
-        "rating": 6.5,
-        "genres": [
-          "боевик",
-          "триллер"
-        ],
-        "description": "Детектив Джерри Бек расследует убийство полицейского, которое приводит его к неонацистской группировке."
-      },
-      {
-        "type": 2,
-        "id": "dead-bang",
-        "rating": 2.9
-      }
-    ],
-    "id": "b24fc40f-103a-5fa3-861e-57870393ba75"
-  },
-  {
     "title": "Джонни-мнемоник",
     "originalTitle": "Johnny Mnemonic",
     "year": 1995,

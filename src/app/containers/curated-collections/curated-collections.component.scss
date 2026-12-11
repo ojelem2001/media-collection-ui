@@ -4,87 +4,154 @@
 .loader-container,
 .empty-box,
 .error-box {
-  max-width: 1080px;
+  max-width: 1240px;
   margin-left: auto;
   margin-right: auto;
 }
 
 .curated-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 16px;
-  padding: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 22px;
+  padding: 28px 20px;
 }
 
 .curated-card {
+  position: relative;
   background: var(--bg-secondary);
   border: 1px solid rgba(255, 255, 255, 0.06);
-  border-radius: 12px;
+  border-radius: 16px;
   overflow: hidden;
   cursor: pointer;
   display: flex;
   flex-direction: column;
   text-decoration: none;
   color: inherit;
-  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+    opacity: 0.7;
+    z-index: 2;
+    transition: opacity 0.28s ease;
+  }
 
   &:hover {
-    transform: translateY(-3px);
-    border-color: rgba(255, 255, 255, 0.18);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    transform: translateY(-6px);
+    border-color: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+
+    &::before { opacity: 1; }
+
+    .cover-diagonal .diag-layer img { transform: scale(1.05); }
   }
 
-  .cover-collage {
+  /* ===== Диагональный коллаж из 3 постеров ===== */
+  .cover-diagonal {
     position: relative;
     width: 100%;
-    aspect-ratio: 16 / 10;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr 1fr;
-    gap: 1px;
-    background: var(--bg-primary);
+    aspect-ratio: 4 / 3;
     overflow: hidden;
-
-    img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .cover-fill { background: var(--bg-primary); }
+    background: var(--bg-primary);
   }
 
+  /*
+   * ВАЖНО: inset: 0 убран. Каждый слой позиционируется
+   * через left/right в процентах — его bounding-box
+   * не пересекается с соседями, поэтому z-index
+   * больше не «съедает» края.
+   */
+  .diag-layer {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  overflow: hidden;
+  background: var(--bg-primary);
+  /* flex больше не нужен — картинка растягивается на всю полосу */
+  display: block;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;      /* заполняет полосу, обрезая лишнее */
+    object-position: center;
+    display: block;
+    transition: transform 0.4s ease;
+  }
+}
+
+.diag-fill {
+  background: var(--bg-secondary);
+}
+
+/*
+ * Полосы с ВЫРАЖЕННЫМ скосом.
+ * Скос задаётся в % от ширины СВОЕЙ полосы,
+ * поэтому 30% внутри 35%-й полосы ≈ 10.5% контейнера.
+ *
+ *   left  : 0%   → 35%
+ *   mid   : 32%  → 68%
+ *   right : 65%  → 100%
+ */
+.diag-left {
+  left: 0;
+  right: 65%;                                  /* ширина 35% */
+  clip-path: polygon(0 0, 100% 0, 85% 100%, 0 100%);
+  /* правый край: сверху 100%, снизу 70% → наклон 30% полосы */
+}
+
+.diag-mid {
+  left: 30%;
+  right: 30%;                                  /* ширина 36% */
+  clip-path: polygon(15% 0, 100% 0, 85% 100%, 0 100%);
+  /* прямоугольник — он и так перекрыт краями визуально */
+}
+
+.diag-right {
+  left: 65%;
+  right: 0;                                    /* ширина 35% */
+  clip-path: polygon(15% 0, 100% 0, 100% 100%, 0 100%);
+  /* левый край: сверху 30%, снизу 0% → наклон 30% полосы */
+}
   .content {
-    padding: 16px 18px 18px;
+    padding: 18px 20px 20px;
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    gap: 8px;
     flex: 1;
   }
 
   .tag {
     font-size: 10px;
     text-transform: uppercase;
-    letter-spacing: 1.2px;
+    letter-spacing: 1.4px;
     color: var(--accent);
     font-weight: 700;
   }
 
   h2 {
-    font-size: 17px;
-    font-weight: 600;
-    line-height: 1.3;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.25;
     color: var(--text-primary);
     margin: 0;
   }
 
   .desc {
-    font-size: 13px;
+    font-size: 13.5px;
     color: var(--text-secondary);
-    line-height: 1.5;
+    line-height: 1.55;
     margin: 0;
     flex: 1;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
 
   .meta-row {
@@ -92,10 +159,10 @@
     gap: 8px;
     color: var(--text-secondary);
     font-size: 12px;
-    margin-top: 6px;
-    padding-top: 10px;
+    margin-top: 8px;
+    padding-top: 12px;
     border-top: 1px solid rgba(255, 255, 255, 0.06);
-    opacity: 0.8;
+    opacity: 0.85;
   }
 }
 
@@ -120,7 +187,12 @@
   border: 1px solid rgba(255, 122, 122, 0.25);
 }
 
+/* ===== Адаптив ===== */
 @media (max-width: 768px) {
-  .curated-grid { padding: 16px; gap: 12px; }
-  .curated-card .content { padding: 14px; }
+  .curated-grid {
+    padding: 16px;
+    gap: 14px;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  }
+  .curated-card .content { padding: 14px 16px 16px; }
 }

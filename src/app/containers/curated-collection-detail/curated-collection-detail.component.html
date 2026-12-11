@@ -29,8 +29,6 @@
         <div class="body">
           <h3>{{ m.title }}</h3>
           <div class="meta">
-            {{ m.type }}
-            ·
             {{ m.aggregators?.find(x => x.type === aggregatorType.Kinopoisk)?.genres?.join(', ') }}
             @if (m.year) { · {{ m.year }} }
           </div>
