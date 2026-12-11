@@ -32,39 +32,12 @@ export const CURATED_MOCKS: ICuratedCollection[] =
     "type": "custom"
   },
   {
-    "id": "die-hard-evening",
-    "title": "Крепкий орешек: вечер с Брюсом Уиллисом",
-    "description": "Один из лучших боевиков всех времён — и его продолжения, которые не стыдно пересматривать.",
-    "coverUrl": "https://m.media-amazon.com/images/M/MV5BZjRlNDUxZjAtMzk4ZC00NmM2LWE0YjAtYzM5YjY2MjY3YzQzXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_FMjpg_UX1000_.jpg",
-    "fact": "«Крепкий орешек» — эталон жанра, а у тебя есть ещё и «Последний бойскаут» с тем же Уиллисом.",
-    "itemIds": ["cfc94c4a-fb08-505b-b335-d42677b6841b", "f44ef6eb-c077-5e2b-9347-609c791a2092"],
-    "type": "actor"
-  },
-  {
     "id": "arnold-action",
     "title": "Арнольд Шварценеггер: эпоха больших мышц",
     "description": "Боевики, на которых выросло поколение VHS. Стрельба, one-liners и харизма железного Арни.",
     "coverUrl": "https://m.media-amazon.com/images/M/MV5BZWI0YjI4YjAtYzE5Yy00YjVhLTk4YjAtYjY5NzY5NzY5NzY5XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_FMjpg_UX1000_.jpg",
     "fact": "В твоей коллекции несколько фильмов с Арни — «Правдивая ложь», «Стиратель» и «Хищник».",
     "itemIds": ["d2c9faea-97ca-5018-b509-ee862420350a", "fb4bd2bf-fb04-5066-afc7-14c2c69d88b8", "481317ae-2379-597b-992d-13c443a30467"],
-    "type": "actor"
-  },
-  {
-    "id": "tom-cruise",
-    "title": "Том Круз: миссия выполнима",
-    "description": "Круз в лучших ролях: бег, погони и сломанные рёбра.",
-    "coverUrl": "https://m.media-amazon.com/images/M/MV5BOTc2Nzg3NjYtYjY5Ny00YjVhLTk4YjAtYjY5NzY5NzY5NzY5XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_FMjpg_UX1000_.jpg",
-    "fact": "В коллекции два фильма с Крузом — классика 90-х и новый релиз.",
-    "itemIds": ["bd4f1ec4-bca5-5085-9408-e9250f5b9d9f", "b94a282e-3ee1-535a-a302-fb801c8b2ee4"],
-    "type": "actor"
-  },
-  {
-    "id": "al-pacino",
-    "title": "Аль Пачино: крик и шёпот",
-    "description": "От «Схватки» до «Адвоката дьявола» — Пачино в ролях, где он либо кричит, либо молчит громче слов.",
-    "coverUrl": "https://m.media-amazon.com/images/M/MV5BMTQ2MjA4MTY5N15BMl5BanBnXkFtZTcwNjA4MjA4NA@@._V1_FMjpg_UX1000_.jpg",
-    "fact": "В коллекции есть «Схватка» и «Адвокат дьявола» с Пачино.",
-    "itemIds": ["61aebf10-b6fa-52bc-82d9-21f2fbe4a16e", "e33ade56-1121-507e-87e5-fed781b27ec6"],
     "type": "actor"
   },
   {
@@ -113,30 +86,12 @@ export const CURATED_MOCKS: ICuratedCollection[] =
     "type": "actor"
   },
   {
-    "id": "martin-scorsese",
-    "title": "Мартин Скорсезе: криминальная Америка",
-    "description": "Скорсезе в лучших фильмах о гангстерах, копах и людях, которые балансируют на грани.",
-    "coverUrl": "https://m.media-amazon.com/images/M/MV5BMTQ2MjA4MTY5N15BMl5BanBnXkFtZTcwNjA4MjA4NA@@._V1_FMjpg_UX1000_.jpg",
-    "fact": "У тебя есть «Казино» и «Отступники» — два фильма Скорсезе.",
-    "itemIds": ["92d96677-64a5-577e-9e8f-00dc4f14b0ab", "de93a71a-6bbb-5cc2-b98f-99e18bd4bbe5"],
-    "type": "custom"
-  },
-  {
     "id": "david-fincher",
     "title": "Дэвид Финчер: холодный ум",
     "description": "Финчер в фильмах, где всё не то, чем кажется.",
     "coverUrl": "https://m.media-amazon.com/images/M/MV5BMTQ2MjA4MTY5N15BMl5BanBnXkFtZTcwNjA4MjA4NA@@._V1_FMjpg_UX1000_.jpg",
     "fact": "В коллекции есть «Бойцовский клуб» и «Остров проклятых» — два фильма Финчера.",
     "itemIds": ["9fa0adaf-8f2d-5b4d-88bf-0a12cbc2612a", "50ad3446-7773-593e-97aa-6a3ddc71448b"],
-    "type": "custom"
-  },
-  {
-    "id": "steven-spielberg",
-    "title": "Стивен Спилберг: большое кино",
-    "description": "Спилберг в фильмах, которые сформировали массовую культуру.",
-    "coverUrl": "https://m.media-amazon.com/images/M/MV5BMTQ2MjA4MTY5N15BMl5BanBnXkFtZTcwNjA4MjA4NA@@._V1_FMjpg_UX1000_.jpg",
-    "fact": "У тебя есть «Список Шиндлера» и «Спасти рядового Райана» — два фильма Спилберга.",
-    "itemIds": ["7baf0fdb-8d3b-5669-b26b-61d9c5c8b51c", "67d4aec5-a84b-598d-99bf-770d9211ea52"],
     "type": "custom"
   },
   {
@@ -203,39 +158,12 @@ export const CURATED_MOCKS: ICuratedCollection[] =
     "type": "mood"
   },
   {
-    "id": "courtroom-drama",
-    "title": "Суд идёт: юридические драмы",
-    "description": "Фильмы о суде, где слово — оружие, а правда — не всегда очевидна.",
-    "coverUrl": "https://m.media-amazon.com/images/M/MV5BMTQ2MjA4MTY5N15BMl5BanBnXkFtZTcwNjA4MjA4NA@@._V1_FMjpg_UX1000_.jpg",
-    "fact": "У тебя есть «Несколько хороших парней» и «Фирма» — две юридические драмы.",
-    "itemIds": ["0b63c9c9-a498-5e1a-ade3-e0ff81ece09d", "6149fd18-a9ae-5208-83d5-310a838f4218"],
-    "type": "mood"
-  },
-  {
-    "id": "heist-movies",
-    "title": "Ограбления: большие деньги",
-    "description": "Фильмы об ограблениях, где либо всё идёт по плану, либо план летит к чёрту.",
-    "coverUrl": "https://m.media-amazon.com/images/M/MV5BMTQ2MjA4MTY5N15BMl5BanBnXkFtZTcwNjA4MjA4NA@@._V1_FMjpg_UX1000_.jpg",
-    "fact": "У тебя есть «Одиннадцать друзей Оушена» и «Схватка» — два фильма об ограблениях.",
-    "itemIds": ["7e74ad44-f5dc-50fe-8e9e-091604893c5a", "61aebf10-b6fa-52bc-82d9-21f2fbe4a16e"],
-    "type": "custom"
-  },
-  {
     "id": "cyberpunk",
     "title": "Киберпанк: будущее уже здесь",
     "description": "Фильмы о будущем, где технологии изменили всё.",
     "coverUrl": "https://m.media-amazon.com/images/M/MV5BNzQzOTk3OTAtNDQ0Zi00ZTVkLWI0MTEtMDllZjNkYzNjNTc4L2ltYWdlXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_FMjpg_UX1000_.jpg",
     "fact": "Ты собрал несколько киберпанк-фильмов — от «Матрицы» до «Джонни Мнемоника».",
     "itemIds": ["8d979f89-2762-5566-9a07-37248a8275e3", "3f80fad2-d229-5ee4-85b0-723915f071e0", "5189c29a-6227-5a52-bc2d-04815ce1b3c3", "49c823cf-0151-586b-bdda-2c30ac775eef"],
-    "type": "mood"
-  },
-  {
-    "id": "horror-thriller",
-    "title": "Хоррор и триллер: не включай свет",
-    "description": "Фильмы, от которых стынет кровь.",
-    "coverUrl": "https://m.media-amazon.com/images/M/MV5BMTQ2MjA4MTY5N15BMl5BanBnXkFtZTcwNjA4MjA4NA@@._V1_FMjpg_UX1000_.jpg",
-    "fact": "В коллекции есть «Остров проклятых» и «Маяк» — два триллера, которые держат в напряжении.",
-    "itemIds": ["50ad3446-7773-593e-97aa-6a3ddc71448b", "2722dffc-352d-5b7d-a2b5-cdf031915a07"],
     "type": "mood"
   },
   {
@@ -316,17 +244,8 @@ export const CURATED_MOCKS: ICuratedCollection[] =
     "description": "Фильмы о реальных музыкантах и группах — от панка до хип-хопа и фолка.",
     "coverUrl": "https://m.media-amazon.com/images/M/MV5BMTQ2MjA4MTY5N15BMl5BanBnXkFtZTcwNjA4MjA4NA@@._V1_FMjpg_UX1000_.jpg",
     "fact": "В коллекции три музыкальные биографии — «The Dirt», «Straight Outta Compton» и «A Complete Unknown».",
-    "itemIds": ["34acc1d8-4e99-57c8-87f7-6dec45b7bc9f", "533f36a6-985b-5631-a773-0b17dc6a32aa", "9c33510f-c10e-5c31-9aae-ac919292128f"],
+    "itemIds": ["34acc1d8-4e99-57c8-87f7-6dec45b7bc9f", "533f36a6-985b-5631-a773-0b17dc6a32aa", "9c33510f-c10e-5c31-9aae-ac919292128f", "4c2fe69a-b257-53aa-bfe0-f29a8fb346e1"],
     "type": "custom"
-  },
-  {
-    "id": "space-vs-earth",
-    "title": "Земля в опасности",
-    "description": "Фильмы о катастрофах и спасении мира.",
-    "coverUrl": "https://m.media-amazon.com/images/M/MV5BMTQ2MjA4MTY5N15BMl5BanBnXkFtZTcwNjA4MjA4NA@@._V1_FMjpg_UX1000_.jpg",
-    "fact": "В коллекции есть «Прибытие» и «Аполлон 13» — два фильма о столкновении с неизвестным.",
-    "itemIds": ["dc48155f-e4ea-5109-ad60-e7fb43ecd073", "f4a18946-b6a6-5658-8a9c-22bae9e43d31"],
-    "type": "mood"
   },
   {
     "id": "disaster-movies",
@@ -542,15 +461,6 @@ export const CURATED_MOCKS: ICuratedCollection[] =
     "coverUrl": "https://m.media-amazon.com/images/M/MV5BMTQ2MjA4MTY5N15BMl5BanBnXkFtZTcwNjA4MjA4NA@@._V1_FMjpg_UX1000_.jpg",
     "fact": "У тебя есть «Бывает и хуже», «Два с половиной человека» и «Король Квинса» — три семейных ситкома.",
     "itemIds": ["a8d3897a-60f4-559f-886f-e0cb43b461db", "dd8dd945-3e45-5f27-8dbc-6c1cc31af0d3", "2888a533-1e80-5866-bdea-a990870ccc0c"],
-    "type": "custom"
-  },
-  {
-    "id": "sitcoms-work",
-    "title": "Ситкомы про работу",
-    "description": "Офисы, больницы и стартапы — сериалы о том, как мы проводим половину жизни.",
-    "coverUrl": "https://m.media-amazon.com/images/M/MV5BMDI4YjY4NjktYjY5OS00YjVhLTk4YjAtYjY5NzY5NzY5NzY5XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_FMjpg_UX1000_.jpg",
-    "fact": "У тебя есть «Клиника» и «Кремниевая долина» — два ситкома о работе.",
-    "itemIds": ["dab1a71e-d145-5cb3-a5a6-f02c5ddb6eb5", "469d3476-4437-5c56-93d7-d16609f8efff"],
     "type": "custom"
   },
   {

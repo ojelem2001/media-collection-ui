@@ -53,7 +53,7 @@ export class CuratedCollectionsComponent implements OnInit {
         takeUntilDestroyed(this.destroyRef)
       )
       .subscribe((data) => {
-        const shuffled = this.shuffle(data).slice(0, 4);  // 4 случайных
+        const shuffled = this.shuffle(data).slice(0, 6);  // 4 случайных
         this.$collections.set(shuffled);
         this.$loadingList.set(false);
         this.loadPostersForAll(shuffled);
