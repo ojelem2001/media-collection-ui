@@ -1,8 +1,11 @@
 import { MediaType } from './media.enum';
 import { IMediaPlatform } from './media-platform.interface';
-import { ISeriesModel } from './series.interface';
+import { ISeriesInfo } from './series-info.interface';
+import { ICastMember } from './cast-member.interface';
 
 export interface IMedia {
+  /** Признак проверки корректности заполнения */
+  verified?: boolean;
   id?: string;
   title: string;
   originalTitle?: string;
@@ -11,9 +14,8 @@ export interface IMedia {
   posterUrl: string;
   aggregators: IMediaPlatform[],
   type: MediaType;
-  seriesInfo?: ISeriesModel | null,
+  seriesInfo?: ISeriesInfo | null,
   seasons?: number;
   episodes?: number;
-  filePath?: string; // Путь к файлу на диске
-  vlcProtocolLink?: string; // Ссылка для VLC
+  cast?: ICastMember[] | null;
 }

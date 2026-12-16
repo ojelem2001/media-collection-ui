@@ -1,7 +1,7 @@
 import { Component, Output, EventEmitter } from '@angular/core';
 import { FormGroup, } from '@angular/forms';
 import { AuthService, FormsService } from '../../../services';
-import { IAuthResponse } from '../../../models';
+import { IAuthResponse } from '../../../models/auth-response.interface';
 import { Router } from '@angular/router';
 import { ReactiveFormsModule } from '@angular/forms'; 
 

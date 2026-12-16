@@ -1,0 +1,17 @@
+<app-media-filters
+  [compact]="true"
+  (filterChange)="onFiltersChanged($event)">
+</app-media-filters>
+
+@if ($error()) {
+  <div class="error-message">{{ $error() }}</div>
+} @else if ($loading()) {
+  <div class="loader-container">Загрузка коллекции...</div>
+} @else if (filteredCatalogItems().length === 0) {
+  <div class="empty-state">Ничего не найдено</div>
+} @else {
+  <app-media-list
+    [userId]="userId"
+    [items]="filteredCatalogItems()">
+  </app-media-list>
+}

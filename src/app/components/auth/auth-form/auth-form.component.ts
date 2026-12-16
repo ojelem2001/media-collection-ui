@@ -1,7 +1,7 @@
 import { isPlatformServer } from '@angular/common';
 import { Component, Inject, PLATFORM_ID, OnInit } from '@angular/core';
 import { AuthService } from '../../../services';
-import { IUser } from '../../../models';
+import { IUser } from '../../../models/user.interface';
 import { Observable } from 'rxjs';
 import { AsyncPipe } from '@angular/common';
 import { LoginComponent } from '../login/login.component';

@@ -1,0 +1,53 @@
+@let posters = $postersByCollection();
+@if ($error()) {
+  <div class="error-box">{{ $error() }}</div>
+}
+
+@if ($loadingList()) {
+  <div class="loader-container">Загрузка подборок...</div>
+} @else if (!$hasCollections()) {
+  <div class="empty-box">Кураторских подборок пока нет. Загляни позже.</div>
+} @else {
+  <div class="curated-grid">
+    @for (c of $collections(); track c.id) {
+      <article class="curated-card"
+               [routerLink]="['/recommendations', c.id]">
+        <div class="cover-diagonal">
+
+          <!-- ===== ЛЕВЫЙ СЛОЙ: занимает 0–35% ширины ===== -->
+          @if ((posters[c.id] || [])[0]; as p0) {
+            <div class="diag-layer diag-left">
+              <img [src]="p0" [alt]="c.title" loading="lazy">
+            </div>
+          } @else {
+            <div class="diag-layer diag-left diag-fill"></div>
+          }
+
+          <!-- ===== ЦЕНТР: 32–68% ширины ===== -->
+          @if ((posters[c.id] || [])[1]; as p1) {
+            <div class="diag-layer diag-mid">
+              <img [src]="p1" [alt]="c.title" loading="lazy">
+            </div>
+          } @else {
+            <div class="diag-layer diag-mid diag-fill"></div>
+          }
+
+          <!-- ===== ПРАВЫЙ СЛОЙ: 65–100% ширины ===== -->
+          @if ((posters[c.id] || [])[2]; as p2) {
+            <div class="diag-layer diag-right">
+              <img [src]="p2" [alt]="c.title" loading="lazy">
+            </div>
+          } @else {
+            <div class="diag-layer diag-right diag-fill"></div>
+          }
+
+        </div>
+        <div class="content">
+          <span class="tag">Кураторская подборка</span>
+          <h2>{{ c.title }}</h2>
+          <p class="desc">{{ c.description }}</p>
+        </div>
+      </article>
+    }
+  </div>
+}

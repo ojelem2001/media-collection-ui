@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { ThemeService } from '../../services';
-import { ThemeType } from '../../models';
+import { ThemeType } from '../../models/theme.enum';
 
 @Component({
   selector: 'app-theme-switcher',
