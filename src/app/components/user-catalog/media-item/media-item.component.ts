@@ -1,9 +1,9 @@
 import { Component, computed, input } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { ISeasonCatalogItem } from '../../models/season-catalog-item.interface';
-import { IMediaPlatform } from '../../models/media-platform.interface';
-import { AggregatorType } from '../../models/aggregator.enum';
-import { MediaType } from '../../models/media.enum';
+import { ISeasonCatalogItem } from '../../../models/season-catalog-item.interface';
+import { IMediaPlatform } from '../../../models/media-platform.interface';
+import { AggregatorType } from '../../../models/aggregator.enum';
+import { MediaType } from '../../../models/media.enum';
 
 @Component({
   selector: 'app-media-item',

@@ -1,0 +1,26 @@
+<div class="filters-main" [class.compact]="compact">
+
+  <div class="decades-inline">
+    @for (decade of decadeFilters; track decade) {
+      <button
+        class="decade-btn"
+        [class.active]="selectedDecade === decade"
+        (click)="onDecadeChange(decade)">
+        {{ decade === decadeFilter.ALL ? 'Все' : decade }}
+      </button>
+    }
+  </div>
+
+  @if (decadeYears.length > 0) {
+    <div class="years-wheel">
+      @for (year of decadeYears; track year) {
+        <button
+          class="year-btn"
+          [class.active]="selectedYear === year"
+          (click)="selectYear(year)">
+          {{ year }}
+        </button>
+      }
+    </div>
+  }
+</div>

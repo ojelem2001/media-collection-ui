@@ -1,13 +1,13 @@
 import { Component, Input, computed, inject, signal, input } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterLink } from '@angular/router';
-import { IMedia } from '../../models';
-import {  ISeasonInfo } from '../../models/season-info.interface';
-import { ICastMember } from '../../models/cast-member.interface';
-import { AggregatorType } from '../../models/aggregator.enum';
-import { ProgressService } from '../../services/progress.service';
-import { BreadcrumbsComponent, IBreadcrumb } from '../../components/breadcrumbs/breadcrumbs.component';
-import { AuthService } from '../../services/auth-api.service';
+import { IMedia } from '../../../models/media.interface';
+import {  ISeasonInfo } from '../../../models/season-info.interface';
+import { ICastMember } from '../../../models/cast-member.interface';
+import { AggregatorType } from '../../../models/aggregator.enum';
+import { ProgressService } from '../../../services/progress.service';
+import { BreadcrumbsComponent, IBreadcrumb } from '../breadcrumbs/breadcrumbs.component';
+import { AuthService } from '../../../services/auth-api.service';
 
 @Component({
   selector: 'app-series-detail',

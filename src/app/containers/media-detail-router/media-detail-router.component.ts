@@ -4,10 +4,10 @@ import { ActivatedRoute } from '@angular/router';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { catchError, of, map } from 'rxjs';
 import { MediaApiService } from '../../services/media-api.service';
-import { IMedia } from '../../models';
+import { IMedia } from '../../models/media.interface';
 import { MediaType } from '../../models/media.enum';
-import { SeriesDetailComponent } from '../../components/series-detail/series-detail.component';
-import { MovieDetailComponent } from '../../components/movie-detail/movie-detail.component';
+import { SeriesDetailComponent } from '../../components/media-detail/series-detail/series-detail.component';
+import { MovieDetailComponent } from '../../components/media-detail/movie-detail/movie-detail.component';
 
 @Component({
   selector: 'app-media-detail-router',

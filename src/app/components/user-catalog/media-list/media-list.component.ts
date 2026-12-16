@@ -1,6 +1,6 @@
 import { Component, computed, input, Input } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { ISeasonCatalogItem } from '../../models/season-catalog-item.interface';
+import { ISeasonCatalogItem } from '../../../models/season-catalog-item.interface';
 import { MediaItemComponent } from '../media-item/media-item.component';
 
 @Component({

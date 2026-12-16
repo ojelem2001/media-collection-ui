@@ -1,0 +1,48 @@
+<aside class="sidebar" [class.compact]="compact">
+  <h3 class="sidebar-title">Фильтры</h3>
+
+  <div class="field">
+    <label for="sidebar-search">Поиск</label>
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input
+        id="sidebar-search"
+        type="text"
+        [ngModel]="searchQuery"
+        (ngModelChange)="onSearchInput($event)"
+        placeholder="Название..."
+      >
+    </div>
+  </div>
+
+  <div class="field">
+    <label for="sidebar-type">Тип</label>
+    <select
+      id="sidebar-type"
+      [ngModel]="selectedType"
+      (ngModelChange)="onTypeChange($event)"
+    >
+      <option value="">Все типы</option>
+      <option [ngValue]="mediaType.Movie">Фильмы</option>
+      <option [ngValue]="mediaType.Series">Сериалы</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="sidebar-genre">Жанр</label>
+    <select
+      id="sidebar-genre"
+      [ngModel]="selectedGenre"
+      (ngModelChange)="onGenreChange($event)"
+    >
+      <option value="">Все жанры</option>
+      @for (genre of availableGenres; track genre) {
+        <option [value]="genre">{{ genre }}</option>
+      }
+    </select>
+  </div>
+
+  <button type="button" class="reset-btn" (click)="onReset()">
+    Сбросить фильтры
+  </button>
+</aside>

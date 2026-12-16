@@ -1,17 +1,32 @@
-<app-media-filters
-  [compact]="true"
-  (filterChange)="onFiltersChanged($event)">
-</app-media-filters>
+<div class="catalog-layout">
 
-@if ($error()) {
-  <div class="error-message">{{ $error() }}</div>
-} @else if ($loading()) {
-  <div class="loader-container">Загрузка коллекции...</div>
-} @else if (filteredCatalogItems().length === 0) {
-  <div class="empty-state">Ничего не найдено</div>
-} @else {
-  <app-media-list
-    [userId]="userId"
-    [items]="filteredCatalogItems()">
-  </app-media-list>
-}
+  <app-media-sidebar
+    [filters]="currentFilters()"
+    [availableGenres]="$availableGenres()"
+    (filtersChange)="onFiltersChange($event)"
+    (reset)="onReset()">
+  </app-media-sidebar>
+
+  <main class="catalog-main">
+
+    <app-media-filters
+      [filters]="currentFilters()"
+      [availableYears]="$availableYears()"
+      (filtersChange)="onFiltersChange($event)">
+    </app-media-filters>
+
+    @if ($error()) {
+      <div class="error-message">{{ $error() }}</div>
+    } @else if ($loading()) {
+      <div class="loader-container">Загрузка коллекции...</div>
+    } @else if (filteredCatalogItems().length === 0) {
+      <div class="empty-state">Ничего не найдено</div>
+    } @else {
+      <app-media-list
+        [userId]="userId"
+        [items]="filteredCatalogItems()">
+      </app-media-list>
+    }
+  </main>
+
+</div>

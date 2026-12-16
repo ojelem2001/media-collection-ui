@@ -1,11 +1,11 @@
 import { Component, Input, computed } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { IMedia } from '../../models';
-import { AggregatorType } from '../../models/aggregator.enum';
-import { BreadcrumbsComponent, IBreadcrumb } from '../../components/breadcrumbs/breadcrumbs.component';
+import { IMedia } from '../../../models/media.interface';
+import { AggregatorType } from '../../../models/aggregator.enum';
+import { BreadcrumbsComponent, IBreadcrumb } from '../breadcrumbs/breadcrumbs.component';
 import { inject } from '@angular/core';
-import { ProgressService } from '../../services/progress.service';
-import { AuthService } from '../../services/auth-api.service';
+import { ProgressService } from '../../../services/progress.service';
+import { AuthService } from '../../../services/auth-api.service';
 
 @Component({
   selector: 'app-movie-detail',
