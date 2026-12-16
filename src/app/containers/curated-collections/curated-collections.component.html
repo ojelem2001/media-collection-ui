@@ -1,3 +1,4 @@
+@let posters = $postersByCollection();
 @if ($error()) {
   <div class="error-box">{{ $error() }}</div>
 }
@@ -14,30 +15,30 @@
         <div class="cover-diagonal">
 
           <!-- ===== ЛЕВЫЙ СЛОЙ: занимает 0–35% ширины ===== -->
-          @if (($postersByCollection()[c.id] || [])[0]; as p0) {
-            <div class="diag-layer diag-left" style="z-index: 1;">
+          @if ((posters[c.id] || [])[0]; as p0) {
+            <div class="diag-layer diag-left">
               <img [src]="p0" [alt]="c.title" loading="lazy">
             </div>
           } @else {
-            <div class="diag-layer diag-left diag-fill" style="z-index: 1;"></div>
+            <div class="diag-layer diag-left diag-fill"></div>
           }
 
           <!-- ===== ЦЕНТР: 32–68% ширины ===== -->
-          @if (($postersByCollection()[c.id] || [])[1]; as p1) {
-            <div class="diag-layer diag-mid" style="z-index: 2;">
+          @if ((posters[c.id] || [])[1]; as p1) {
+            <div class="diag-layer diag-mid">
               <img [src]="p1" [alt]="c.title" loading="lazy">
             </div>
           } @else {
-            <div class="diag-layer diag-mid diag-fill" style="z-index: 2;"></div>
+            <div class="diag-layer diag-mid diag-fill"></div>
           }
 
           <!-- ===== ПРАВЫЙ СЛОЙ: 65–100% ширины ===== -->
-          @if (($postersByCollection()[c.id] || [])[2]; as p2) {
-            <div class="diag-layer diag-right" style="z-index: 3;">
+          @if ((posters[c.id] || [])[2]; as p2) {
+            <div class="diag-layer diag-right">
               <img [src]="p2" [alt]="c.title" loading="lazy">
             </div>
           } @else {
-            <div class="diag-layer diag-right diag-fill" style="z-index: 3;"></div>
+            <div class="diag-layer diag-right diag-fill"></div>
           }
 
         </div>
@@ -45,11 +46,6 @@
           <span class="tag">Кураторская подборка</span>
           <h2>{{ c.title }}</h2>
           <p class="desc">{{ c.description }}</p>
-          <div class="meta-row">
-            <span>{{ c.itemIds.length }} позиций</span>
-            <span>·</span>
-            <span>из твоей коллекции</span>
-          </div>
         </div>
       </article>
     }

@@ -53,7 +53,7 @@ export class CuratedCollectionsComponent implements OnInit {
         takeUntilDestroyed(this.destroyRef)
       )
       .subscribe((data) => {
-        const shuffled = this.shuffle(data).slice(0, 6);  // 4 случайных
+        const shuffled = this.shuffle(data).slice(0, 6);  // несколько случайных
         this.$collections.set(shuffled);
         this.$loadingList.set(false);
         this.loadPostersForAll(shuffled);
@@ -67,10 +67,11 @@ export class CuratedCollectionsComponent implements OnInit {
       this.curatedService.getCollectionItems(c.id).pipe(
         map(items => ({
           id: c.id,
-          posters: (items?.items ?? [])
+          posters: this.shuffle(
+            (items?.items ?? [])
             .map(m => m.posterUrl)
             .filter(Boolean)
-            .slice(0, 3)
+          ).slice(0, 3)
         })),
         catchError(() => of({ id: c.id, posters: [] }))
       )
@@ -84,6 +85,4 @@ export class CuratedCollectionsComponent implements OnInit {
         this.$postersByCollection.set(map);
       });
   }
-
-  trackById = (_: number, c: ICuratedCollection) => c.id;
 }

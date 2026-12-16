@@ -86,15 +86,6 @@ export const CURATED_MOCKS: ICuratedCollection[] =
     "type": "actor"
   },
   {
-    "id": "david-fincher",
-    "title": "Дэвид Финчер: холодный ум",
-    "description": "Финчер в фильмах, где всё не то, чем кажется.",
-    "coverUrl": "https://m.media-amazon.com/images/M/MV5BMTQ2MjA4MTY5N15BMl5BanBnXkFtZTcwNjA4MjA4NA@@._V1_FMjpg_UX1000_.jpg",
-    "fact": "В коллекции есть «Бойцовский клуб» и «Остров проклятых» — два фильма Финчера.",
-    "itemIds": ["9fa0adaf-8f2d-5b4d-88bf-0a12cbc2612a", "50ad3446-7773-593e-97aa-6a3ddc71448b"],
-    "type": "custom"
-  },
-  {
     "id": "crime-drama",
     "title": "Криминальная драма: большие парни",
     "description": "Фильмы о гангстерах, копах и людях, которые выбирают не ту сторону закона.",
@@ -234,8 +225,8 @@ export const CURATED_MOCKS: ICuratedCollection[] =
     "title": "Музыкальные фильмы",
     "description": "Фильмы о музыке и музыкантах.",
     "coverUrl": "https://m.media-amazon.com/images/M/MV5BMTQ2MjA4MTY5N15BMl5BanBnXkFtZTcwNjA4MjA4NA@@._V1_FMjpg_UX1000_.jpg",
-    "fact": "У тебя есть «The Dirt» (о Mötley Crüe) и «SLC Punk!» — два фильма о музыке и субкультурах.",
-    "itemIds": ["34acc1d8-4e99-57c8-87f7-6dec45b7bc9f", "aa690401-e25f-5461-b54e-137da0943904"],
+    "fact": "Фильмы о музыке и субкультурах.",
+    "itemIds": ["34acc1d8-4e99-57c8-87f7-6dec45b7bc9f", "aa690401-e25f-5461-b54e-137da0943904", "9c33510f-c10e-5c31-9aae-ac919292128f"],
     "type": "mood"
   },
   {
